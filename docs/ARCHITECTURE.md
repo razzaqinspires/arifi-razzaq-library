@@ -6,14 +6,19 @@ The application is a Next.js App Router project with server API routes, client-s
 
 ### Public surfaces
 
-- `/` — homepage with downloadable library, worklog feed, and community feed.
+- `/` — concise overview, featured project summaries, public-library preview, and a service call-to-action.
+- `/projects` — detailed project register with a distinct landscape cover, scope, stack, status, and verified public link per project.
+- `/services` — Razzaq Ventures service catalogue and website-development consultation.
+- `/library` — searchable public releases and downloadable files.
+- `/journal` — development chronology, technical decisions, experiments, blockers, and release notes.
+- `/community` — public questions, feedback, discussion, and collaboration.
+- `/templates` — open starter website templates.
+- `/infrastructure` — only Razzaq Ventures-owned systems and products; third-party provider consoles are not public portfolio entries.
 - `/library/[slug]` — release detail, file redirect, like/rating, and release comments.
 - `/posts/[slug]` — public journal, community topic, or announcement with comments.
 - `/admin` — password-protected Creator Studio.
-- `/#portfolio` — project portfolio with evidence-based status labels.
-- `/#templates` — website template catalogue; static previews are served from `/website-templates/`.
-- `/#website-service` — Razzaq Ventures website consultation contact.
-- `/#infrastructure` — project infrastructure overview and Neon Console reference.
+
+The home page is an overview, not a second copy of the detailed project register. Journal and community are separate navigable areas because they serve different purposes: traceability versus interaction.
 
 ### Data domains
 

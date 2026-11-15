@@ -49,3 +49,9 @@ The public infrastructure section links to the Neon Console because the project 
 ## Public content boundary
 
 The public site is designed for work samples, learning notes, development journals, and community discussion—not private business records. Keep budgets, supplier details, personal information, customer data, credentials, tokens, and private infrastructure details out of public posts. For game/app modification, publish only original work or materials whose licenses explicitly allow redistribution; prefer patches, source mods, configuration, and tutorials over proprietary binaries.
+
+## Nexora Cloud member identity and social integration
+
+Library member pages use the same-origin `/api/nexora/*` backend-for-frontend. Configure `NEXORA_CLOUD_URL` and `NEXORA_LIBRARY_INTEGRATION_KEY` as server-only Vercel environment variables. The integration key must match the Nexora Cloud deployment. The Library BFF stores the opaque Nexora session token in an HttpOnly cookie and never exposes the integration key to client JavaScript. Registration, login, profile, OTP, and social endpoints are provided by Nexora Cloud `/api/v1/library/*` in the paired Nexora source package.
+
+Do not open public registration until Nexora has been deployed with migration version 3, persistent `DATABASE_URL`, stable session/OTP peppers, and the Whiskay-Bot HTTPS OTP webhook. A source build or mocked test is not proof that remote database persistence or WhatsApp delivery is live.

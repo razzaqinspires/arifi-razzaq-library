@@ -1,0 +1,2 @@
+import { SocialCommunity } from '@/components/social-community';
+export default function CommunityPage(){return <main className="inner-page"><div className="shell"><header className="page-intro"><span className="eyebrow">DISCUSSION · CONTRIBUTION · IDEAS</span><h1>Komunitas & diskusi.</h1><p>Bagikan perkembangan, beri komentar, sukai, dan sebarkan post. Posting dan interaksi memerlukan akun Library.</p></header><SocialCommunity/></div></main>}

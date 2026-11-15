@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">WHISKAY-BOT Stage 82 — Reliable Message Flow</title>
+  <desc id="desc">Abstract software architecture illustration showing message routing, secure session handling, and an audit ledger.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080d18"/><stop offset="0.55" stop-color="#111b2c"/><stop offset="1" stop-color="#070b12"/></linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#47d9e8"/><stop offset="1" stop-color="#7a9cff"/></linearGradient>
+    <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f1f5f9"/><stop offset="1" stop-color="#8c9aab"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#37cce0" stop-opacity=".22"/><stop offset="1" stop-color="#37cce0" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#8ca3bd" stroke-opacity=".08" stroke-width="1"/></pattern>
+    <filter id="soft"><feGaussianBlur stdDeviation="22"/></filter>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="14" stdDeviation="18" flood-color="#000" flood-opacity=".45"/></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/><rect width="1600" height="900" fill="url(#grid)"/>
+  <circle cx="1180" cy="440" r="440" fill="url(#glow)" filter="url(#soft)"/>
+  <path d="M0 710C250 630 430 820 690 730s430-160 910-40v210H0Z" fill="#0b1422" opacity=".72"/>
+  <g opacity=".35" stroke="#55728f" fill="none"><path d="M90 210H540V340H720M160 590H500V500H690M1020 170H1340V300H1500M990 690H1320V560H1510" stroke-width="2" stroke-dasharray="7 11"/></g>
+  <g filter="url(#shadow)">
+    <rect x="110" y="270" width="380" height="340" rx="28" fill="#111d2d" stroke="#48647e" stroke-opacity=".7"/>
+    <rect x="145" y="310" width="310" height="62" rx="14" fill="#1a2a3e" stroke="#4c718d"/>
+    <circle cx="177" cy="341" r="9" fill="#54dbe8"/><path d="M202 341h190" stroke="#a9c1d7" stroke-opacity=".65" stroke-width="8" stroke-linecap="round"/>
+    <rect x="145" y="397" width="250" height="58" rx="14" fill="#17263a" stroke="#344d68"/>
+    <path d="M175 426h165" stroke="#8098b3" stroke-width="7" stroke-linecap="round"/>
+    <rect x="145" y="480" width="310" height="82" rx="16" fill="#122b3c" stroke="#4b9cab" stroke-opacity=".75"/>
+    <path d="M178 521h205" stroke="url(#cyan)" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <g fill="none" stroke="url(#cyan)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M490 440H650c55 0 55-110 110-110h110"/><path d="M490 520H650c55 0 55 110 110 110h110"/>
+    <path d="M700 330l22-16v32Z" fill="#55d7e5" stroke="none"/><path d="M700 630l22-16v32Z" fill="#55d7e5" stroke="none"/>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="810" y="250" width="270" height="380" rx="28" fill="#101c2b" stroke="#4b718b" stroke-opacity=".8"/>
+    <circle cx="945" cy="330" r="62" fill="#142a3c" stroke="#55d3e1" stroke-width="3"/>
+    <path d="M920 330v-16a25 25 0 0 1 50 0v16M910 330h70v58h-70Z" fill="none" stroke="url(#silver)" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="945" cy="354" r="6" fill="#54dbe8"/><path d="M945 360v10" stroke="#54dbe8" stroke-width="6" stroke-linecap="round"/>
+    <rect x="850" y="430" width="190" height="22" rx="11" fill="#20364b"/><rect x="850" y="470" width="150" height="22" rx="11" fill="#20364b"/><rect x="850" y="510" width="175" height="22" rx="11" fill="#20364b"/>
+    <circle cx="1030" cy="441" r="6" fill="#59d8e7"/><circle cx="990" cy="481" r="6" fill="#59d8e7"/><circle cx="1015" cy="521" r="6" fill="#59d8e7"/>
+  </g>
+  <path d="M1080 440h105" stroke="url(#cyan)" stroke-width="5" stroke-linecap="round"/><path d="M1165 424l22 16-22 16" fill="none" stroke="#6ddce8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g filter="url(#shadow)">
+    <rect x="1190" y="260" width="300" height="360" rx="28" fill="#111c2b" stroke="#5a7187" stroke-opacity=".8"/>
+    <rect x="1225" y="300" width="230" height="44" rx="10" fill="#1b2c40"/><path d="M1250 322h125" stroke="#b9c7d6" stroke-width="6" stroke-linecap="round"/>
+    <g fill="#1b3347" stroke="#4b9cab" stroke-opacity=".6"><rect x="1225" y="375" width="230" height="48" rx="10"/><rect x="1225" y="440" width="230" height="48" rx="10"/><rect x="1225" y="505" width="230" height="48" rx="10"/></g>
+    <g fill="none" stroke="url(#cyan)" stroke-width="5" stroke-linecap="round"><path d="M1250 399h135M1250 464h100M1250 529h155"/></g>
+    <g fill="#58d7e4"><circle cx="1420" cy="399" r="7"/><circle cx="1420" cy="464" r="7"/><circle cx="1420" cy="529" r="7"/></g>
+  </g>
+  <g fill="none" stroke="#7da5c3" stroke-opacity=".5" stroke-width="2"><circle cx="690" cy="440" r="8"/><circle cx="1140" cy="440" r="8"/><path d="M720 440h50M1110 440h30"/></g>
+  <g opacity=".65" fill="#b8c8d8"><circle cx="140" cy="130" r="2"/><circle cx="600" cy="170" r="2"/><circle cx="1020" cy="100" r="2"/><circle cx="1460" cy="160" r="2"/><circle cx="1520" cy="760" r="2"/><circle cx="350" cy="760" r="2"/></g>
+  <text x="110" y="770" fill="#e8eef5" font-family="Inter,Arial,sans-serif" font-size="31" letter-spacing="8" opacity=".9">WHISKAY-BOT / STAGE 82</text>
+  <text x="110" y="818" fill="#8ea6bf" font-family="Inter,Arial,sans-serif" font-size="18" letter-spacing="4">MESSAGE FLOW · SESSION DIAGNOSTICS · AUDIT RELIABILITY</text>
+  <rect x="110" y="845" width="1380" height="2" fill="url(#cyan)" opacity=".65"/>
+</svg>

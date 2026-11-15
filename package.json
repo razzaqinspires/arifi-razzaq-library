@@ -1,6 +1,6 @@
 {
   "name": "arifi-razzaq-creator-library",
-  "version": "0.5.0",
+  "version": "0.7.1",
   "private": true,
   "engines": {
     "node": ">=22.16.0"
@@ -14,7 +14,8 @@
     "db:setup": "node --env-file-if-exists=.env --env-file-if-exists=.env.local scripts/setup-db.mjs",
     "db:check": "node --env-file-if-exists=.env --env-file-if-exists=.env.local scripts/check-db.mjs",
     "neon:setup": "bash scripts/setup-neon.sh",
-    "neon:status": "neon status"
+    "neon:status": "neon status",
+    "test:nexora-integration": "node scripts/test-nexora-integration.mjs"
   },
   "dependencies": {
     "next": "16.4.5",

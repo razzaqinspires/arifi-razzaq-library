@@ -286,3 +286,47 @@ Status proyek adalah pengembangan/prototype. Halaman ini tidak menyatakan robot 
     'journal', 'AI & Eksperimen', ARRAY['aisyah','nexora','flutter','android','nodejs','postgresql','ai assistant'], FALSE, TRUE
   )
 ON CONFLICT (slug) DO NOTHING;
+
+-- Stage 82 worklog and community discussion. Seeded idempotently by slug.
+INSERT INTO posts (title, slug, excerpt, content, kind, category, tags, cover_image_url, external_url, featured, published)
+VALUES
+  (
+    'WHISKAY-BOT Stage 82: merapikan jalur receipt dan pemulihan menu',
+    'whiskay-bot-stage-82-spr-audit-menu-recovery',
+    'Catatan pengembangan tentang pengurangan kontensi audit SPR, pembaruan receipt secara batch, diagnostik read-only, dan fallback menu yang terukur.',
+    'Stage 82 berangkat dari dua gejala yang terlihat di log produksi: pembaruan receipt SPR berulang kali gagal memperoleh persistent lock, sementara perintah .menu kadang tertahan saat proses render berjalan. Audit akses sebelumnya menunjukkan identitas owner dikenali dan tidak menemukan ban aplikasi pada identitas yang diperiksa. Hasil audit tersebut tidak otomatis membuktikan seluruh jalur transport selalu sehat.
+
+Perubahan yang dikerjakan berfokus pada struktur. Pembacaan audit SPR kini tidak lagi memakai jalur mutasi yang menulis ulang file. Event receipt dikumpulkan dalam batch, status hanya bergerak maju, dan receipt untuk pesan yang tidak tercatat tidak memicu penulisan file. Ditambahkan perintah owner-only .sprhealth untuk melihat umur lock dan statistik proses tanpa menghapus lock atau mengubah data.
+
+Untuk menu, jalur render lengkap diberi batas waktu sebelum respons dimulai. Jika persiapan menu terlalu lama, bot dapat mengirim daftar perintah ringkas sebagai fallback. .menu full tetap tersedia untuk meminta tampilan lengkap. Fallback ini tidak mengklaim dapat memperbaiki koneksi WhatsApp yang macet setelah pengiriman pesan dimulai.
+
+Peringatan “Decrypted message with closed session” dipisahkan dari status ban aplikasi. Stage ini tidak menghapus session, tidak merotasi key, dan tidak mengubah status ban. Penyebab spesifik tetap perlu diperiksa dari data runtime seperti versi Baileys, addressing mode PN/LID, urutan event, dan status koneksi.
+
+Implementasi OBRA BPM dan musical-key dari kontributor tetap dipertahankan byte-for-byte. Lapisan integrasi dan command adapter berada di luar source asli. Tidak ada API key, OTP secret, atau kredensial yang dipindahkan.
+
+Dokumentasi tahap: https://github.com/razzaqinspires/whiskay-bot/blob/main/docs/STAGE82-SPR-AUDIT-MENU-RECOVERY.md
+Laporan pengujian tahap: https://github.com/razzaqinspires/whiskay-bot/blob/main/docs/reports/TEST-REPORT-STAGE-82.md
+Repository: https://github.com/razzaqinspires/whiskay-bot
+Referensi Baileys: https://github.com/WhiskeySockets/Baileys/issues/1769, https://github.com/WhiskeySockets/Baileys/issues/2340, https://github.com/WhiskeySockets/Baileys/issues/2901, dan https://github.com/WhiskeySockets/Baileys/pull/2372. PR #2372 berstatus closed dan tidak diambil mentah-mentah; diskusi review mencatat keterbatasan implementasi.
+
+Status: source update dan pengujian lokal terpilih selesai di workspace. Pengujian langsung pada server produksi dan deployment publik masih memerlukan pemeriksaan operator.',
+    'journal', 'Bot & Automation', ARRAY['whiskay-bot','stage 82','nodejs','baileys','spr','audit lock','message reliability'],
+    '/images/posts/whiskay-stage82-reliability.svg',
+    'https://github.com/razzaqinspires/whiskay-bot', TRUE, TRUE
+  ),
+  (
+    'Diskusi: bagaimana mengelola delivery receipt tanpa membebani audit log?',
+    'diskusi-delivery-receipt-audit-log-lock-contention',
+    'Diskusi terbuka tentang batching event, atomic file replacement, append-only log, dan pilihan storage untuk sistem bot multi-proses.',
+    'Di sistem otomasi pesan, satu pesan dapat menghasilkan beberapa pembaruan status: sent, delivered, read, hingga played. Jika setiap event langsung memicu read-modify-write ke satu file JSON, sistem bisa membuat banyak lock attempt yang sebenarnya tidak diperlukan.
+
+Di Stage 82, pendekatan yang dicoba adalah memisahkan read path dari write path, menggabungkan receipt dalam batch, dan melewati write jika pesan tidak tercatat atau status tidak berubah. Ini mengurangi operasi yang tidak perlu, tetapi belum menggantikan kebutuhan storage transaksional jika beban multi-proses terus bertambah.
+
+Menurut pengalaman kalian, pada skala berapa audit JSON sebaiknya dipindahkan ke SQLite atau PostgreSQL? Apakah kalian lebih memilih append-only event log, database transaction, atau queue worker khusus untuk receipt?
+
+Silakan berbagi contoh implementasi, trade-off, dan hasil pengujian. Fokus diskusi adalah konsistensi data dan observabilitas, bukan mengakali batas pengiriman platform.',
+    'community', 'Diskusi Teknologi', ARRAY['community','nodejs','file locking','event batching','sqlite','postgresql','observability'],
+    '/images/posts/whiskay-stage82-community.svg',
+    'https://github.com/razzaqinspires/whiskay-bot', FALSE, TRUE
+  )
+ON CONFLICT (slug) DO NOTHING;

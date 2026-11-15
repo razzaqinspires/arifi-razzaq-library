@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Community discussion — event receipts and audit storage</title>
+  <desc id="desc">Landscape vector illustration of an engineering discussion around a message event stream, storage ledger, and database choices.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07131b"/><stop offset=".58" stop-color="#102a34"/><stop offset="1" stop-color="#071018"/></linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#65e4c4"/><stop offset="1" stop-color="#69b9f5"/></linearGradient>
+    <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#b5e3e5" opacity=".16"/></pattern>
+    <filter id="shadow"><feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000" flood-opacity=".38"/></filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/><rect width="1600" height="900" fill="url(#dots)"/>
+  <circle cx="1240" cy="420" r="350" fill="#3ac5c2" opacity=".08"/>
+  <g stroke="#6dbcc2" stroke-opacity=".3" fill="none" stroke-width="2"><path d="M80 180h320v130h160M90 690h390V570h160M1050 160h360v140h120M1030 730h380V590h110" stroke-dasharray="6 10"/></g>
+  <g filter="url(#shadow)">
+    <rect x="130" y="270" width="360" height="330" rx="26" fill="#102b37" stroke="#5c9b9c" stroke-opacity=".8"/>
+    <rect x="165" y="310" width="250" height="54" rx="15" fill="#183b48"/><circle cx="195" cy="337" r="9" fill="#70e4c8"/><path d="M220 337h155" stroke="#c5e3e6" stroke-opacity=".8" stroke-width="7" stroke-linecap="round"/>
+    <rect x="165" y="390" width="290" height="70" rx="15" fill="#163541"/><path d="M195 425h220" stroke="#6cb5bf" stroke-width="8" stroke-linecap="round"/>
+    <rect x="165" y="485" width="290" height="70" rx="15" fill="#163541"/><path d="M195 520h170" stroke="#6cb5bf" stroke-width="8" stroke-linecap="round"/>
+  </g>
+  <g stroke="url(#mint)" stroke-width="5" fill="none" stroke-linecap="round"><path d="M490 430h130c45 0 45-120 90-120h100M490 520h130c45 0 45 120 90 120h100"/><path d="M790 310l22-16v32ZM790 640l22-16v32Z" fill="#6ce1ca" stroke="none"/></g>
+  <g filter="url(#shadow)">
+    <rect x="820" y="220" width="300" height="430" rx="28" fill="#0e2532" stroke="#68a9ae" stroke-opacity=".8"/>
+    <circle cx="970" cy="325" r="70" fill="#153d49" stroke="#6ce1ca" stroke-width="3"/>
+    <path d="M930 325h80M970 285v80M942 297l56 56M998 297l-56 56" stroke="#bce9e3" stroke-width="7" stroke-linecap="round"/>
+    <rect x="860" y="440" width="220" height="34" rx="12" fill="#1a3d49"/><rect x="860" y="495" width="170" height="34" rx="12" fill="#1a3d49"/><rect x="860" y="550" width="200" height="34" rx="12" fill="#1a3d49"/>
+    <path d="M885 457h145M885 512h105M885 567h130" stroke="url(#mint)" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <path d="M1120 435h85" stroke="url(#mint)" stroke-width="5" stroke-linecap="round"/><path d="M1187 418l22 17-22 17" stroke="#6ce1ca" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <g filter="url(#shadow)">
+    <rect x="1220" y="270" width="270" height="330" rx="25" fill="#102a35" stroke="#659ba7" stroke-opacity=".8"/>
+    <rect x="1255" y="310" width="200" height="72" rx="14" fill="#1b3c48"/><path d="M1285 346h140" stroke="#b5d8de" stroke-width="8" stroke-linecap="round"/>
+    <rect x="1255" y="410" width="90" height="140" rx="14" fill="#17404a" stroke="#65d6c3"/><rect x="1365" y="410" width="90" height="140" rx="14" fill="#1b3549" stroke="#72b9ed"/>
+    <path d="M1277 450h45M1277 480h45M1277 510h45M1387 450h45M1387 480h45M1387 510h45" stroke="#c3e6e6" stroke-opacity=".8" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g fill="#b9d6dc" opacity=".65"><circle cx="250" cy="130" r="3"/><circle cx="660" cy="180" r="2"/><circle cx="1180" cy="140" r="3"/><circle cx="1490" cy="760" r="2"/><circle cx="700" cy="780" r="2"/></g>
+  <text x="130" y="760" fill="#e8f3f4" font-family="Inter,Arial,sans-serif" font-size="30" letter-spacing="7">ENGINEERING COMMUNITY / DISCUSSION</text>
+  <text x="130" y="812" fill="#8fb7c0" font-family="Inter,Arial,sans-serif" font-size="19" letter-spacing="3">RECEIPT BATCHING · FILE LOCKS · STORAGE DESIGN</text>
+  <rect x="130" y="845" width="1360" height="2" fill="url(#mint)" opacity=".75"/>
+</svg>

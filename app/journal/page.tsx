@@ -1,0 +1,2 @@
+import { PostBrowser } from "@/components/post-browser";
+export default function JournalPage(){return <main className="inner-page"><div className="shell"><header className="page-intro"><span className="eyebrow">DEVELOPMENT LOG · CHANGE HISTORY</span><h1>Rekam jejak kerja.</h1><p>Bagian ini berguna untuk mencatat apa yang dikerjakan, kapan perubahan dilakukan, keputusan teknis, kendala, hasil pengujian, dan langkah berikutnya. Ini bukan portofolio hasil akhir; ini adalah kronologi proses yang dapat ditelusuri.</p></header><PostBrowser initialKind="journal"/></div></main>}

@@ -1,22 +1,9 @@
 import Link from "next/link";
 
 export function SiteHeader() {
-  return (
-    <header className="site-header">
-      <div className="shell nav-wrap">
-        <Link href="/" className="brand" aria-label="Arifi Razzaq beranda">
-          <span className="brand-mark">AR<span>.</span></span>
-          <span className="brand-copy"><strong>ARIFI RAZZAQ</strong><small>WORKLOG & PUBLIC LIBRARY</small></span>
-        </Link>
-        <nav className="main-nav" aria-label="Navigasi utama">
-          <Link href="/#library">Library</Link>
-          <Link href="/#worklog">Rekam Kerja</Link>
-          <Link href="/#community">Komunitas</Link>
-          <Link href="/#portfolio">Portofolio</Link>
-          <Link href="/#website-service">Jasa Website</Link>
-        </nav>
-        <Link className="nav-admin" href="/admin">Studio <span>↗</span></Link>
-      </div>
-    </header>
-  );
+  return <header className="site-header"><div className="shell nav-wrap">
+    <Link href="/" className="brand" aria-label="Arifi Razzaq Library beranda"><span className="brand-mark">AR<span>.</span></span><span className="brand-copy"><strong>ARIFI RAZZAQ LIBRARY</strong><small>BY RAZZAQ VENTURES</small></span></Link>
+    <nav className="main-nav" aria-label="Navigasi utama"><Link href="/projects">Proyek</Link><Link href="/services">Layanan</Link><Link href="/library">Library</Link><Link href="/journal">Rekam Jejak</Link><Link href="/community">Komunitas</Link><Link href="/templates">Template</Link><Link href="/infrastructure">Sistem</Link></nav>
+    <div className="nav-account"><Link className="nav-admin" href="/login">Masuk</Link><Link className="nav-admin" href="/register">Daftar <span>↗</span></Link></div>
+  </div></header>;
 }

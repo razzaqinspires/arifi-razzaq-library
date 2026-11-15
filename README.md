@@ -1,15 +1,25 @@
-# Arifi Razzaq — Worklog & Public Library
+# Arifi Razzaq Library — Projects, Products & Documentation
 
-**Versi: 0.5.0** · Next.js 16 · React 19 · TypeScript · PostgreSQL
+**Versi: 0.6.0** · Next.js 16 · React 19 · TypeScript · PostgreSQL
 
-Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, eksperimen, dan diskusi komunitas. Website ini mengembangkan Creator Library awal menjadi ruang kerja publik yang mencakup empat area utama:
+Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, eksperimen, dan diskusi komunitas. Website ini mengembangkan Creator Library menjadi pusat proyek dan dokumentasi dengan area yang dipisahkan melalui navigasi khusus:
 
 1. **Library** — source code, script, bot, aplikasi, tools, modifikasi buatan sendiri, dan berkas rilis yang memang siap dibagikan.
 2. **Jurnal Kerja** — catatan pengembangan, eksperimen, troubleshooting, pembelajaran, serta proses di balik sebuah project.
 3. **Ruang Komunitas** — post diskusi, pertanyaan, pertukaran pengalaman, dan komentar pembaca.
-4. **Portfolio & Website Services** — portofolio proyek, starter website templates, dan konsultasi pengembangan website melalui WhatsApp Razzaq Ventures.
+4. **Projects & Services** — portofolio proyek, starter website templates, dan konsultasi pengembangan digital melalui WhatsApp Razzaq Ventures.
 
 Konten publik tidak dimaksudkan sebagai salinan catatan internal bisnis. Jangan publikasikan modal, data pribadi, kredensial, token, password, konfigurasi privat, atau informasi pihak lain tanpa izin.
+
+## Yang berubah pada v0.6.0
+
+- Menghapus label dan susunan `SELECTED DIGITAL WORKS` yang berulang.
+- Memindahkan detail proyek ke `/projects`; halaman utama hanya menampilkan ringkasan.
+- Memisahkan `/services`, `/library`, `/journal`, `/community`, `/templates`, dan `/infrastructure` menjadi tab/halaman khusus.
+- Menghapus kartu publik Neon Console dan Vercel dari showcase; halaman sistem internal hanya berisi produk yang dikembangkan Razzaq Ventures.
+- Menambahkan lima cover landscape berbeda untuk HERU BALI TOUR, WHISKAY-BOT, AISYAH × NEXORA, WHISKAY RPG, dan LUMÓRA.
+- Menambahkan fallback gambar landscape berdasarkan kategori untuk post yang belum memiliki cover khusus.
+- Memperbarui navigasi, footer, template Tour & Travel, dokumentasi arsitektur, dan aturan visual publikasi.
 
 ## Yang berubah pada v0.5.0
 
@@ -25,9 +35,9 @@ Konten publik tidak dimaksudkan sebagai salinan catatan internal bisnis. Jangan 
 
 - Menambahkan portofolio dan rekam jejak proyek dengan label status yang membedakan website live dari software yang masih dikembangkan.
 - Menambahkan konsultasi jasa pengembangan website Razzaq Ventures dengan tautan WhatsApp `+62 831-9390-5842`.
-- Menambahkan katalog template Tour & Travel, Company Profile, dan Product Landing. Dua template HTML/CSS statis dapat dibuka offline dan dilihat melalui `/website-templates/index.html` (katalog), `/website-templates/company-profile/index.html`, dan `/website-templates/product-landing/index.html`.
+- Menambahkan katalog template Tour & Travel, Company Profile, dan Product Landing. Tiga template HTML/CSS statis dapat dibuka offline dan dilihat melalui `/website-templates/index.html` (katalog), `/website-templates/company-profile/index.html`, dan `/website-templates/product-landing/index.html`.
 - Menyimpan source HERU BALI TOUR pada `projects/client-work/heru-bali-tour/` beserta URL publiknya. Source tersebut adalah client work dan tidak otomatis berlisensi untuk penggunaan ulang.
-- Mencatat WHISKAY-BOT, AISYAH × NEXORA, serta infrastruktur Vercel dan Neon.
+- Mencatat WHISKAY-BOT dan AISYAH × NEXORA sebagai sistem/proyek internal; vendor database dan hosting tetap menjadi detail operasional privat, bukan portofolio.
 - Menambahkan `docs/WORKLOG.md`, `docs/PORTFOLIO_AND_SERVICES.md`, `docs/NEON_SETUP.md`, dan `AGENTS.md`.
 - Menambahkan skrip opsional `npm run neon:setup`; provisioning Neon memerlukan sesi autentikasi akun dan tidak dieksekusi otomatis saat build.
 - Menyesuaikan `db:setup` agar membaca `.env` dan `.env.local`.
@@ -47,11 +57,11 @@ Konten publik tidak dimaksudkan sebagai salinan catatan internal bisnis. Jangan 
 
 | Area | Isi | URL |
 |---|---|---|
-| Library | Downloadable release, source code, tools, apps, scripts | `/` → Library |
-| Jurnal Kerja | Worklog, riset, proses, pelajaran, eksperimen | `/` → Rekam kerja; detail `/posts/[slug]` |
-| Ruang Komunitas | Pertanyaan dan diskusi berbasis post | `/` → Komunitas; detail `/posts/[slug]` |
+| Library | Downloadable release, source code, tools, apps, scripts | `/library` |
+| Jurnal Kerja | Worklog, riset, proses, pelajaran, eksperimen | `/journal`; detail `/posts/[slug]` |
+| Ruang Komunitas | Pertanyaan dan diskusi berbasis post | `/community`; detail `/posts/[slug]` |
 | Creator Studio | Kelola release, post, draft, dan komentar | `/admin` |
-| Portfolio & layanan | Karya, template website, konsultasi, dan sistem pendukung | `/#portfolio`, `/#templates`, `/#website-service`, `/#infrastructure` |
+| Portfolio & layanan | Karya, template website, konsultasi, dan sistem pendukung | `/projects`, `/templates`, `/services`, `/infrastructure` |
 
 ### Taksonomi Library
 
@@ -165,10 +175,10 @@ Schema menggunakan `CREATE TABLE IF NOT EXISTS` dan starter posts memakai `ON CO
 
 | Path | Fungsi |
 |---|---|
-| `app/page.tsx` | Homepage, Library, Jurnal Kerja, dan Komunitas |
+| `app/page.tsx` | Homepage overview dan ringkasan proyek |
 | `app/posts/[slug]/page.tsx` | Halaman detail post |
 | `components/library-browser.tsx` | Katalog rilis dan filter kategori |
-| `components/post-browser.tsx` | Feed jurnal, post komunitas, pencarian dan filter |
+| `components/post-browser.tsx` | Feed jurnal/komunitas, pencarian, filter, dan fallback cover kategori |
 | `components/post-detail.tsx` | Konten post dan diskusi/komentar |
 | `components/admin-dashboard.tsx` | CRUD release/post dan moderasi komentar |
 | `app/api/posts/` | API post publik dan komentar |
@@ -198,7 +208,7 @@ Panduan satu-perintah dan alur Vercel: `docs/AUTOMATED_STARTUP.md`. Pada Vercel,
 
 ## Portfolio dan jasa website
 
-Portofolio website, template, jasa konsultasi, dan infrastruktur ditampilkan pada homepage. HERU BALI TOUR tercatat sebagai website live yang diberikan oleh pemilik proyek. WHISKAY-BOT dan AISYAH × NEXORA tetap ditandai sebagai proyek pengembangan. Company Profile dan Product Landing adalah starter template, bukan klaim hasil proyek klien.
+Portofolio ringkas ditampilkan pada homepage; rincian proyek, layanan, template, jurnal, komunitas, dan sistem internal tersedia pada halaman khusus. HERU BALI TOUR tercatat sebagai website live yang diberikan oleh pemilik proyek. WHISKAY-BOT dan AISYAH × NEXORA tetap ditandai sebagai proyek pengembangan. Company Profile dan Product Landing adalah starter template, bukan klaim hasil proyek klien.
 
 - Konsultasi website Razzaq Ventures: WhatsApp `+62 831-9390-5842`.
 - HERU BALI TOUR live: <https://heru-bali-tour-website.vercel.app/>.
@@ -211,7 +221,7 @@ Lihat `docs/PORTFOLIO_AND_SERVICES.md` dan `docs/WORKLOG.md` untuk catatan lengk
 
 Project Neon yang ditentukan pemilik dicatat di `docs/NEON_SETUP.md`. Provisioning Neon (`neon init` / `neon deploy`) tetap merupakan langkah infrastruktur satu kali dengan sesi akun terotorisasi. Setelah pooled `DATABASE_URL` dipasang di `.env.local` dan Vercel, `npm start` / `npm run dev` menyiapkan skema sebelum server lokal berjalan, sedangkan setiap Vercel build menyiapkan skema sebelum `next build`. Lihat `docs/AUTOMATED_STARTUP.md`. Jangan menyimpan database URI, kata sandi, atau API key ke repository.
 
-## Status publikasi v0.5.0
+## Status publikasi v0.6.0
 
 Source Library telah diperbarui dan dikemas untuk ditinjau. Pembaruan ini belum dipublikasikan ke deployment website Library: konteks Vercel yang tersedia pada sesi ini tidak menampilkan team/project yang dapat diakses. Jangan menganggap perubahan pada arsip source otomatis sudah tampil di domain produksi.
 
@@ -221,4 +231,32 @@ Deploy di platform yang mendukung Next.js 16 dan PostgreSQL, misalnya Vercel den
 
 ## QA status
 
-Status v0.5.0 dicatat di `docs/QA_AND_CHANGELOG.md`. Jangan menganggap deployment Neon, migration database, atau end-to-end test berhasil sebelum perintahnya dijalankan dan output-nya dicatat.
+Status v0.6.0 dicatat di `docs/QA_AND_CHANGELOG.md`. Jangan menganggap deployment Neon, migration database, atau end-to-end test berhasil sebelum perintahnya dijalankan dan output-nya dicatat.
+
+## Public website structure (v0.6.0)
+
+The public site is organized into dedicated destinations instead of repeating all content on the home page:
+
+- `/projects` — detailed project register with individual landscape covers, scope, status, and relevant links.
+- `/services` — website and digital development consultation.
+- `/library` — public files, source code, scripts, and releases.
+- `/journal` — chronological development notes and technical worklog.
+- `/community` — discussions, questions, feedback, and collaboration.
+- `/templates` — open website starter templates.
+- `/infrastructure` — only Razzaq Ventures-owned systems and products; third-party vendor consoles are not presented as portfolio work.
+
+The home page is an overview only. It contains concise project summaries and a route to detailed pages. Every featured project has its own landscape cover in `public/images/projects/`. Posts without an uploaded cover use a category-specific landscape fallback. See `docs/PORTFOLIO_INFORMATION_ARCHITECTURE.md`.
+
+
+## Nexora Cloud Member System (v0.7.0)
+
+The member area includes `/register`, `/login`, `/profile`, and an authenticated community feed. The Library frontend calls Nexora only through the server-side `/api/nexora/*` BFF. Configure `NEXORA_CLOUD_URL` and `NEXORA_LIBRARY_INTEGRATION_KEY` in the Library deployment. The integration key is server-only.
+
+The paired Nexora Cloud source adds identity, database-backed sessions, OTP challenges, and social posts/comments/likes/shares. The paired Whiskay-Bot source adds the private OTP send webhook. Deploy Nexora and apply its database migration before deploying Library; configure the shared secrets and bot HTTPS webhook first. See `docs/DEPLOYMENT_AND_SECURITY.md` and the Nexora integration guide. Public registration must remain disabled operationally until the live health check reports database/schema readiness and OTP delivery has been tested with an authorized test number.
+
+
+## v0.7.1 — WHISKAY-BOT Stage 82 record
+
+See `docs/RELEASE-NOTES-v0.7.1.md`, `docs/WORKLOG.md`, and `docs/QA_AND_CHANGELOG.md`. Stage 82 worklog and community discussion are seeded idempotently in `db/schema.sql`; the dedicated landscape cover is `public/images/posts/whiskay-stage82-reliability.svg`.
+
+Stage 82 publication status and migration notes: `docs/STAGE82-PUBLICATION-STATUS.md`.

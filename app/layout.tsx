@@ -5,13 +5,13 @@ import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 
 export const metadata: Metadata = {
-  title: { default: "Arifi Razzaq — Worklog, Portfolio & Public Library", template: "%s | Arifi Razzaq" },
-  description: "Portofolio, jasa pengembangan website Razzaq Ventures, public library, rekam kerja software, bot WhatsApp, AI, dan eksperimen teknologi Arifi Razzaq.",
+  title: { default: "Arifi Razzaq Library — Projects, Products & Documentation", template: "%s | Arifi Razzaq" },
+  description: "Pusat proyek, produk, dokumentasi, layanan digital, dan rekam jejak pengembangan Arifi Razzaq bersama Razzaq Ventures.",
   applicationName: "Arifi Razzaq Worklog & Public Library",
-  keywords: ["Arifi Razzaq", "Razzaq Ventures", "Website Development", "Jasa Pembuatan Website", "Portfolio", "Worklog", "Public Library", "Open Source", "source code", "bot", "software", "robotics", "AI", "tutorial", "aplikasi"],
+  keywords: ["Arifi Razzaq", "Razzaq Ventures", "Website Development", "Jasa Pembuatan Website", "Portfolio", "Project Archive", "Digital Products", "Documentation", "Open Source", "source code", "bot", "software", "robotics", "AI", "tutorial", "aplikasi"],
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000"),
-  openGraph: { title: "Arifi Razzaq — Worklog, Portfolio & Public Library", description: "Portofolio Razzaq Ventures, layanan pengembangan website, rekam kerja, dan arsip digital Arifi Razzaq.", type: "website", locale: "id_ID", siteName: "Arifi Razzaq" },
-  twitter: { card: "summary_large_image", title: "Arifi Razzaq — Worklog, Portfolio & Public Library", description: "Portofolio digital, layanan pembuatan website, jurnal kerja, source code, dan komunitas." },
+  openGraph: { title: "Arifi Razzaq Library — Projects, Products & Documentation", description: "Arsip proyek, produk digital, dokumentasi teknis, dan layanan Razzaq Ventures.", type: "website", locale: "id_ID", siteName: "Arifi Razzaq" },
+  twitter: { card: "summary_large_image", title: "Arifi Razzaq Library — Projects, Products & Documentation", description: "Proyek, produk, dokumentasi, layanan digital, dan rekam jejak Razzaq Ventures." },
 };
 
 export const viewport: Viewport = { themeColor: "#f5f6f3", colorScheme: "light" };

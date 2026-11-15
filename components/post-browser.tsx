@@ -12,13 +12,24 @@ const kindFilters: Array<{ value: "all" | PostKind; label: string }> = [
   { value: "announcement", label: "Pengumuman" },
 ];
 
+function postImage(category: string, kind: PostKind) {
+  const value = category.toLowerCase();
+  if (value.includes("web") || value.includes("tour")) return "/images/projects/heru-bali-tour.jpg";
+  if (value.includes("bot") || value.includes("automation")) return "/images/projects/whiskay-bot.jpg";
+  if (value.includes("ai") || value.includes("robot") || value.includes("embedded") || value.includes("riset")) return "/images/projects/aisyah-nexora.jpg";
+  if (value.includes("game")) return "/images/projects/whiskay-rpg.jpg";
+  if (value.includes("product") || value.includes("creative")) return "/images/projects/lumora.jpg";
+  if (value.includes("software") || value.includes("coding") || value.includes("bot") || value.includes("automation")) return "/images/projects/whiskay-bot.jpg";
+  return "/images/library-workspace.jpg";
+}
+
 function dateLabel(value: string) {
   const date = new Date(value);
   return Number.isNaN(date.getTime()) ? "Tanggal tidak tersedia" : new Intl.DateTimeFormat("id-ID", { day: "numeric", month: "short", year: "numeric" }).format(date);
 }
 
-export function PostBrowser() {
-  const [kind, setKind] = useState<"all" | PostKind>("all");
+export function PostBrowser({ initialKind = "all" }: { initialKind?: "all" | PostKind }) {
+  const [kind, setKind] = useState<"all" | PostKind>(initialKind);
   const [category, setCategory] = useState("Semua");
   const [queryText, setQueryText] = useState("");
   const [posts, setPosts] = useState<PostCard[]>([]);
@@ -51,7 +62,7 @@ export function PostBrowser() {
   }, [kind, category, queryText]);
 
   function resetFilters() {
-    setKind("all");
+    setKind(initialKind);
     setCategory("Semua");
     setQueryText("");
   }
@@ -63,8 +74,8 @@ export function PostBrowser() {
       <div className="section-heading posts-heading">
         <div>
           <span className="eyebrow">WORKLOG · NOTES · COMMUNITY</span>
-          <h2>Rekam kerja & komunitas<span className="accent-dot">.</span></h2>
-          <p>Jejak proses, pembelajaran, eksperimen, dan diskusi terbuka. Bukan hanya hasil akhir.</p>
+          <h2>{initialKind === "community" ? "Ruang komunitas" : initialKind === "journal" ? "Rekam jejak kerja" : "Jurnal & komunitas"}<span className="accent-dot">.</span></h2>
+          <p>{initialKind === "community" ? "Tempat diskusi, berbagi pengalaman, mengajukan pertanyaan, dan bertukar ide." : initialKind === "journal" ? "Catatan perkembangan proyek, keputusan teknis, eksperimen, pembelajaran, dan perubahan versi." : "Jejak proses dan ruang diskusi yang dipisahkan berdasarkan tujuannya."}</p>
         </div>
         <div className="library-count"><strong>{loading ? "—" : posts.length.toString().padStart(2, "0")}</strong><span>POST PUBLIK</span></div>
       </div>
@@ -89,8 +100,8 @@ export function PostBrowser() {
         <div className="post-grid">
           {posts.map((post, index) => (
             <Link href={`/posts/${post.slug}`} className="post-card" key={post.id}>
-              <div className={`post-card-art ${post.coverImageUrl ? "has-post-cover" : ""}`} style={post.coverImageUrl ? { backgroundImage: `linear-gradient(180deg, rgba(25,35,28,.05), rgba(25,35,28,.56)), url("${post.coverImageUrl}")` } : undefined}>
-                {!post.coverImageUrl && <><span className="post-art-index">FIELD NOTE / {String(index + 1).padStart(2, "0")}</span><span className="post-art-symbol">{post.kind === "community" ? "↗" : post.kind === "announcement" ? "✳" : "{ }"}</span></>}
+              <div className={`post-card-art has-post-cover`} style={{ backgroundImage: `linear-gradient(180deg, rgba(25,35,28,.03), rgba(25,35,28,.48)), url("${post.coverImageUrl || postImage(post.category, post.kind)}")` }}>
+                <span className="post-art-index">FIELD NOTE / {String(index + 1).padStart(2, "0")}</span>
                 {post.featured && <span className="featured-label">PILIHAN</span>}
                 <span className="post-type-label">{POST_KIND_LABELS[post.kind]}</span>
               </div>

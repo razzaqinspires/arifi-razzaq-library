@@ -137,3 +137,25 @@ After `npm start`, verify homepage sections, `/website-templates/index.html` and
 ## v0.1.0 — Initial Creator Library MVP
 
 - Searchable category library, release detail, download redirect, likes, ratings, comments, admin login, release CRUD, and PostgreSQL schema.
+
+## v0.6.0 — portfolio structure, dedicated tabs, landscape covers
+
+- PASS: JSON parsing for `package.json`.
+- PASS: all five portfolio image assets exist and are landscape.
+- PASS: dedicated route source files exist for projects, services, journal, community, library, templates, and owned systems.
+- PASS: public showcase component no longer contains the old `SELECTED DIGITAL WORKS` label or a public Neon Console/Vercel provider showcase.
+- PASS: owned-systems page contains only Razzaq Ventures products and project systems.
+- PENDING: `npm run lint`, `npm run typecheck`, production build, and browser test because `node_modules` is not present in this workspace.
+- PENDING: deployment to the public Arifi Razzaq Library website; source package changes do not automatically update the live deployment.
+
+### v0.6.0 dependency-backed check detail
+
+- Global `tsc --noEmit --pretty false` was attempted and could not complete because project dependencies and type packages are not installed in this workspace (`next`, `react`, `react/jsx-runtime`, `pg`, and `@types/node` are unresolved). The output also includes JSX intrinsic-element errors cascading from the missing React types; this is an environment limitation, not a passing typecheck.
+- `npm run build` and ESLint were not run because `node_modules` is absent. Do not treat static file/path checks as a substitute for a Next.js build.
+
+## v0.7.1 — WHISKAY-BOT Stage 82 engineering record (2026-11-15)
+
+- Added the Stage 82 worklog and community discussion seed in `db/schema.sql`, both idempotent by slug.
+- Added separate landscape SVG cover assets for the Journal and Community posts (`whiskay-stage82-reliability.svg` and `whiskay-stage82-community.svg`). These are original vector illustrations, not AI-generated images.
+- Recorded the actual local test evidence: `npm run verify:stage82-all` passed 94/94 tests across Stage 82/81/80/79/75; an additional Stage 75/78/79 run passed 32/32 tests.
+- Production verification, deployment, dependency-backed Library lint/typecheck/build, and database migration against the live database remain pending. This source package does not claim that the community post is already published to the live site.

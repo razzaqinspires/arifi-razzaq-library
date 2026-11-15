@@ -32,7 +32,6 @@ export const POST_CATEGORIES = [
   "Eksperimen & Riset",
   "Riset & Eksperimen",
   "Creative & Content",
-  "Content Creation",
   "Lainnya",
 ] as const;
 

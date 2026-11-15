@@ -77,3 +77,35 @@ Catatan ini adalah rekam jejak perubahan proyek. Status dan hasil tes dicatat se
 ## Prior baseline
 
 The original Library supported downloadable releases, detail pages, engagement actions, anonymous visitor comments, and a password-protected Creator Studio. Existing source and documented behavior should be preserved unless a specific migration is required.
+
+## 2026-11-14 — v0.6.0 portfolio architecture correction
+
+**Scope:** Remove repeated portfolio content, stop presenting third-party infrastructure consoles as public portfolio items, split content into dedicated navigation pages, and add landscape visual covers to portfolio and post cards.
+
+- Replaced `SELECTED DIGITAL WORKS` with a project-focused section and unique project descriptions.
+- Removed public Neon Console and Vercel provider cards from the home page.
+- Added separate routes: `/projects`, `/services`, `/journal`, `/community`, `/library`, `/templates`, and `/infrastructure`.
+- Clarified journal purpose (traceable development history) separately from community purpose (discussion, questions, feedback, collaboration).
+- `/infrastructure` now lists only owned Razzaq Ventures systems: WHISKAY-BOT, AISYAH × NEXORA, WHISKAY RPG, and Arifi Razzaq Library.
+- Added five landscape cover assets for HERU BALI TOUR, WHISKAY-BOT, AISYAH × NEXORA, WHISKAY RPG, and LUMÓRA. Generated covers are illustrative art, not product screenshots.
+- Added category-specific landscape fallbacks for public posts without custom covers.
+- Added Tour & Travel starter template and updated navigation/footer labels.
+
+**Verification:** image assets and route files were created; static source and path checks are recorded in the release QA note. Dependency-backed lint/typecheck/build and live deployment still require an environment with installed packages and authorized deployment access.
+
+**Additional v0.6.0 verification note:** `node --check` passed for the existing `.mjs` scripts; package JSON, route presence, image dimensions, showcase copy, and owned-systems content checks passed. Global `tsc --noEmit` was attempted but failed because this workspace has no installed Next.js, React, PostgreSQL, or Node type dependencies. Production build, ESLint, browser tests, and deployment remain pending.
+
+## 2026-11-15 — WHISKAY-BOT v2.35.58 Stage 82: SPR audit contention and menu response recovery
+
+**Scope:** Record the next WHISKAY-BOT iteration based on the supplied production `.accesscheck` output and SPR lock timeout logs.
+
+- Separated SPR audit reads from mutation writes. `list`, `stats`, and `findOutbound` now read the atomically replaced JSON file without acquiring a persistent write lock or rewriting the file.
+- Added batch receipt updates. Duplicate status events are coalesced, statuses are monotonic, and untracked/unchanged receipts do not rewrite the audit file.
+- Updated Baileys `messages.update` and `message-receipt.update` listeners to submit one receipt batch per event.
+- Added owner-only read-only `.sprhealth` / `.spraudithealth` diagnostics and extended `.accesscheck` with SPR lock/write-pressure indicators.
+- Added a bounded quick-menu fallback for slow full-menu rendering; `.menu full` requests the full render path.
+- Preserved the Stage 81 OTP gateway in `src/index.js` and did not modify API keys, OTP secrets, WhatsApp auth/session data, owner records, or ban records.
+- Verified the uploaded OBRA contributor source and the preserved `vendor/library/obra/obra-original.cjs` have identical SHA-256 bytes. The original contributor file was not edited; the existing adapter and command surface remain separate.
+- Added a Stage 82 journal entry and a community discussion seed, each with its own original landscape SVG cover (`whiskay-stage82-reliability.svg` and `whiskay-stage82-community.svg`). The covers are hand-authored vector illustrations; AI image generation was unavailable in this session.
+
+**Local verification:** `npm run verify:stage82-all` passed 94/94 tests across Stage 82, Stage 81, Stage 80, Stage 79, and Stage 75. An additional Stage 75/78/79 run passed 32/32 tests. Changed-file syntax checks passed. Live production diagnostics, full `npm test`, dependency-backed build/lint, and public Library deployment were not performed in this workspace. Upstream research also recorded Baileys issue #2901 (rc13/rc14 forced session refresh report) and the closed PR #2372 review caveats; these were documented, not patched into the vendored dependency.

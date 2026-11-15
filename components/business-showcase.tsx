@@ -1,199 +1,25 @@
-const WHATSAPP_URL =
-  "https://wa.me/6283193905842?text=Halo%20Razzaq%20Ventures%2C%20saya%20ingin%20konsultasi%20pembuatan%20website.";
+import Link from "next/link";
 
 const projects = [
-  {
-    index: "01",
-    name: "HERU BALI TOUR",
-    type: "Website · Tour & Transport",
-    status: "Published website",
-    description:
-      "Website katalog layanan tour dan transport dengan jalur pemesanan langsung melalui WhatsApp. Dibangun sebagai proyek website klien pertama yang dipublikasikan.",
-    href: "https://heru-bali-tour-website.vercel.app/",
-    action: "Buka website",
-    featured: true,
-  },
-  {
-    index: "02",
-    name: "WHISKAY-BOT",
-    type: "Software · WhatsApp Automation",
-    status: "In development",
-    description:
-      "Bot WhatsApp modular berbasis Node.js dan Baileys, dengan sistem plugin, command discovery, serta pengelolaan fitur dan energi pengguna.",
-    href: "https://github.com/razzaqinspires/whiskay-bot",
-    action: "Lihat repositori",
-    featured: false,
-  },
-  {
-    index: "03",
-    name: "AISYAH × NEXORA",
-    type: "AI · Android Application",
-    status: "In development",
-    description:
-      "Asisten AI dengan aplikasi Android, identitas pengguna, persistence memory, context engine, dan backend Node.js–PostgreSQL.",
-    href: null,
-    action: "Catatan proyek",
-    featured: false,
-  },
-];
-
-const templates = [
-  {
-    number: "T-01",
-    title: "Tour & Travel",
-    description:
-      "Katalog armada, detail layanan, informasi perjalanan, dan pemesanan melalui WhatsApp.",
-    state: "Live example",
-    detail: "Contoh terpublikasi: HERU BALI TOUR",
-    href: "https://heru-bali-tour-website.vercel.app/",
-    action: "Lihat website live",
-  },
-  {
-    number: "T-02",
-    title: "Company Profile",
-    description:
-      "Profil perusahaan, layanan, portofolio, keunggulan, FAQ, dan formulir kontak.",
-    state: "Starter concept",
-    detail: "Struktur awal siap disesuaikan dengan identitas bisnis",
-    href: "/website-templates/company-profile/index.html",
-    action: "Buka template",
-  },
-  {
-    number: "T-03",
-    title: "Product & Brand Landing Page",
-    description:
-      "Landing page produk, katalog, cerita brand, galeri, dan tautan menuju marketplace.",
-    state: "Starter concept",
-    detail: "Struktur awal untuk brand dan UMKM",
-    href: "/website-templates/product-landing/index.html",
-    action: "Buka template",
-  },
+  { slug: "heru-bali-tour", name: "HERU BALI TOUR", category: "Website · Tour & Transport", status: "Published", image: "/images/projects/heru-bali-tour.jpg", description: "Website layanan tour dan transport Bali dengan katalog armada, informasi layanan, FAQ, dan alur permintaan pemesanan melalui WhatsApp.", href: "https://heru-bali-tour-website.vercel.app/", action: "Kunjungi website" },
+  { slug: "whiskay-bot", name: "WHISKAY-BOT", category: "Software · WhatsApp Automation", status: "In development", image: "/images/projects/whiskay-bot.jpg", description: "Bot WhatsApp modular berbasis Node.js dan Baileys dengan arsitektur plugin, command discovery, downloader, dan Smart Energy System.", href: "https://github.com/razzaqinspires/whiskay-bot", action: "Lihat repositori" },
+  { slug: "aisyah-nexora", name: "AISYAH × NEXORA", category: "AI · Android · Backend", status: "In development", image: "/images/projects/aisyah-nexora.jpg", description: "Asisten AI dan aplikasi Android dengan autentikasi pengguna, persistent memory, memory governance, context engine, serta backend Node.js dan PostgreSQL.", href: null, action: "Dokumentasi internal" },
+  { slug: "whiskay-rpg", name: "WHISKAY RPG", category: "Game · 3D · Open World", status: "Prototype development", image: "/images/projects/whiskay-rpg.jpg", description: "Konsep RPG open-world isekai berbasis Next.js dan React Three Fiber dengan karakter 3D, sistem animasi, asset loading, dan companion experience.", href: null, action: "Dokumentasi internal" },
+  { slug: "lumora", name: "LUMÓRA", category: "Product · Aromatherapy", status: "Product launched", image: "/images/projects/lumora.jpg", description: "Brand produk Razzaq Ventures dengan produk awal Lumóra Aromatherapy Candle — Lavender, termasuk identitas kemasan dan pemasaran e-commerce.", href: "https://www.tokopedia.com/", action: "Katalog marketplace" },
 ];
 
 export function BusinessShowcase() {
   return (
-    <>
-      <section className="showcase-section" id="portfolio">
-        <div className="shell">
-          <div className="section-heading showcase-heading">
-            <div>
-              <span className="eyebrow">SELECTED DIGITAL WORKS</span>
-              <h2>Portofolio & rekam jejak.</h2>
-              <p>Proyek yang sudah dipublikasikan dan sistem yang masih dikembangkan.</p>
-            </div>
-            <span className="showcase-side-note">RAZZAQ VENTURES / DIGITAL WORKS</span>
-          </div>
-
-          <div className="project-grid">
-            {projects.map((project) => (
-              <article className={`project-card${project.featured ? " project-card-featured" : ""}`} key={project.index}>
-                <div className="project-card-top">
-                  <span className="project-index">PROJECT / {project.index}</span>
-                  <span className={`project-status${project.featured ? " status-live" : ""}`}>
-                    <i /> {project.status}
-                  </span>
-                </div>
-                <div className={`project-art project-art-${project.index}`} aria-hidden="true">
-                  <span className="project-art-mark">{project.name === "HERU BALI TOUR" ? "HBT" : project.name === "WHISKAY-BOT" ? "W/" : "NXR"}</span>
-                  <span className="project-art-caption">{project.type}</span>
-                </div>
-                <div className="project-card-copy">
-                  <span className="project-type">{project.type}</span>
-                  <h3>{project.name}</h3>
-                  <p>{project.description}</p>
-                  {project.href ? (
-                    <a href={project.href} target="_blank" rel="noopener noreferrer" className="project-link">
-                      {project.action} <span>↗</span>
-                    </a>
-                  ) : (
-                    <span className="project-internal-note">{project.action} · dokumentasi internal</span>
-                  )}
-                </div>
-              </article>
-            ))}
-          </div>
+    <section className="showcase-section" id="portfolio">
+      <div className="shell">
+        <div className="section-heading showcase-heading"><div><span className="eyebrow">PROJECTS BY RAZZAQ VENTURES</span><h2>Proyek yang benar-benar kami kerjakan.</h2><p>Setiap kartu menunjukkan satu proyek berbeda, bidang, status, dan hasil yang dapat diperiksa.</p></div><Link className="text-button" href="/projects">Lihat seluruh proyek ↗</Link></div>
+        <div className="project-grid project-grid-visual">
+          {projects.map((project) => <article className="project-card visual-project-card" key={project.slug}>
+            <Link href={`/projects#${project.slug}`} className="project-image-link" aria-label={`Lihat detail ${project.name}`}><img className="project-cover-image" src={project.image} alt={`Visual landscape ${project.name}`} loading="lazy" /></Link>
+            <div className="project-card-copy"><div className="project-card-meta"><span className="project-type">{project.category}</span><span className="project-status">{project.status}</span></div><h3>{project.name}</h3><p>{project.description}</p><Link className="project-link" href={`/projects#${project.slug}`}>Detail proyek <span>↗</span></Link></div>
+          </article>)}
         </div>
-      </section>
-
-      <section className="template-section" id="templates">
-        <div className="shell">
-          <div className="section-heading">
-            <div>
-              <span className="eyebrow">OPEN WEBSITE TEMPLATES</span>
-              <h2>Mulai dari struktur yang tepat.</h2>
-              <p>Template terbuka untuk dipelajari dan dikembangkan sesuai kebutuhan bisnis.</p>
-            </div>
-          </div>
-          <div className="template-grid">
-            {templates.map((template) => (
-              <article className="template-card" key={template.number}>
-                <div className="template-card-top"><span>{template.number}</span><span>{template.state}</span></div>
-                <div className="template-wireframe" aria-hidden="true">
-                  <div className="wireframe-nav"><i /><i /><i /></div>
-                  <div className="wireframe-hero"><b /><span /><span /></div>
-                  <div className="wireframe-columns"><i /><i /><i /></div>
-                </div>
-                <h3>{template.title}</h3>
-                <p>{template.description}</p>
-                <small>{template.detail}</small>
-                <a className="project-link template-open-link" href={template.href} target="_blank" rel="noopener noreferrer">{template.action} <span>↗</span></a>
-              </article>
-            ))}
-          </div>
-          <p className="template-disclaimer">Keterangan: hanya HERU BALI TOUR yang tercatat sebagai contoh website live pada halaman ini. Company Profile dan Product Landing Page masih berupa starter concept, bukan proyek klien yang telah selesai.</p>
-        </div>
-      </section>
-
-      <section className="service-section" id="website-service">
-        <div className="shell service-panel">
-          <div className="service-copy">
-            <span className="eyebrow">WEBSITE DEVELOPMENT CONSULTANCY</span>
-            <h2>Bisnis Anda membutuhkan website yang jelas dan profesional.</h2>
-            <p>Razzaq Ventures membantu perencanaan, desain, pengembangan, integrasi kontak, dan publikasi website untuk bisnis, layanan, maupun produk.</p>
-            <div className="service-contact-line"><span>CONSULTATION VIA WHATSAPP</span><strong>+62 831-9390-5842</strong></div>
-          </div>
-          <div className="service-action">
-            <span className="service-monogram">RV<span>.</span></span>
-            <p>Konsultasikan kebutuhan website dan cakupan proyek Anda.</p>
-            <a className="button-primary service-button" href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
-              Hubungi konsultan <span>↗</span>
-            </a>
-          </div>
-        </div>
-      </section>
-
-      <section className="infrastructure-section" id="infrastructure">
-        <div className="shell">
-          <div className="section-heading">
-            <div>
-              <span className="eyebrow">SYSTEMS & INFRASTRUCTURE</span>
-              <h2>Di balik setiap produk digital.</h2>
-              <p>Catatan teknologi yang mendukung pengembangan proyek Razzaq Ventures.</p>
-            </div>
-          </div>
-          <div className="infrastructure-grid">
-            <article className="infrastructure-card">
-              <span className="infra-label">DATABASE / POSTGRESQL</span>
-              <h3>Neon Database</h3>
-              <p>Project database untuk penyimpanan data aplikasi. Konfigurasi layanan dan integrasi runtime masih menunggu proses CLI, autentikasi akun, deployment, serta pengujian koneksi.</p>
-              <dl><div><dt>Project</dt><dd>bold-pond-23834459</dd></div><div><dt>Branch</dt><dd>production</dd></div></dl>
-              <a href="https://console.neon.tech/app/projects/bold-pond-23834459/branches/br-fragrant-feather-azns5f5c" target="_blank" rel="noopener noreferrer" className="project-link">Buka Neon Console <span>↗</span></a>
-            </article>
-            <article className="infrastructure-card">
-              <span className="infra-label">DEPLOYMENT / WEB HOSTING</span>
-              <h3>Vercel</h3>
-              <p>Platform deployment untuk website Next.js. HERU BALI TOUR telah memiliki alamat website publik.</p>
-              <a href="https://heru-bali-tour-website.vercel.app/" target="_blank" rel="noopener noreferrer" className="project-link">Lihat website live <span>↗</span></a>
-            </article>
-            <article className="infrastructure-card">
-              <span className="infra-label">AUTOMATION / NODE.JS</span>
-              <h3>WHISKAY-BOT</h3>
-              <p>Infrastruktur otomasi WhatsApp berbasis plugin. Dokumentasi dan pengembangan modul dicatat sebagai bagian dari rekam kerja software.</p>
-              <a href="https://github.com/razzaqinspires/whiskay-bot" target="_blank" rel="noopener noreferrer" className="project-link">Repositori proyek <span>↗</span></a>
-            </article>
-          </div>
-        </div>
-      </section>
-    </>
+      </div>
+    </section>
   );
 }

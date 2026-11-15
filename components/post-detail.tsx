@@ -6,6 +6,17 @@ import { useEffect, useState } from "react";
 import { POST_KIND_LABELS } from "@/lib/content";
 import type { CommentItem, PostDetail } from "@/lib/types";
 
+function postImage(category: string, kind: PostDetail["kind"]) {
+  const value = category.toLowerCase();
+  if (value.includes("web") || value.includes("tour")) return "/images/projects/heru-bali-tour.jpg";
+  if (value.includes("bot") || value.includes("automation")) return "/images/projects/whiskay-bot.jpg";
+  if (value.includes("ai") || value.includes("robot") || value.includes("embedded") || value.includes("riset")) return "/images/projects/aisyah-nexora.jpg";
+  if (value.includes("game")) return "/images/projects/whiskay-rpg.jpg";
+  if (value.includes("product") || value.includes("creative")) return "/images/projects/lumora.jpg";
+  if (value.includes("software") || value.includes("coding") || value.includes("bot") || value.includes("automation")) return "/images/projects/whiskay-bot.jpg";
+  return "/images/library-workspace.jpg";
+}
+
 function formatDate(value: string) {
   const date = new Date(value);
   return Number.isNaN(date.getTime()) ? "Tanggal tidak tersedia" : new Intl.DateTimeFormat("id-ID", { dateStyle: "long" }).format(date);
@@ -55,17 +66,17 @@ export function PostDetailView({ slug }: { slug: string }) {
   }
 
   if (loading) return <main className="shell detail-loading"><div className="skeleton-line" /><div className="skeleton-block" /></main>;
-  if (error || !post) return <main className="shell state-panel error-panel detail-error"><strong>Post tidak tersedia</strong><p>{error || "Post ini mungkin telah dihapus atau belum dipublikasikan."}</p><Link href="/#worklog" className="text-button">← Kembali ke rekam kerja</Link></main>;
+  if (error || !post) return <main className="shell state-panel error-panel detail-error"><strong>Post tidak tersedia</strong><p>{error || "Post ini mungkin telah dihapus atau belum dipublikasikan."}</p><Link href="/journal" className="text-button">← Kembali ke rekam jejak</Link></main>;
 
   return (
     <main className="shell post-detail-page">
-      <div className="breadcrumbs"><Link href="/">Beranda</Link><span>/</span><Link href="/#worklog">Rekam kerja</Link><span>/</span><strong>{post.title}</strong></div>
+      <div className="breadcrumbs"><Link href="/">Beranda</Link><span>/</span><Link href={post.kind === "community" ? "/community" : "/journal"}>{post.kind === "community" ? "Komunitas" : "Rekam jejak"}</Link><span>/</span><strong>{post.title}</strong></div>
       <article className="post-article">
         <header className="post-article-header">
           <div className="release-meta"><span>{POST_KIND_LABELS[post.kind]}</span><span>{post.category}</span><span>{formatDate(post.createdAt)}</span></div>
           <h1>{post.title}</h1>
           <p className="post-article-excerpt">{post.excerpt}</p>
-          {post.coverImageUrl && <div className="post-article-cover" style={{ backgroundImage: `url("${post.coverImageUrl}")` }} role="img" aria-label={`Cover ${post.title}`} />}
+          <div className="post-article-cover" style={{ backgroundImage: `linear-gradient(180deg,rgba(0,0,0,.02),rgba(0,0,0,.08)),url("${post.coverImageUrl || postImage(post.category, post.kind)}")` }} role="img" aria-label={`Cover landscape ${post.title}`} />
         </header>
         <div className="post-article-content">{post.content}</div>
         {post.tags.length > 0 && <div className="tag-list post-tags">{post.tags.map((tag) => <span key={tag}>#{tag}</span>)}</div>}
@@ -82,7 +93,7 @@ export function PostDetailView({ slug }: { slug: string }) {
         {notice && <p className="form-notice">{notice}</p>}
         <div className="comment-list">{post.comments.length ? post.comments.map((comment: CommentItem) => <article className="comment-item" key={comment.id}><div className="comment-avatar">{comment.name.slice(0, 1).toUpperCase()}</div><div><div className="comment-heading"><strong>{comment.name}</strong><time>{formatDate(comment.createdAt)}</time></div><p>{comment.body}</p></div></article>) : <p className="muted-text no-comments">Belum ada komentar. Jadilah orang pertama yang memulai diskusi.</p>}</div>
       </section>
-      <div className="back-to-library"><Link href="/#worklog">← Kembali ke jurnal dan komunitas</Link></div>
+      <div className="back-to-library"><Link href={post.kind === "community" ? "/community" : "/journal"}>← Kembali ke {post.kind === "community" ? "komunitas" : "rekam jejak"}</Link></div>
     </main>
   );
 }
