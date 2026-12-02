@@ -710,6 +710,60 @@
         "README.md"
       ],
       "limits": "README menggambarkan fitur dan struktur statis; login disebut demo + production hook, sehingga autentikasi produksi dan integrasi layanan eksternal belum terverifikasi."
+    },
+    {
+      "name": "aniverse-pro",
+      "summary": "![Next.js](https://img.shields.io/badge/Next.js%2014-App%20Router-black?logo=nextdotjs) ![TypeScript](https://img.shields.io/badge/TypeScript-5.6-blue?logo=typescript) ![Auth](https://img.shields.io/badge/next-auth-Google%20%2B%20Demo-green)",
+      "stack": "Manifest belum diperiksa; ringkasan bersumber dari README.",
+      "files": [
+        "README.md"
+      ],
+      "limits": "README diambil langsung dari branch default. Belum dilakukan source-script review, runtime test, security audit, atau verifikasi deployment.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "4bf70379f84792ed8bdaf3ca4c7c9814c82f0583",
+          "archived": false
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
+    },
+    {
+      "name": "ARGUS",
+      "summary": "`ARGUS` adalah alat intelijen yang dirancang untuk melakukan pengintaian dan analisis data secara senyap, sebuah proyek yang lahir dari warisan Dr. Arifi Razzaq. - Crawler web yang tidak terdeteksi. - Analisis data mentah untuk mendeteksi pola.",
+      "stack": "Manifest belum diperiksa; ringkasan bersumber dari README.",
+      "files": [
+        "README.md"
+      ],
+      "limits": "README diambil langsung dari branch default. Belum dilakukan source-script review, runtime test, security audit, atau verifikasi deployment.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "25b2581180dc0fc419cd11174b4a26d2ffe81125",
+          "archived": false
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
+    },
+    {
+      "name": "ARGUS-v2",
+      "summary": "ARGUS v2 is a self-hosting web crawler designed for continuous intelligence gathering. It exposes an API that allows other systems (like HYDRA) to query its status and task it with new crawling operations. - **Continuous Operation**: Runs as a server. - **API Endpoints**: Provides a status endpoint for monitoring and a crawl endpoint for tasks.",
+      "stack": "Manifest belum diperiksa; ringkasan bersumber dari README.",
+      "files": [
+        "README.md"
+      ],
+      "limits": "README diambil langsung dari branch default. Belum dilakukan source-script review, runtime test, security audit, atau verifikasi deployment.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "138685a54c9d2382e820b7c6ec58742266d3fe47",
+          "archived": false
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
     }
   ]
 }
