@@ -1045,6 +1045,324 @@
       ],
       "review_status": "readme-reviewed",
       "readme_present": true
+    },
+    {
+      "name": "vyro-instagram-publisher",
+      "summary": "**Release:** 1.3.0 · **Python:** 3.11+ · **Integration:** official Meta Instagram Platform APIs. Publisher ini adalah komponen operator/internal. Website publik `vyro-media-library-site` tidak boleh memanggil service ini, menyimpan token, atau menampilkan tombol publikasi internal. - Mendukung single image, feed video, Reels, dan carousel campuran (2–10 item).",
+      "stack": "Stack perlu ditetapkan dari manifest; README dan daftar source snapshot sudah tersedia.",
+      "files": [
+        "README.md",
+        "docs/GITHUB_RELEASE_COMMANDS.md",
+        "docs/INTEGRATION_CONTRACT.md",
+        "examples/carousel_manifest.json",
+        "examples/reel_manifest.json",
+        "scripts/git-upload.sh",
+        "src/vyro_instagram_publisher/cli.py",
+        "src/vyro_instagram_publisher/job_ledger.py",
+        "src/vyro_instagram_publisher/models.py",
+        "src/vyro_instagram_publisher/workflow.py",
+        "tests/test_workflow.py"
+      ],
+      "limits": "Snapshot README, docs, source, contoh, atau tests dicatat sesuai daftar file yang tersedia. Pada tahap ini belum dilakukan analisis mendalam semua source atau eksekusi test.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "32b2f6c054a3b259ad6cb544eef44fde51cdc64c",
+          "archived": true
+        },
+        {
+          "path": "docs/GITHUB_RELEASE_COMMANDS.md",
+          "blob_sha": "c44c7576aef5ffa13b047a00666b656c2257e22c",
+          "archived": true
+        },
+        {
+          "path": "docs/INTEGRATION_CONTRACT.md",
+          "blob_sha": "d80980922c7ae7f148467a8ef31e9b6104e88136",
+          "archived": true
+        },
+        {
+          "path": "examples/carousel_manifest.json",
+          "blob_sha": "a5c1ef1d17a400da29761f47c10e068f6bfe279d",
+          "archived": true
+        },
+        {
+          "path": "examples/reel_manifest.json",
+          "blob_sha": "bafa797d2e68de575ae0d603403ecf4f8b87d030",
+          "archived": true
+        },
+        {
+          "path": "scripts/git-upload.sh",
+          "blob_sha": "5f88ab514ce7a70a5143454e9ae9d5eaf79685f3",
+          "archived": true
+        },
+        {
+          "path": "src/vyro_instagram_publisher/cli.py",
+          "blob_sha": "53248eafa9c18dc2bb6ddee03a90d01ae636257f",
+          "archived": true
+        },
+        {
+          "path": "src/vyro_instagram_publisher/job_ledger.py",
+          "blob_sha": "94de58f31d9e82bf67b6c97874a97ad5e89e9ccf",
+          "archived": true
+        },
+        {
+          "path": "src/vyro_instagram_publisher/models.py",
+          "blob_sha": "890c6c9e05cbfd9d0ab6d2bb349cda0f8e2c78ae",
+          "archived": true
+        },
+        {
+          "path": "src/vyro_instagram_publisher/workflow.py",
+          "blob_sha": "3888e50289e3aae2452658e81072a7c9b7f0ec27",
+          "archived": true
+        },
+        {
+          "path": "tests/test_workflow.py",
+          "blob_sha": "9a07b472385debb23506622a2a6ed1bd64031a02",
+          "archived": true
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
+    },
+    {
+      "name": "vyro-publishing-scheduler",
+      "summary": "**Release:** 1.2.0 · **Python:** 3.11+ · **Storage:** SQLite WAL. This is an internal queue and analytics component. It is not connected to the public VYRO Media Library website. Live publication remains the responsibility of `vyro-instagram-publisher` and requires its own operator approval. - New jobs start at `PENDING_APPROVAL` and cannot be claimed.",
+      "stack": "Stack perlu ditetapkan dari manifest; README dan daftar source snapshot sudah tersedia.",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "src/vyro_publishing_scheduler/cli.py",
+        "src/vyro_publishing_scheduler/store.py",
+        "tests/test_store.py"
+      ],
+      "limits": "Snapshot README, docs, source, contoh, atau tests dicatat sesuai daftar file yang tersedia. Pada tahap ini belum dilakukan analisis mendalam semua source atau eksekusi test.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "49a54305de9c2853891bfda38d151765f2b7b0b8",
+          "archived": true
+        },
+        {
+          "path": "CHANGELOG.md",
+          "blob_sha": "20c3aaa44ff68af8e1c272acab6e228102c81c7b",
+          "archived": true
+        },
+        {
+          "path": "src/vyro_publishing_scheduler/cli.py",
+          "blob_sha": "4b072f439c3ca0c745f1652c2d51e98d1edeb98f",
+          "archived": true
+        },
+        {
+          "path": "src/vyro_publishing_scheduler/store.py",
+          "blob_sha": "33cc94ff3a21ccdee7499b0a79c08021d752b63e",
+          "archived": true
+        },
+        {
+          "path": "tests/test_store.py",
+          "blob_sha": "f49ff7d9a2a1ac15791fc9a9bdb1aacf611b49f8",
+          "archived": true
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
+    },
+    {
+      "name": "vyro-script-intake",
+      "summary": "Validated, versioned brief intake for VYRO MEDIA's content production pipeline. - Validate a content brief and normalize it to a stable JSON contract. - Validate content identity, content pillar, audience, duration, hook, narration, CTA, source URLs, claims to verify, template selection, and asset references.",
+      "stack": "Stack perlu ditetapkan dari manifest; README dan daftar source snapshot sudah tersedia.",
+      "files": [
+        "README.md",
+        "examples/brief_umkm.json",
+        "src/vyro_script_intake/api.py",
+        "src/vyro_script_intake/cli.py",
+        "src/vyro_script_intake/models.py",
+        "tests/test_models.py"
+      ],
+      "limits": "Snapshot README, docs, source, contoh, atau tests dicatat sesuai daftar file yang tersedia. Pada tahap ini belum dilakukan analisis mendalam semua source atau eksekusi test.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "acd1a2dcdf02a83679a7664dfbe89b4aa9549c21",
+          "archived": true
+        },
+        {
+          "path": "examples/brief_umkm.json",
+          "blob_sha": "b4c81b388d1b33226dec41d2c849340c9e32af94",
+          "archived": true
+        },
+        {
+          "path": "src/vyro_script_intake/api.py",
+          "blob_sha": "b9a1e99c81a2168b2bc53464df9a873137ab4ecb",
+          "archived": true
+        },
+        {
+          "path": "src/vyro_script_intake/cli.py",
+          "blob_sha": "305857c977f44fbd6928b91d659a1436c64339fe",
+          "archived": true
+        },
+        {
+          "path": "src/vyro_script_intake/models.py",
+          "blob_sha": "fe77375d51ce43bdede9448c26f4f93ff22ce638",
+          "archived": true
+        },
+        {
+          "path": "tests/test_models.py",
+          "blob_sha": "57e6838278efb9e0b963b7528c0606cfd5d2e5bd",
+          "archived": true
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
+    },
+    {
+      "name": "vyro-video-render-engine",
+      "summary": "**Release:** 1.3.0 · **Python:** 3.11+ · **Renderer:** FFmpeg · **Default master:** H.264 MP4 VYRO Video Render Engine is the server-side rendering component for VYRO MEDIA Creative Studio. Version 1.3 adds a multi-track timeline contract while retaining the v1.2 ContentPackage adapter for existing AI Content Engine workflows. - Renders a multi-track timeline containing video, still images, title overlays and multipl",
+      "stack": "Stack perlu ditetapkan dari manifest; README dan daftar source snapshot sudah tersedia.",
+      "files": [
+        "README.md",
+        "docs/API.md",
+        "docs/MIGRATION_1.2_TO_1.3.md",
+        "docs/TIMELINE_SCHEMA.md",
+        "examples/timeline.json",
+        "src/vyro_video_render_engine/api.py",
+        "src/vyro_video_render_engine/cli.py",
+        "src/vyro_video_render_engine/models.py",
+        "src/vyro_video_render_engine/renderer.py",
+        "tests/test_api.py",
+        "tests/test_renderer.py"
+      ],
+      "limits": "Snapshot README, docs, source, contoh, atau tests dicatat sesuai daftar file yang tersedia. Pada tahap ini belum dilakukan analisis mendalam semua source atau eksekusi test.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "b6bb2a2a9450876c7f5903db253c4150f6631e8b",
+          "archived": true
+        },
+        {
+          "path": "docs/API.md",
+          "blob_sha": "49cfad68db833e61793e7d9b2d9c32b74e9bff19",
+          "archived": true
+        },
+        {
+          "path": "docs/MIGRATION_1.2_TO_1.3.md",
+          "blob_sha": "adaeca999a46b5b85a6c7b1f67e9f2e04f7b1ca1",
+          "archived": true
+        },
+        {
+          "path": "docs/TIMELINE_SCHEMA.md",
+          "blob_sha": "d3d10b1d8597692fc6c4f893766bea1cc98ce421",
+          "archived": true
+        },
+        {
+          "path": "examples/timeline.json",
+          "blob_sha": "948e7f1c2864907a247d1eff9fcc416b410c5f5e",
+          "archived": true
+        },
+        {
+          "path": "src/vyro_video_render_engine/api.py",
+          "blob_sha": "10a8e51db2696ee4621322deb6c862d92f5e8314",
+          "archived": true
+        },
+        {
+          "path": "src/vyro_video_render_engine/cli.py",
+          "blob_sha": "c47da5b66ba8cd3df09ae2a7a6dc9d3421738eab",
+          "archived": true
+        },
+        {
+          "path": "src/vyro_video_render_engine/models.py",
+          "blob_sha": "56ee8be4ffa7d6ff919c7aae84fa3368fb7c6258",
+          "archived": true
+        },
+        {
+          "path": "src/vyro_video_render_engine/renderer.py",
+          "blob_sha": "4f74480b697b63b69e8a06d3e4b4c58e32fe6638",
+          "archived": true
+        },
+        {
+          "path": "tests/test_api.py",
+          "blob_sha": "84590292945cc4f041063ba619b87744d5cfc62a",
+          "archived": true
+        },
+        {
+          "path": "tests/test_renderer.py",
+          "blob_sha": "6296941a6ed20d0fafc833502c0bc7794f2d1348",
+          "archived": true
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
+    },
+    {
+      "name": "wa-bot-panel",
+      "summary": "A local multi-user control panel for running the official `razzaqinspires/wa-bot-esm` open-source bot. Every browser session gets an isolated workspace: workspaces/",
+      "stack": "Stack perlu ditetapkan dari manifest; README dan daftar source snapshot sudah tersedia.",
+      "files": [
+        "README.md"
+      ],
+      "limits": "Snapshot README, docs, source, contoh, atau tests dicatat sesuai daftar file yang tersedia. Pada tahap ini belum dilakukan analisis mendalam semua source atau eksekusi test.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "b5e1ef96d7a68c3bb7482b69acb3744a346215b5",
+          "archived": true
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
+    },
+    {
+      "name": "whiskay-instagram-growth",
+      "summary": "**Versi 0.10.39 — Isolated Contributed Library · Kata Bang Windah Image Canvas** **Tanggal:** 10 November 2026 **Runtime:** Node.js 22.5–22.x · npm 10+ · Python 3.11+ untuk adapter Instagram",
+      "stack": "Stack perlu ditetapkan dari manifest; README dan daftar source snapshot sudah tersedia.",
+      "files": [
+        "README.md"
+      ],
+      "limits": "Snapshot README, docs, source, contoh, atau tests dicatat sesuai daftar file yang tersedia. Pada tahap ini belum dilakukan analisis mendalam semua source atau eksekusi test.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "1b6b5f80b8f524fc597cc18faebd245eca810896",
+          "archived": true
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
+    },
+    {
+      "name": "xara-ai",
+      "summary": "> *Bijak dan Cerdas untuk Masa Depan* | *🧠 Civilizational Cognitive Runtime* ![XARA AI](https://img.shields.io/badge/XARA%20AI-v5.0.0-blue?style=for-the-badge&logo=ai) ![Status](https://img.shields.io/badge/Status-online-brightgreen?style=flat-square)",
+      "stack": "Stack perlu ditetapkan dari manifest; README dan daftar source snapshot sudah tersedia.",
+      "files": [
+        "README.md"
+      ],
+      "limits": "Snapshot README, docs, source, contoh, atau tests dicatat sesuai daftar file yang tersedia. Pada tahap ini belum dilakukan analisis mendalam semua source atau eksekusi test.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "16ef13eba749df6a121b9ba6243c4eec9944d5a7",
+          "archived": true
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
+    },
+    {
+      "name": "xarvionex",
+      "summary": "title: Xarvionex Core emoji: 🧠 colorFrom: purple",
+      "stack": "Stack perlu ditetapkan dari manifest; README dan daftar source snapshot sudah tersedia.",
+      "files": [
+        "README.md"
+      ],
+      "limits": "Snapshot README, docs, source, contoh, atau tests dicatat sesuai daftar file yang tersedia. Pada tahap ini belum dilakukan analisis mendalam semua source atau eksekusi test.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "3a9de2eed00806ef4d5524cf4eae69dbc515cca2",
+          "archived": true
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
     }
   ]
 }
