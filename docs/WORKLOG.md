@@ -115,7 +115,7 @@ The original Library supported downloadable releases, detail pages, engagement a
 
 **Scope:** Turn `/next` into the internal project-record destination and populate the Library with fetched GitHub repository evidence rather than relying on a manually maintained static repository list.
 
-- Refreshed the GitHub metadata manifest for all 100 repositories visible to the connected account, including visibility, default branch, repository size, URL and audit status.
+- Refreshed the GitHub metadata manifest for 100 repositories returned by the account listing plus one directly confirmed repository, including visibility, default branch, repository size, URL and audit status.
 - Fetched and reviewed README files for 20 selected projects; created structured dossier records with source-derived summaries, stacks, inspected files and known limitations.
 - Fetched and preserved 20 README snapshots under `archive/github-source/<repository>/README.md`.
 - Fetched and preserved selected executable sources: Arifi Library startup/build/database/integration-check scripts, Nexora Cloud bootstrap, and VYRO Media catalog validator/API guard/content/voice proxy files.
