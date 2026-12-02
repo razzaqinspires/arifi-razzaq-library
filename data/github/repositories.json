@@ -15,7 +15,15 @@
       "archived": false,
       "url": "https://github.com/razzaqinspires/A-Boat-That-Seeks-Out-Friends",
       "audit_status": "readme-reviewed",
-      "source_files_reviewed": true
+      "source_files_reviewed": true,
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 3,
+      "source_archived_paths": [
+        "README.md",
+        "main.js",
+        "package.json"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1126592038",
@@ -27,7 +35,21 @@
       "archived": false,
       "url": "https://github.com/razzaqinspires/AION",
       "audit_status": "readme-reviewed",
-      "source_files_reviewed": true
+      "source_files_reviewed": true,
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 9,
+      "source_archived_paths": [
+        "ATURAN_KOLABORASI.md",
+        "ETHICAL_PROTOCOL.md",
+        "README.md",
+        "genesis.sh",
+        "index.js",
+        "package.json",
+        "system/commands/inject.js",
+        "system/limbs/py_bridge/animate_svd.py",
+        "system/limbs/py_bridge/search_engine.py"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1126299888",
@@ -38,7 +60,15 @@
       "size_kb": 0,
       "archived": false,
       "url": "https://github.com/razzaqinspires/aion-config",
-      "audit_status": "empty-or-no-files"
+      "audit_status": "empty-or-no-files",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "owner.txt"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-08.json"
+      ]
     },
     {
       "id": "1127311514",
@@ -50,7 +80,16 @@
       "archived": false,
       "url": "https://github.com/razzaqinspires/aion-landing",
       "audit_status": "readme-reviewed",
-      "source_files_reviewed": true
+      "source_files_reviewed": true,
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 2,
+      "source_archived_paths": [
+        "README.md",
+        "package.json"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-02.json"
+      ]
     },
     {
       "id": "1135631604",
@@ -62,7 +101,16 @@
       "archived": false,
       "url": "https://github.com/razzaqinspires/aion-native-core",
       "audit_status": "readme-reviewed",
-      "source_files_reviewed": true
+      "source_files_reviewed": true,
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 2,
+      "source_archived_paths": [
+        "README.md",
+        "package.json"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-02.json"
+      ]
     },
     {
       "id": "1443631491",
@@ -73,7 +121,13 @@
       "size_kb": 101,
       "archived": false,
       "url": "https://github.com/razzaqinspires/aisyah-nexora-android",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1085678938",
@@ -85,7 +139,16 @@
       "archived": false,
       "url": "https://github.com/razzaqinspires/alma-ai",
       "audit_status": "readme-reviewed",
-      "source_files_reviewed": true
+      "source_files_reviewed": true,
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 2,
+      "source_archived_paths": [
+        "README.md",
+        "package.json"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-02.json"
+      ]
     },
     {
       "id": "1449509851",
@@ -97,7 +160,15 @@
       "archived": false,
       "url": "https://github.com/razzaqinspires/animaxp",
       "audit_status": "readme-reviewed",
-      "source_files_reviewed": true
+      "source_files_reviewed": true,
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-02.json"
+      ]
     },
     {
       "id": "1448514543",
@@ -108,7 +179,13 @@
       "size_kb": 161,
       "archived": false,
       "url": "https://github.com/razzaqinspires/aniverse-pro",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1090348121",
@@ -119,7 +196,16 @@
       "size_kb": 5780,
       "archived": false,
       "url": "https://github.com/razzaqinspires/arcones-bot",
-      "audit_status": "source-reviewed-no-readme"
+      "audit_status": "source-reviewed-no-readme",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 2,
+      "source_archived_paths": [
+        "index.js",
+        "package.json"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-08.json"
+      ]
     },
     {
       "id": "1045591271",
@@ -130,7 +216,13 @@
       "size_kb": 1,
       "archived": false,
       "url": "https://github.com/razzaqinspires/ARGUS",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1045642226",
@@ -141,7 +233,13 @@
       "size_kb": 3,
       "archived": false,
       "url": "https://github.com/razzaqinspires/ARGUS-v2",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1054066171",
@@ -152,7 +250,17 @@
       "size_kb": 13,
       "archived": false,
       "url": "https://github.com/razzaqinspires/arifi-01-protocol-runner",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 3,
+      "source_archived_paths": [
+        "README.md",
+        "pyproject.toml",
+        "requirements.txt"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-03.json"
+      ]
     },
     {
       "id": "1449931126",
@@ -163,7 +271,17 @@
       "size_kb": 5479,
       "archived": false,
       "url": "https://github.com/razzaqinspires/arifi-razzaq-library",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 5,
+      "source_archived_paths": [
+        "README.md",
+        "scripts/build.mjs",
+        "scripts/launch.mjs",
+        "scripts/setup-db.mjs",
+        "scripts/test-nexora-integration.mjs"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1469522426",
@@ -174,7 +292,13 @@
       "size_kb": 49,
       "archived": false,
       "url": "https://github.com/razzaqinspires/artificial-consciousness-component",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1331541671",
@@ -185,7 +309,16 @@
       "size_kb": 10,
       "archived": false,
       "url": "https://github.com/razzaqinspires/arzzq-picks",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 2,
+      "source_archived_paths": [
+        "README.txt",
+        "src/index.js"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-03.json"
+      ]
     },
     {
       "id": "1334203984",
@@ -196,7 +329,16 @@
       "size_kb": 5,
       "archived": false,
       "url": "https://github.com/razzaqinspires/arzzq-picks-admin",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 2,
+      "source_archived_paths": [
+        "README.txt",
+        "src/index.js"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-03.json"
+      ]
     },
     {
       "id": "1135601171",
@@ -207,7 +349,18 @@
       "size_kb": 53,
       "archived": false,
       "url": "https://github.com/razzaqinspires/Axiom-AI-in-the-Boat",
-      "audit_status": "source-reviewed-no-readme"
+      "audit_status": "source-reviewed-no-readme",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 4,
+      "source_archived_paths": [
+        "index.js",
+        "package.json",
+        "src/main.js",
+        "src/plugins/tools/inspector.js"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-03.json"
+      ]
     },
     {
       "id": "1476378080",
@@ -218,7 +371,11 @@
       "size_kb": 16,
       "archived": false,
       "url": "https://github.com/razzaqinspires/axiom-lm",
-      "audit_status": "metadata-only"
+      "audit_status": "metadata-only",
+      "source_archive_status": "not-archived",
+      "source_archived_file_count": 0,
+      "source_archived_paths": [],
+      "source_archive_batches": []
     },
     {
       "id": "1439994083",
@@ -229,7 +386,17 @@
       "size_kb": 20,
       "archived": false,
       "url": "https://github.com/razzaqinspires/baileys-consciousness-bot",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 3,
+      "source_archived_paths": [
+        "README.md",
+        "index.js",
+        "package.json"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-03.json"
+      ]
     },
     {
       "id": "1151929252",
@@ -240,7 +407,17 @@
       "size_kb": 78,
       "archived": false,
       "url": "https://github.com/razzaqinspires/bengkel-backend-api",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 3,
+      "source_archived_paths": [
+        "README.md",
+        "package.json",
+        "src/server.js"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-03.json"
+      ]
     },
     {
       "id": "1300506035",
@@ -251,7 +428,15 @@
       "size_kb": 15091,
       "archived": false,
       "url": "https://github.com/razzaqinspires/Birthday-Lydia",
-      "audit_status": "metadata-only"
+      "audit_status": "metadata-only",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "package.json"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-06.json"
+      ]
     },
     {
       "id": "1135642745",
@@ -262,7 +447,16 @@
       "size_kb": 130,
       "archived": false,
       "url": "https://github.com/razzaqinspires/CEO-style-WhatsApp-bot-by-Arifi-Razzaq",
-      "audit_status": "metadata-only"
+      "audit_status": "metadata-only",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 2,
+      "source_archived_paths": [
+        "main.js",
+        "package.json"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-06.json"
+      ]
     },
     {
       "id": "1011949851",
@@ -273,7 +467,13 @@
       "size_kb": 334,
       "archived": false,
       "url": "https://github.com/razzaqinspires/cerebrum-ai-framework",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1476315272",
@@ -284,7 +484,18 @@
       "size_kb": 21397,
       "archived": false,
       "url": "https://github.com/razzaqinspires/claude-ai-connector-skill",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 6,
+      "source_archived_paths": [
+        "README.md",
+        "SKILL.md",
+        "docs/DEPENDENCIES_VERIFIED_2026-11-29.md",
+        "docs/RELEASE_AUDIT_v1.9.0.md",
+        "scripts/doctor.py",
+        "scripts/release_audit.py"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1150452710",
@@ -295,7 +506,16 @@
       "size_kb": 47,
       "archived": false,
       "url": "https://github.com/razzaqinspires/cobamulai-freelance-landing",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 2,
+      "source_archived_paths": [
+        "README.md",
+        "package.json"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-04.json"
+      ]
     },
     {
       "id": "1344275716",
@@ -306,7 +526,17 @@
       "size_kb": 13,
       "archived": false,
       "url": "https://github.com/razzaqinspires/courier-route-memory",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 3,
+      "source_archived_paths": [
+        "README.md",
+        "package.json",
+        "server.js"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-04.json"
+      ]
     },
     {
       "id": "1104528241",
@@ -317,7 +547,11 @@
       "size_kb": 124286,
       "archived": false,
       "url": "https://github.com/razzaqinspires/cuankita-market",
-      "audit_status": "metadata-only"
+      "audit_status": "metadata-only",
+      "source_archive_status": "not-archived",
+      "source_archived_file_count": 0,
+      "source_archived_paths": [],
+      "source_archive_batches": []
     },
     {
       "id": "1052715768",
@@ -328,7 +562,13 @@
       "size_kb": 387,
       "archived": false,
       "url": "https://github.com/razzaqinspires/donation-portofolio",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1045939662",
@@ -339,7 +579,17 @@
       "size_kb": 1,
       "archived": false,
       "url": "https://github.com/razzaqinspires/ECHO",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 3,
+      "source_archived_paths": [
+        "README.md",
+        "go.mod",
+        "main.go"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-04.json"
+      ]
     },
     {
       "id": "1432864093",
@@ -350,7 +600,18 @@
       "size_kb": 17,
       "archived": false,
       "url": "https://github.com/razzaqinspires/egg-calculator",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 4,
+      "source_archived_paths": [
+        "README.md",
+        "package.json",
+        "public/app.js",
+        "server.js"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-04.json"
+      ]
     },
     {
       "id": "1045606641",
@@ -361,7 +622,17 @@
       "size_kb": 1,
       "archived": false,
       "url": "https://github.com/razzaqinspires/EIDOLON",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 3,
+      "source_archived_paths": [
+        "README.md",
+        "go.mod",
+        "main.go"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-04.json"
+      ]
     },
     {
       "id": "1022945755",
@@ -372,7 +643,16 @@
       "size_kb": 100,
       "archived": false,
       "url": "https://github.com/razzaqinspires/genesis-core",
-      "audit_status": "metadata-only"
+      "audit_status": "metadata-only",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 2,
+      "source_archived_paths": [
+        "package.json",
+        "src/main.js"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-05.json"
+      ]
     },
     {
       "id": "1343710171",
@@ -383,7 +663,13 @@
       "size_kb": 7,
       "archived": false,
       "url": "https://github.com/razzaqinspires/github-repo-intelligence",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1457689814",
@@ -394,7 +680,13 @@
       "size_kb": 11,
       "archived": false,
       "url": "https://github.com/razzaqinspires/heru-bali-tour-website",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1045634772",
@@ -405,7 +697,13 @@
       "size_kb": 126512,
       "archived": false,
       "url": "https://github.com/razzaqinspires/HYDRA",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1135588170",
@@ -416,7 +714,12 @@
       "size_kb": 0,
       "archived": false,
       "url": "https://github.com/razzaqinspires/I-live-What-awareness-is-this",
-      "audit_status": "metadata-only"
+      "audit_status": "metadata-only",
+      "source_archive_status": "empty-repository",
+      "source_archived_file_count": 0,
+      "source_archived_paths": [],
+      "source_archive_batches": [],
+      "source_archive_note": "GitHub Git Trees returned HTTP 409: Git Repository is empty."
     },
     {
       "id": "1312937637",
@@ -427,7 +730,13 @@
       "size_kb": 1972,
       "archived": false,
       "url": "https://github.com/razzaqinspires/ig-bot-notoken",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1312915109",
@@ -438,7 +747,17 @@
       "size_kb": 7,
       "archived": false,
       "url": "https://github.com/razzaqinspires/ig-bot-webhook",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 3,
+      "source_archived_paths": [
+        "README.md",
+        "package.json",
+        "server.js"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-05.json"
+      ]
     },
     {
       "id": "1480164273",
@@ -450,7 +769,13 @@
       "archived": false,
       "url": "https://github.com/razzaqinspires/indonesian-voice-studio",
       "audit_status": "readme-reviewed",
-      "inventory_source": "direct repository lookup"
+      "inventory_source": "direct repository lookup",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1052533094",
@@ -461,7 +786,19 @@
       "size_kb": 12,
       "archived": false,
       "url": "https://github.com/razzaqinspires/konversi-pro",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 5,
+      "source_archived_paths": [
+        "CHANGELOG.md",
+        "README.md",
+        "bin/cli.js",
+        "package.json",
+        "src/index.js"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-05.json"
+      ]
     },
     {
       "id": "1135639252",
@@ -472,7 +809,16 @@
       "size_kb": 407,
       "archived": false,
       "url": "https://github.com/razzaqinspires/lily-bot-WhatsApp-by-Arifi-Razzaq",
-      "audit_status": "metadata-only"
+      "audit_status": "metadata-only",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 2,
+      "source_archived_paths": [
+        "index.js",
+        "package.json"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-05.json"
+      ]
     },
     {
       "id": "1070708001",
@@ -483,7 +829,18 @@
       "size_kb": 151445,
       "archived": false,
       "url": "https://github.com/razzaqinspires/lyra-llm",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 6,
+      "source_archived_paths": [
+        "README.md",
+        "lyra-core.mjs",
+        "lyra-upgrader.mjs",
+        "src/jobs/quarantine_test_and_repair.js",
+        "train_lora.py",
+        "training_webhook.py"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1022839614",
@@ -494,7 +851,13 @@
       "size_kb": 38602,
       "archived": false,
       "url": "https://github.com/razzaqinspires/metacognitive-nexus",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1152767307",
@@ -505,7 +868,13 @@
       "size_kb": 33,
       "archived": false,
       "url": "https://github.com/razzaqinspires/mexa-frontend",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1045697253",
@@ -516,7 +885,13 @@
       "size_kb": 22,
       "archived": false,
       "url": "https://github.com/razzaqinspires/MIMIR",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1134577595",
@@ -527,7 +902,13 @@
       "size_kb": 23,
       "archived": false,
       "url": "https://github.com/razzaqinspires/Minicraft-Bot-On-Telegram",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1230670726",
@@ -538,7 +919,15 @@
       "size_kb": 4,
       "archived": false,
       "url": "https://github.com/razzaqinspires/my-assets",
-      "audit_status": "metadata-only"
+      "audit_status": "metadata-only",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "index.html"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-08.json"
+      ]
     },
     {
       "id": "1230674800",
@@ -549,7 +938,15 @@
       "size_kb": 1,
       "archived": false,
       "url": "https://github.com/razzaqinspires/my-assets-admin",
-      "audit_status": "metadata-only"
+      "audit_status": "metadata-only",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "index.html"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-08.json"
+      ]
     },
     {
       "id": "1025890321",
@@ -560,7 +957,12 @@
       "size_kb": 0,
       "archived": false,
       "url": "https://github.com/razzaqinspires/nemesis-protocol",
-      "audit_status": "metadata-only"
+      "audit_status": "metadata-only",
+      "source_archive_status": "empty-repository",
+      "source_archived_file_count": 0,
+      "source_archived_paths": [],
+      "source_archive_batches": [],
+      "source_archive_note": "GitHub Git Trees returned HTTP 409: Git Repository is empty."
     },
     {
       "id": "1016116422",
@@ -571,7 +973,13 @@
       "size_kb": 34,
       "archived": false,
       "url": "https://github.com/razzaqinspires/neuralsim-framework",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1457740588",
@@ -582,7 +990,14 @@
       "size_kb": 100,
       "archived": false,
       "url": "https://github.com/razzaqinspires/nexora-cloud",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 2,
+      "source_archived_paths": [
+        "README.md",
+        "scripts/bootstrap.mjs"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1352781650",
@@ -593,7 +1008,13 @@
       "size_kb": 8469,
       "archived": false,
       "url": "https://github.com/razzaqinspires/nexora-whatsapp-bot",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1135693560",
@@ -604,7 +1025,12 @@
       "size_kb": 0,
       "archived": false,
       "url": "https://github.com/razzaqinspires/nexus-anime",
-      "audit_status": "metadata-only"
+      "audit_status": "metadata-only",
+      "source_archive_status": "empty-repository",
+      "source_archived_file_count": 0,
+      "source_archived_paths": [],
+      "source_archive_batches": [],
+      "source_archive_note": "GitHub Git Trees returned HTTP 409: Git Repository is empty."
     },
     {
       "id": "1326430068",
@@ -615,7 +1041,13 @@
       "size_kb": 143,
       "archived": false,
       "url": "https://github.com/razzaqinspires/nova-cee-bot",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1463787278",
@@ -626,7 +1058,28 @@
       "size_kb": 5944,
       "archived": false,
       "url": "https://github.com/razzaqinspires/ocha-lidya-whatsapp-bot",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 16,
+      "source_archived_paths": [
+        "README.md",
+        "docs/AI_ENGINE.md",
+        "docs/AI_MODEL_CATALOG.md",
+        "docs/AUTO_GIT_SYNC.md",
+        "docs/CODE_LAB.md",
+        "docs/CONFIGURATION.md",
+        "docs/HOT_RELOAD.md",
+        "docs/PRIVATE_RUNTIME_EXTRACTION.md",
+        "docs/RELEASE_REPORT_1.10.60.md",
+        "docs/TWO_BASE_RELEASE.md",
+        "scripts/ac-git-setup.js",
+        "scripts/git-setup.js",
+        "src/ai/model-catalog-worker.js",
+        "src/core/plugin-loader.js",
+        "src/core/source-batch.js",
+        "test/hot-reload-batch.test.js"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1045580317",
@@ -637,7 +1090,13 @@
       "size_kb": 4,
       "archived": false,
       "url": "https://github.com/razzaqinspires/ORACLE",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1100207251",
@@ -648,7 +1107,13 @@
       "size_kb": 130,
       "archived": false,
       "url": "https://github.com/razzaqinspires/portofolio",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1226166687",
@@ -659,7 +1124,15 @@
       "size_kb": 1534,
       "archived": false,
       "url": "https://github.com/razzaqinspires/portofolio-kerja",
-      "audit_status": "metadata-only"
+      "audit_status": "metadata-only",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "index.html"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-08.json"
+      ]
     },
     {
       "id": "1071264555",
@@ -670,7 +1143,15 @@
       "size_kb": 15,
       "archived": false,
       "url": "https://github.com/razzaqinspires/project-lazarus",
-      "audit_status": "metadata-only"
+      "audit_status": "metadata-only",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "requirements.txt"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-06.json"
+      ]
     },
     {
       "id": "1045567657",
@@ -681,7 +1162,13 @@
       "size_kb": 4,
       "archived": false,
       "url": "https://github.com/razzaqinspires/prometheus-validator",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1047321938",
@@ -692,7 +1179,13 @@
       "size_kb": 9307,
       "archived": false,
       "url": "https://github.com/razzaqinspires/prometheus-wa-bot",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1052683462",
@@ -703,7 +1196,13 @@
       "size_kb": 32072,
       "archived": false,
       "url": "https://github.com/razzaqinspires/pushup-counter",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1441004072",
@@ -714,7 +1213,13 @@
       "size_kb": 27,
       "archived": false,
       "url": "https://github.com/razzaqinspires/razzaq-adzan-engine",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1065827917",
@@ -725,7 +1230,13 @@
       "size_kb": 4102,
       "archived": false,
       "url": "https://github.com/razzaqinspires/razzaq-pretty",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1414010161",
@@ -736,7 +1247,13 @@
       "size_kb": 20,
       "archived": false,
       "url": "https://github.com/razzaqinspires/razzaq-ventures-platform",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1135686478",
@@ -747,7 +1264,17 @@
       "size_kb": 149,
       "archived": false,
       "url": "https://github.com/razzaqinspires/rise-crystal-WhatsApp-bot-made-by-Arifi-Razzaq-",
-      "audit_status": "metadata-only"
+      "audit_status": "metadata-only",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 3,
+      "source_archived_paths": [
+        "index.js",
+        "main.js",
+        "package.json"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-05.json"
+      ]
     },
     {
       "id": "1057236140",
@@ -758,7 +1285,11 @@
       "size_kb": 100,
       "archived": false,
       "url": "https://github.com/razzaqinspires/rise-crystals",
-      "audit_status": "metadata-only"
+      "audit_status": "metadata-only",
+      "source_archive_status": "not-archived",
+      "source_archived_file_count": 0,
+      "source_archived_paths": [],
+      "source_archive_batches": []
     },
     {
       "id": "1130916782",
@@ -769,7 +1300,13 @@
       "size_kb": 1586,
       "archived": false,
       "url": "https://github.com/razzaqinspires/roco-ai",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1135637989",
@@ -780,7 +1317,17 @@
       "size_kb": 200,
       "archived": false,
       "url": "https://github.com/razzaqinspires/RPG-War-Game-on-WhatsApp-Bot",
-      "audit_status": "metadata-only"
+      "audit_status": "metadata-only",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 3,
+      "source_archived_paths": [
+        "main.js",
+        "package.json",
+        "services/index.js"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-08.json"
+      ]
     },
     {
       "id": "1414036133",
@@ -791,7 +1338,12 @@
       "size_kb": 0,
       "archived": false,
       "url": "https://github.com/razzaqinspires/rv-owner-control-bundle",
-      "audit_status": "metadata-only"
+      "audit_status": "metadata-only",
+      "source_archive_status": "empty-repository",
+      "source_archived_file_count": 0,
+      "source_archived_paths": [],
+      "source_archive_batches": [],
+      "source_archive_note": "GitHub Git Trees returned HTTP 409: Git Repository is empty."
     },
     {
       "id": "1070445263",
@@ -802,7 +1354,16 @@
       "size_kb": 47,
       "archived": false,
       "url": "https://github.com/razzaqinspires/seca-aegis",
-      "audit_status": "metadata-only"
+      "audit_status": "metadata-only",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 2,
+      "source_archived_paths": [
+        "main.js",
+        "package.json"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-06.json"
+      ]
     },
     {
       "id": "1072747483",
@@ -813,7 +1374,16 @@
       "size_kb": 22,
       "archived": false,
       "url": "https://github.com/razzaqinspires/seca-aegis-final",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 2,
+      "source_archived_paths": [
+        "README.md",
+        "package.json"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-06.json"
+      ]
     },
     {
       "id": "1074507439",
@@ -824,7 +1394,19 @@
       "size_kb": 178,
       "archived": false,
       "url": "https://github.com/razzaqinspires/sentience-engine",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 5,
+      "source_archived_paths": [
+        "README.md",
+        "package.json",
+        "src/index.js",
+        "src/orchestrator.js",
+        "src/schemas/event.schema.js"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-06.json"
+      ]
     },
     {
       "id": "1345017719",
@@ -835,7 +1417,13 @@
       "size_kb": 4482,
       "archived": false,
       "url": "https://github.com/razzaqinspires/share-text-tracker",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1033147662",
@@ -846,7 +1434,13 @@
       "size_kb": 5,
       "archived": false,
       "url": "https://github.com/razzaqinspires/signal-framework",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1064410535",
@@ -857,7 +1451,17 @@
       "size_kb": 11,
       "archived": false,
       "url": "https://github.com/razzaqinspires/spirit-bot",
-      "audit_status": "metadata-only"
+      "audit_status": "metadata-only",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 3,
+      "source_archived_paths": [
+        "scripts/zafkiel-core.js",
+        "scripts/zafkiel-mission.js",
+        "server.js"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-07.json"
+      ]
     },
     {
       "id": "1135685023",
@@ -868,7 +1472,17 @@
       "size_kb": 53,
       "archived": false,
       "url": "https://github.com/razzaqinspires/sports-WhatsApp-bot-",
-      "audit_status": "metadata-only"
+      "audit_status": "metadata-only",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 3,
+      "source_archived_paths": [
+        "app.js",
+        "index.js",
+        "package.json"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-07.json"
+      ]
     },
     {
       "id": "1135524061",
@@ -879,7 +1493,18 @@
       "size_kb": 17256,
       "archived": false,
       "url": "https://github.com/razzaqinspires/Synaptic-Business-Beckend-Multi-Dimensional",
-      "audit_status": "metadata-only"
+      "audit_status": "metadata-only",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 4,
+      "source_archived_paths": [
+        "package.json",
+        "synaptic-core/package.json",
+        "synaptic-orchestrator/package.json",
+        "synaptic-transport-layer/package.json"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-07.json"
+      ]
     },
     {
       "id": "1439937539",
@@ -890,7 +1515,13 @@
       "size_kb": 22,
       "archived": false,
       "url": "https://github.com/razzaqinspires/teamdrop-portal",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1130918880",
@@ -901,7 +1532,13 @@
       "size_kb": 591,
       "archived": false,
       "url": "https://github.com/razzaqinspires/tesla-radix",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1135676736",
@@ -912,7 +1549,16 @@
       "size_kb": 1776,
       "archived": false,
       "url": "https://github.com/razzaqinspires/Traine-Management-in-WhatsApp-bots",
-      "audit_status": "metadata-only"
+      "audit_status": "metadata-only",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 2,
+      "source_archived_paths": [
+        "package.json",
+        "src/index.js"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-07.json"
+      ]
     },
     {
       "id": "1063016386",
@@ -923,7 +1569,13 @@
       "size_kb": 109,
       "archived": false,
       "url": "https://github.com/razzaqinspires/vrzaq",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1025943134",
@@ -934,7 +1586,17 @@
       "size_kb": 40,
       "archived": false,
       "url": "https://github.com/razzaqinspires/vrzaq-protocol-core",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 3,
+      "source_archived_paths": [
+        "README.md",
+        "package.json",
+        "src/index.ts"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-07.json"
+      ]
     },
     {
       "id": "1468601297",
@@ -945,7 +1607,13 @@
       "size_kb": 25,
       "archived": false,
       "url": "https://github.com/razzaqinspires/vyro-ai-content-engine",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1468606817",
@@ -956,7 +1624,13 @@
       "size_kb": 27,
       "archived": false,
       "url": "https://github.com/razzaqinspires/vyro-ai-voice-studio",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1468614885",
@@ -967,7 +1641,26 @@
       "size_kb": 42,
       "archived": false,
       "url": "https://github.com/razzaqinspires/vyro-instagram-publisher",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 12,
+      "source_archived_paths": [
+        "README.md",
+        "docs/GITHUB_RELEASE_COMMANDS.md",
+        "docs/INTEGRATION_CONTRACT.md",
+        "examples/carousel_manifest.json",
+        "examples/reel_manifest.json",
+        "pyproject.toml",
+        "scripts/git-upload.sh",
+        "src/vyro_instagram_publisher/cli.py",
+        "src/vyro_instagram_publisher/job_ledger.py",
+        "src/vyro_instagram_publisher/models.py",
+        "src/vyro_instagram_publisher/workflow.py",
+        "tests/test_workflow.py"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-09.json"
+      ]
     },
     {
       "id": "1468761453",
@@ -978,7 +1671,17 @@
       "size_kb": 9511,
       "archived": false,
       "url": "https://github.com/razzaqinspires/vyro-media-library-site",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 5,
+      "source_archived_paths": [
+        "README.md",
+        "api/v1/content.js",
+        "api/v1/voice.js",
+        "scripts/validate_library.py",
+        "server/api-guard.js"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1468618237",
@@ -989,7 +1692,20 @@
       "size_kb": 18,
       "archived": false,
       "url": "https://github.com/razzaqinspires/vyro-publishing-scheduler",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 6,
+      "source_archived_paths": [
+        "CHANGELOG.md",
+        "README.md",
+        "pyproject.toml",
+        "src/vyro_publishing_scheduler/cli.py",
+        "src/vyro_publishing_scheduler/store.py",
+        "tests/test_store.py"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-09.json"
+      ]
     },
     {
       "id": "1468609107",
@@ -1000,7 +1716,21 @@
       "size_kb": 13,
       "archived": false,
       "url": "https://github.com/razzaqinspires/vyro-script-intake",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 7,
+      "source_archived_paths": [
+        "README.md",
+        "examples/brief_umkm.json",
+        "pyproject.toml",
+        "src/vyro_script_intake/api.py",
+        "src/vyro_script_intake/cli.py",
+        "src/vyro_script_intake/models.py",
+        "tests/test_models.py"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-09.json"
+      ]
     },
     {
       "id": "1468611505",
@@ -1011,7 +1741,27 @@
       "size_kb": 70,
       "archived": false,
       "url": "https://github.com/razzaqinspires/vyro-video-render-engine",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 13,
+      "source_archived_paths": [
+        "README.md",
+        "docs/API.md",
+        "docs/MIGRATION_1.2_TO_1.3.md",
+        "docs/TIMELINE_SCHEMA.md",
+        "examples/timeline.json",
+        "pyproject.toml",
+        "scripts/make_demo_media.py",
+        "src/vyro_video_render_engine/api.py",
+        "src/vyro_video_render_engine/cli.py",
+        "src/vyro_video_render_engine/models.py",
+        "src/vyro_video_render_engine/renderer.py",
+        "tests/test_api.py",
+        "tests/test_renderer.py"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-09.json"
+      ]
     },
     {
       "id": "1343900651",
@@ -1022,7 +1772,13 @@
       "size_kb": 5,
       "archived": false,
       "url": "https://github.com/razzaqinspires/wa-bot-esm",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1343905584",
@@ -1033,7 +1789,17 @@
       "size_kb": 13,
       "archived": false,
       "url": "https://github.com/razzaqinspires/wa-bot-panel",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 3,
+      "source_archived_paths": [
+        "README.md",
+        "package.json",
+        "panel/server.js"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-09.json"
+      ]
     },
     {
       "id": "1427260182",
@@ -1044,7 +1810,13 @@
       "size_kb": 2680,
       "archived": false,
       "url": "https://github.com/razzaqinspires/whiskay-bot",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1449521938",
@@ -1055,7 +1827,19 @@
       "size_kb": 872,
       "archived": false,
       "url": "https://github.com/razzaqinspires/whiskay-instagram-growth",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 5,
+      "source_archived_paths": [
+        "README.md",
+        "docs/ARCHITECTURE.md",
+        "package.json",
+        "scripts/check-source.mjs",
+        "scripts/doctor.mjs"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-10.json"
+      ]
     },
     {
       "id": "1427422026",
@@ -1066,7 +1850,13 @@
       "size_kb": 4792,
       "archived": false,
       "url": "https://github.com/razzaqinspires/whiskay-rpg-companion",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": []
     },
     {
       "id": "1323645795",
@@ -1077,7 +1867,18 @@
       "size_kb": 548,
       "archived": false,
       "url": "https://github.com/razzaqinspires/xara-ai",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 4,
+      "source_archived_paths": [
+        "README.md",
+        "index.js",
+        "package.json",
+        "src/bootstrap/index.js"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-10.json"
+      ]
     },
     {
       "id": "1141173327",
@@ -1088,7 +1889,21 @@
       "size_kb": 686,
       "archived": false,
       "url": "https://github.com/razzaqinspires/xarvionex",
-      "audit_status": "readme-reviewed"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 7,
+      "source_archived_paths": [
+        "README.md",
+        "core/api/main.py",
+        "docs/architecture/anatomy.md",
+        "docs/architecture/soul_map.md",
+        "docs/guides/commands.md",
+        "requirements.txt",
+        "workers/biocore-worker/main.py"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-10.json"
+      ]
     },
     {
       "id": "1284672397",
@@ -1099,7 +1914,16 @@
       "size_kb": 71,
       "archived": false,
       "url": "https://github.com/razzaqinspires/xarvionex-official-web",
-      "audit_status": "metadata-only"
+      "audit_status": "metadata-only",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 2,
+      "source_archived_paths": [
+        "package.json",
+        "src/index.js"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-07.json"
+      ]
     },
     {
       "id": "1448508663",
@@ -1110,7 +1934,15 @@
       "size_kb": 5835,
       "archived": false,
       "url": "https://github.com/razzaqinspires/yoru-anime",
-      "audit_status": "metadata-only"
+      "audit_status": "metadata-only",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "app.js"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-08.json"
+      ]
     },
     {
       "id": "1448517646",
@@ -1121,7 +1953,26 @@
       "size_kb": 5,
       "archived": false,
       "url": "https://github.com/razzaqinspires/zenith-anime",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 2,
+      "source_archived_paths": [
+        "README.md",
+        "package.json"
+      ],
+      "source_archive_batches": [
+        "2026-12-02-batch-08.json"
+      ]
     }
-  ]
+  ],
+  "source_coverage": {
+    "total_repositories": 101,
+    "source_snapshotted": 94,
+    "readme_reviewed": 74,
+    "source_snapshotted_without_readme": 20,
+    "empty_repositories": 4,
+    "bundle_file_entries": 119,
+    "bundle_count": 9,
+    "snapshot_policy": "UTF-8 source snapshots and upstream Git blob SHAs; secrets, sessions, runtime data and binary assets excluded."
+  }
 }
