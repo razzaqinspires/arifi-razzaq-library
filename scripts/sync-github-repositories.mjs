@@ -102,14 +102,15 @@ function mergeRepository(repo, previous) {
     inventory_status: "active",
     last_seen_at: NOW,
     audit_status: previous?.audit_status || "metadata-only",
-    source_archive_status: previous?.source_archive_status ||
-      ((repo.visibility || (repo.private ? "private" : "public")) === "private" ? "private-source-excluded" : "metadata-only"),
-    source_archived_file_count: previous?.source_archived_file_count || 0,
-    source_archived_paths: previous?.source_archived_paths || [],
-    source_archive_batches: previous?.source_archive_batches || [],
+    source_archive_status: (repo.visibility || (repo.private ? "private" : "public")) === "private"
+      ? "private-source-excluded"
+      : (previous?.source_archive_status || "metadata-only"),
+    source_archived_file_count: (repo.visibility || (repo.private ? "private" : "public")) === "private" ? 0 : (previous?.source_archived_file_count || 0),
+    source_archived_paths: (repo.visibility || (repo.private ? "private" : "public")) === "private" ? [] : (previous?.source_archived_paths || []),
+    source_archive_batches: (repo.visibility || (repo.private ? "private" : "public")) === "private" ? [] : (previous?.source_archive_batches || []),
     readme_snapshot_status: previous?.readme_snapshot_status || "not-fetched",
     readme_snapshot_path: previous?.readme_snapshot_path || null,
-    source_snapshot_count: previous?.source_snapshot_count || 0,
+    source_snapshot_count: (repo.visibility || (repo.private ? "private" : "public")) === "private" ? 0 : (previous?.source_snapshot_count || 0),
   };
 }
 
