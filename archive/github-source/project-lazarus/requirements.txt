@@ -1,0 +1,7 @@
+numpy
+scipy
+qiskit
+tensorflow
+pytorch
+plotly
+matplotlib
