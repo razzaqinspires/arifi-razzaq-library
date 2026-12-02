@@ -144,3 +144,16 @@ The original Library supported downloadable releases, detail pages, engagement a
 - Reconciled `data/github/repositories.json` audit status to match the dossier records.
 - Updated source audit register with the additional 18 dossiers and consolidated coverage counts.
 - README capture is not a full implementation, dependency, test, security, or production-deployment audit. Selected scripts and manifests remain identified separately.
+
+
+## 2026-12-02 — v0.9.0 expanded GitHub source archive
+
+- Reconciled the 101-repository inventory with the current dossier index: 81 dossiers, 74 README snapshots, 24 metadata-only repositories, one empty repository record, and two source-reviewed/no-README records.
+- Added selected fetched source to the archive for VYRO Instagram Publisher, VYRO Publishing Scheduler, VYRO Script Intake, and VYRO Video Render Engine. Captured relevant contracts, model schemas, CLIs, queue/render workflows, examples, tests, and integration docs.
+- Expanded Ocha Lidya WhatsApp Bot evidence with AI engine/catalog docs, hot-reload and Git sync docs, plugin loader, source-batch policy, model catalog worker, paired-release notes, and Git setup scripts. Private runtime, sessions and credentials were excluded.
+- Added Claude AI Connector Skill source/operations files, AION bootstrap/command/media utilities, Lyra-LLM core/training/upgrader files, and Sentience Engine entrypoint/orchestrator/schema/manifest snapshots.
+- Kept source bytes from fetched files and recorded the original Git blob SHA-1 in the dossier source references/provenance record. Git blob SHA-1 is an object ID, not a SHA-256 checksum.
+- Updated `/next` to show dossier, README snapshot and metadata-only counts, and to expose source file paths and blob IDs while keeping repository details on the same site route.
+- Bumped package metadata to v0.9.0 and updated README/release documentation.
+
+**Verification boundary:** GitHub fetch/write operations were successful for the listed snapshots. File paths were taken from repository search results, explicit README references, or successful fetches. A missing root README is not treated as an empty repository unless the repository response explicitly identifies it as empty. No full local lint/typecheck/build, runtime integration tests, browser QA or production deployment was completed. The Vercel `DATABASE_URL` requirement remains a separate infrastructure blocker.
