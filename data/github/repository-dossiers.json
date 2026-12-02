@@ -829,6 +829,78 @@
       ],
       "review_status": "source-reviewed-no-readme",
       "readme_present": false
+    },
+    {
+      "name": "arzzq-picks",
+      "summary": "ARZZQ PICKS — FINAL Isi: - public/index.html = website final",
+      "stack": "Belum terverifikasi.",
+      "files": [
+        "README.txt",
+        "src/index.js"
+      ],
+      "limits": "README dibaca; source entry point dibaca; belum dilakukan runtime test, audit keamanan, atau verifikasi deployment.",
+      "source_refs": [
+        {
+          "path": "README.txt",
+          "blob_sha": "a2079e5bfc29c289b29f1253692156c02734a995",
+          "archived": false
+        },
+        {
+          "path": "src/index.js",
+          "blob_sha": "61dd50c8c257ced02756721e30f4a1597a7152f9",
+          "archived": false
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
+    },
+    {
+      "name": "arzzq-picks-admin",
+      "summary": "Dashboard kedua untuk menambah/edit/hapus produk tanpa mengubah HTML katalog secara manual. PENTING: 1. Buat Cloudflare KV namespace.",
+      "stack": "Belum terverifikasi.",
+      "files": [
+        "README.txt",
+        "src/index.js"
+      ],
+      "limits": "README dibaca; source entry point dibaca; belum dilakukan runtime test, audit keamanan, atau verifikasi deployment.",
+      "source_refs": [
+        {
+          "path": "README.txt",
+          "blob_sha": "fe915b8401b0ce4f1c939b63189b4fcb204f8a90",
+          "archived": false
+        },
+        {
+          "path": "src/index.js",
+          "blob_sha": "e1224d9a1949fb968b2d930df9fcfb910efc86e7",
+          "archived": false
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
+    },
+    {
+      "name": "Axiom-AI-in-the-Boat",
+      "summary": "README tidak ditemukan; ringkasan terbatas pada manifest dan source entry point.",
+      "stack": "axiom-ai; @whiskeysockets/baileys; axios; bullmq; canvas; dotenv; file-type; joi; knex; moment-timezone; pino",
+      "files": [
+        "package.json",
+        "src/main.js"
+      ],
+      "limits": "README belum ditemukan; source entry point dibaca; belum dilakukan runtime test, audit keamanan, atau verifikasi deployment.",
+      "source_refs": [
+        {
+          "path": "package.json",
+          "blob_sha": "1844e9ed6b02cf42b8ccfd9f03c7058347a59426",
+          "archived": false
+        },
+        {
+          "path": "src/main.js",
+          "blob_sha": "8a10b7183343a9f8a063283265b5dd41caef47e4",
+          "archived": false
+        }
+      ],
+      "review_status": "source-reviewed-no-readme",
+      "readme_present": false
     }
   ]
 }
