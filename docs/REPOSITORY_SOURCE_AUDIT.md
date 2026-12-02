@@ -511,13 +511,13 @@ The four latter repositories' complete README and package-manifest text are reta
 ## Consolidated coverage snapshot — v0.9.0 (2026-12-02)
 
 - Repository metadata inventory: **101** repositories.
-- Structured dossier records in `data/github/repository-dossiers.json`: **92**.
+- Structured dossier records in `data/github/repository-dossiers.json`: **101**.
 - README snapshot status in `data/github/repositories.json`: **74 archived**.
-- Manifest `audit_status` distribution: **74 readme-reviewed**, **24 metadata-only**, **1 empty-or-no-files**, and **2 source-reviewed-no-readme**.
-- Dossier review labels: **47** explicitly `readme-reviewed`, **39** unspecified, **4** `empty-or-no-files`, and **2** `source-reviewed-no-readme`. An unspecified label is not a full source audit.
-- The separate archive-level `source_coverage` summary reports **94 repositories with source snapshots**: 74 README-backed and 20 without README; **4 empty repositories**; and 3 private repositories excluded from public source mirroring. It also reports 119 bundle file entries across 9 source bundles.
+- Manifest `audit_status` distribution: **75 readme-reviewed**, **5 source-reviewed-no-readme**, and **21 metadata-only**.
+- Dossier review labels: **47** explicitly `readme-reviewed`, **39** unspecified, **5** `empty-or-no-files`, **7** `source-reviewed-no-readme`, and **3** `source-inventory-only`. Unspecified and inventory-only records are not full source audits.
+- The archive collector's separate `source_coverage` aggregate reports **97** source-snapshotted repositories (75 README-reviewed and 22 without README), **4** empty repositories, and **141** file entries across **12** source bundles. This aggregate is a separate collection-stage counter; per-file source paths and blob IDs in the provenance inventory remain the authoritative snapshot index.
 - Additional selected source snapshots cover the VYRO Instagram Publisher, Publishing Scheduler, Script Intake and Video Render Engine; Ocha Lidya WhatsApp Bot; Claude AI Connector Skill; AION; Lyra-LLM; and Sentience Engine.
 - The expanded archive includes selected Python/JavaScript/shell scripts, Node/Python APIs and CLIs, tests, sample manifests, timeline schemas, integration contracts, and release/security documentation. Exact paths and Git blob SHAs are listed in `archive/github-source/PROVENANCE.md` and dossier `source_refs` where available.
+- Private repositories (`axiom-lm`, `cuankita-market`, `rise-crystals`) are excluded from public source mirroring. Their metadata can remain indexed.
 - README/source snapshots do not establish dependency resolution, correctness, production deployment, security posture, or actual operation of integrations.
-- Private source repositories (`axiom-lm`, `cuankita-market`, `rise-crystals`) are excluded from this public archive. Their metadata may remain indexed.
 - The Library build remains gated by the required PostgreSQL environment. Do not bypass `DATABASE_URL` validation to produce a misleading deployment.
