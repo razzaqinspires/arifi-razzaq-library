@@ -80,12 +80,13 @@
     },
     {
       "name": "axiom-lm",
-      "summary": "Private repository indexed only by public repository metadata; source content is intentionally not mirrored into this public Library.",
+      "summary": "Private repository indexed only through account metadata; its source content is intentionally not copied to this public Library.",
       "stack": "Not reviewed in public archive",
       "files": [],
-      "limits": "Repository visibility is private. Do not publish its source, documentation, or configuration into this public Library; use a separate private archive only if explicitly provisioned. Source content is not available in this audit; repository-level metadata only.",
+      "limits": "Repository visibility is private. Do not mirror README, code, configuration, assets, or runtime data into this public repository. Keep only non-sensitive repository metadata here.",
       "readme_present": false,
-      "review_status": "metadata-only"
+      "review_status": "metadata-only",
+      "source_refs": []
     },
     {
       "name": "vyro-ai-content-engine",
@@ -849,12 +850,20 @@
     },
     {
       "name": "aion-config",
-      "summary": "Repository tree kosong pada pemeriksaan recursive tree; tidak ditemukan file README atau source.",
-      "stack": "Tidak ada manifest atau source file pada tree yang diperiksa.",
-      "files": [],
-      "limits": "Tree kosong ketika diperiksa; status dapat berubah jika file ditambahkan kemudian.",
-      "source_refs": [],
-      "review_status": "empty-or-no-files",
+      "summary": "Repository tree contains a single owner.txt file; its contents are excluded from the public Library because it contains a phone-number-like identifier.",
+      "stack": "No application manifest or source code observed.",
+      "files": [
+        "owner.txt"
+      ],
+      "limits": "Only file metadata and Git blob ID are retained. The owner identifier is not reproduced in the public archive.",
+      "source_refs": [
+        {
+          "path": "owner.txt",
+          "blob_sha": "439640952005a3fea9a4e1e01f40ebf3f07674fb",
+          "archived": false
+        }
+      ],
+      "review_status": "source-inventory-only",
       "tree_truncated": false,
       "readme_present": false
     },
@@ -1629,26 +1638,12 @@
     },
     {
       "name": "cuankita-market",
-      "summary": "Bot WhatsApp autonomous dengan intention engine, registrasi rule finance, exchange, mining, trading, marketing, games, store dan AI, serta layanan Express.",
-      "stack": "Node.js 18+; CommonJS; Baileys 7 RC; Express; Google Generative AI; OpenAI; Sharp; SQLite/JSON storage components",
-      "files": [
-        "package.json",
-        "src/main.js"
-      ],
-      "limits": "README root tidak ditemukan. Tree memuat auth_info_baileys dan file sesi/kredensial; direktori autentikasi, data live, backups, dan archives sengaja tidak diambil atau disalin. Snapshot hanya package manifest dan main source; tidak ada runtime test.",
-      "source_refs": [
-        {
-          "path": "package.json",
-          "blob_sha": "b9075b38a6f22c6f151b276bddeb41cf9c9a8b27",
-          "archived": true
-        },
-        {
-          "path": "src/main.js",
-          "blob_sha": "1f1b750b75516662ee0fcfedf4527092024134c9",
-          "archived": true
-        }
-      ],
-      "review_status": "source-reviewed-no-readme",
+      "summary": "Private repository indexed only through account metadata; its source content is intentionally not copied to this public Library.",
+      "stack": "Not reviewed in public archive",
+      "files": [],
+      "limits": "Repository visibility is private. Do not mirror README, code, configuration, assets, or runtime data into this public repository. Keep only non-sensitive repository metadata here.",
+      "source_refs": [],
+      "review_status": "metadata-only",
       "readme_present": false
     },
     {
@@ -1731,29 +1726,12 @@
     },
     {
       "name": "rise-crystals",
-      "summary": "Bot WhatsApp ESM dengan koneksi Baileys, plugin loader dan watcher, penyimpanan database, scheduler serta autentikasi via environment/session path.",
-      "stack": "Node.js 20+; ESM; Baileys 7 RC; Axios; dotenv; pino; node-cache",
-      "files": [
-        "package.json",
-        "main.js",
-        "lib/plugin-loader.js",
-        "lib/scheduler.js",
-        "lib/database.js"
-      ],
-      "limits": "README root tidak ditemukan. Package menyatakan UNLICENSED; hanya manifest dan entry point dibaca, tanpa menyalin source code atau session/config.",
-      "source_refs": [
-        {
-          "path": "package.json",
-          "blob_sha": "f3d94edcd3240dcd0555c33d7627065a8628a5b5",
-          "archived": false
-        },
-        {
-          "path": "main.js",
-          "blob_sha": "f01199d733d86b40c06a5bf7f26863819b209f04",
-          "archived": false
-        }
-      ],
-      "review_status": "source-reviewed-no-readme",
+      "summary": "Private repository indexed only through account metadata; its source content is intentionally not copied to this public Library.",
+      "stack": "Not reviewed in public archive",
+      "files": [],
+      "limits": "Repository visibility is private. Do not mirror README, code, configuration, assets, or runtime data into this public repository. Keep only non-sensitive repository metadata here.",
+      "source_refs": [],
+      "review_status": "metadata-only",
       "readme_present": false
     },
     {
