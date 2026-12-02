@@ -24,13 +24,13 @@ export default async function NextArchivePage({searchParams}:{searchParams:Promi
  const params=await searchParams;
  const selected=params.repo;
  const query=(params.q??"").trim().toLowerCase();
- const allRepos=repoIndex.repositories as RepositoryItem[];
+ const allRepos: RepositoryItem[] = (repoIndex.repositories as unknown as RepositoryItem[]).map((item) => ({ ...item, description: item.description ?? null, language: item.language ?? null }));
  const selectedRepo=allRepos.find(item=>item.name===selected);
  const dossier=dossierIndex.dossiers.find(item=>item.name===selected);
  const coverage=repoIndex.source_coverage;
  const activeCount=coverage.current_inventory_count??coverage.total_repositories??allRepos.filter((item: RepositoryItem)=>item.inventory_status==="active").length;
  const historicalCount=coverage.historical_repository_count??allRepos.filter((item: RepositoryItem)=>item.inventory_status==="historical").length;
- const filtered=allRepos.filter(item=>!query || [item.name,item.full_name,item.visibility,item.default_branch,item.audit_status,item.source_archive_status,item.inventory_status,item.description,item.language].some(value=>String(value??"").toLowerCase().includes(query)));
+ const filtered: RepositoryItem[] = allRepos.filter((item: RepositoryItem) => !query || [item.name,item.full_name,item.visibility,item.default_branch,item.audit_status,item.source_archive_status,item.inventory_status,item.description,item.language].some((value: unknown) => String(value ?? "").toLowerCase().includes(query)));
  const sourcePaths=selectedRepo?.source_archived_paths??[];
  const archiveStatus=selectedRepo?.source_archive_status;
  const statusLabel=(item: RepositoryItem)=>{
