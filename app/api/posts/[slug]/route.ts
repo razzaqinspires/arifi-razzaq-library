@@ -8,7 +8,7 @@ export async function GET(_request: Request, context: Context) {
   try {
     const result = await query(
       `SELECT p.id::int AS id, p.title, p.slug, p.excerpt, p.content, p.kind, p.category, p.tags,
-              p.cover_image_url AS "coverImageUrl", p.external_url AS "externalUrl",
+              p.cover_image_url AS "coverImageUrl", p.media_urls AS "mediaUrls", p.external_url AS "externalUrl",
               p.featured, p.published, p.created_at AS "createdAt", p.updated_at AS "updatedAt",
               COUNT(DISTINCT c.id)::int AS "commentsCount"
        FROM posts p
