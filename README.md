@@ -23,7 +23,7 @@ Konten publik tidak dimaksudkan sebagai salinan catatan internal bisnis. Jangan 
 - Menambahkan rendering lampiran gambar dan video pada halaman detail post serta style uploader/gallery.
 - Menambahkan dokumentasi konfigurasi repository media dan token. Repository razzaqinspires/arifi-razzaq-library-media dan GITHUB_MEDIA_TOKEN masih harus disiapkan sebelum upload publik dapat dipakai.
 - Menambahkan environment GITHUB_MEDIA_REPOSITORY dan GITHUB_MEDIA_BRANCH pada Vercel Production, Preview, dan Development. Token upload tidak disimpan ke source code atau Git.
-- Menambahkan GitHub Actions quality workflow untuk menjalankan `npm ci`, ESLint, TypeScript, dan Next.js production build pada setiap push/PR ke `main`; lint pertama mengungkap beberapa error yang sudah diperbaiki dan perlu dikonfirmasi lewat run berikutnya.
+- Menambahkan GitHub Actions quality workflow untuk menjalankan `npm ci`, ESLint, TypeScript, dan Next.js production build pada setiap push/PR ke `main`; run `46864092462` pada commit `f7efa53` lulus seluruh tahap tersebut.
 - Mengecualikan source snapshot `archive/` dari lint aplikasi agar salinan provenance tidak diperlakukan sebagai source aplikasi yang harus dieksekusi.
 - Memperbarui README dan panduan database agar PostgreSQL tetap dipakai untuk data ringan terstruktur, bukan penyimpanan binary.
 
