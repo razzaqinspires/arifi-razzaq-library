@@ -2,7 +2,7 @@
 
 ## Audit scope
 
-The connected GitHub account exposes **100 repositories**. This update refreshes metadata for all 100, and performs a README-level review of 20 selected repositories. It is not a full source-code, security, deployment, license, or runtime audit of all projects.
+The connected account listing returned **100 repositories**; a direct repository lookup also confirmed **indonesian-voice-studio**, bringing the archive inventory to **101 repositories**. This update refreshes metadata for all 100, and performs a README-level review of 20 selected repositories. It is not a full source-code, security, deployment, license, or runtime audit of all projects.
 
 The source review is based on files fetched from each repository's default branch. Repository names, visibility, branch and size are recorded in `data/github/repositories.json`. Per-repository summary data is in `data/github/repository-dossiers.json`.
 
