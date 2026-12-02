@@ -68,12 +68,10 @@
     },
     {
       "name": "axiom-lm",
-      "summary": "Prototype decoder-only Transformer yang dilatih dari awal; tidak menggunakan hosted LLM provider.",
-      "stack": "Python 3.10+; PyTorch 2.3+; UTF-8 byte tokenizer",
-      "files": [
-        "README.md"
-      ],
-      "limits": "Tiny corpus hanya smoke test; belum ada distributed training, BPE, SFT, serving runtime atau safety training."
+      "summary": "Private repository indexed only by public repository metadata; source content is intentionally not mirrored into this public Library.",
+      "stack": "Not reviewed in public archive",
+      "files": [],
+      "limits": "Repository visibility is private. Do not publish its source, documentation, or configuration into this public Library; use a separate private archive only if explicitly provisioned."
     },
     {
       "name": "vyro-ai-content-engine",
