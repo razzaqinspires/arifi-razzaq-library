@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "content_id": "vyro-demo-reel-001",
+  "title": "VYRO launch Reel",
+  "media_type": "REELS",
+  "caption": "Contoh manifest. Ganti URL dengan media HTTPS publik milikmu. #VYROMEDIA",
+  "share_to_feed": true,
+  "items": [
+    {
+      "kind": "VIDEO",
+      "url": "https://cdn.example.com/vyro-demo-reel.mp4"
+    }
+  ],
+  "review": {
+    "approved": false,
+    "rights_confirmed": false,
+    "disclosure_reviewed": false,
+    "reviewer": null,
+    "approved_at": null,
+    "notes": "Contoh belum disetujui untuk publikasi."
+  }
+}
