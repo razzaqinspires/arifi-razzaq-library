@@ -511,11 +511,13 @@ The four latter repositories' complete README and package-manifest text are reta
 ## Consolidated coverage snapshot — v0.9.0 (2026-12-02)
 
 - Repository metadata inventory: **101** repositories.
-- Structured dossiers in `data/github/repository-dossiers.json`: **81**.
+- Structured dossier records in `data/github/repository-dossiers.json`: **92**.
 - README snapshot status in `data/github/repositories.json`: **74 archived**.
-- Manifest states: **74 readme-reviewed**, **24 metadata-only**, **1 empty-or-no-files**, and **2 source-reviewed-no-readme**.
-- Dossier review labels: 47 explicitly `readme-reviewed`, 28 unspecified, 4 `empty-or-no-files`, and 2 `source-reviewed-no-readme`. An unspecified review label is not upgraded to a full source audit.
+- Manifest `audit_status` distribution: **74 readme-reviewed**, **24 metadata-only**, **1 empty-or-no-files**, and **2 source-reviewed-no-readme**.
+- Dossier review labels: **47** explicitly `readme-reviewed`, **39** unspecified, **4** `empty-or-no-files`, and **2** `source-reviewed-no-readme`. An unspecified label is not a full source audit.
+- The separate archive-level `source_coverage` summary reports **94 repositories with source snapshots**: 74 README-backed and 20 without README; **4 empty repositories**; and 3 private repositories excluded from public source mirroring. It also reports 119 bundle file entries across 9 source bundles.
 - Additional selected source snapshots cover the VYRO Instagram Publisher, Publishing Scheduler, Script Intake and Video Render Engine; Ocha Lidya WhatsApp Bot; Claude AI Connector Skill; AION; Lyra-LLM; and Sentience Engine.
-- The expanded archive includes selected Python/JavaScript/shell scripts, Node/Python APIs and CLIs, tests, sample manifests, timeline schemas, integration contracts, and release/security documentation. Exact paths and Git blob SHAs are retained alongside each dossier's `source_refs` where present.
+- The expanded archive includes selected Python/JavaScript/shell scripts, Node/Python APIs and CLIs, tests, sample manifests, timeline schemas, integration contracts, and release/security documentation. Exact paths and Git blob SHAs are listed in `archive/github-source/PROVENANCE.md` and dossier `source_refs` where available.
 - README/source snapshots do not establish dependency resolution, correctness, production deployment, security posture, or actual operation of integrations.
+- Private source repositories (`axiom-lm`, `cuankita-market`, `rise-crystals`) are excluded from this public archive. Their metadata may remain indexed.
 - The Library build remains gated by the required PostgreSQL environment. Do not bypass `DATABASE_URL` validation to produce a misleading deployment.
