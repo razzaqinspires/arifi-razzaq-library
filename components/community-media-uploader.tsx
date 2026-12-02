@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 
 export type UploadedMedia = { url: string; type: string; path: string; size: number };
 type Props = {
@@ -15,6 +15,7 @@ const MAX_MEDIA_PER_POST = 6;
 
 export function CommunityMediaUploader({ postSlug, existingCount, onUploaded, uploadEndpoint = "/api/admin/media" }: Props) {
   const [files, setFiles] = useState<File[]>([]);
+  const inputRef = useRef<HTMLInputElement>(null);
   const [uploading, setUploading] = useState(false);
   const [progress, setProgress] = useState("");
   const [error, setError] = useState("");
@@ -47,6 +48,7 @@ export function CommunityMediaUploader({ postSlug, existingCount, onUploaded, up
         completed += 1;
       }
       setFiles([]);
+      if (inputRef.current) inputRef.current.value = "";
       setProgress(`${completed} media berhasil disimpan ke repository publik GitHub.`);
     } catch (err) {
       setError(err instanceof Error ? err.message : "Upload media gagal.");
@@ -61,6 +63,7 @@ export function CommunityMediaUploader({ postSlug, existingCount, onUploaded, up
       <label>
         Upload media post ke GitHub
         <input
+          ref={inputRef}
           type="file"
           accept="image/jpeg,image/png,image/webp,image/gif,video/mp4,video/webm,video/quicktime"
           multiple
@@ -78,7 +81,7 @@ export function CommunityMediaUploader({ postSlug, existingCount, onUploaded, up
         <button className="button-secondary" type="button" disabled={!files.length || uploading} onClick={uploadFiles}>
           {uploading ? "Mengunggah..." : "Upload ke repository media"}
         </button>
-        {files.length > 0 && <button className="button-text" type="button" disabled={uploading} onClick={() => setFiles([])}>Batal</button>}
+        {files.length > 0 && <button className="button-text" type="button" disabled={uploading} onClick={() => { setFiles([]); if (inputRef.current) inputRef.current.value = ""; }}>Batal</button>}
       </div>
       {progress && <p className="form-notice" role="status">{progress}</p>}
       {error && <p className="form-error" role="alert">{error}</p>}
