@@ -53,3 +53,35 @@ This directory preserves fetched source files from the repositories listed below
 - Do not archive secrets, `.env`, tokens, passwords, WhatsApp sessions, database URLs, private user data or runtime records.
 - Git blob SHA-1 is recorded for source provenance. A separate SHA-256 checksum should be generated during a local integrity-audit workflow if required by release policy.
 - README snapshots are documentation snapshots, not proof that every described feature is currently deployed or operational.
+
+## Additional source snapshots — 2026-12-02 continuation
+
+### Project Synapse / AION source files
+
+| Source repository | Source path | Original blob SHA |
+|---|---|---|
+| A-Boat-That-Seeks-Out-Friends | README.md | `9d8920345e236cd1216f878de225e70ddeac1d50` |
+| A-Boat-That-Seeks-Out-Friends | package.json | `11c5feabb9220dd347af3484173c824c1511342a` |
+| A-Boat-That-Seeks-Out-Friends | main.js | `7b01e39fccf6d36426845199584ce1f41dbc54b0` |
+| AION | README.md | `73190ddb70f565790b8fcd92f38710ee2de6337e` |
+| AION | ATURAN_KOLABORASI.md | `f7a8335b3febe15780bd223775ea23a1de6ae370` |
+| AION | ETHICAL_PROTOCOL.md | `28b105e80bc0876a7602d2ca8261c0c8002222e4` |
+| AION | package.json | `b4716ee5f6cad70721ae3d640d9364deb616aaf1` |
+| AION | genesis.sh | `1f928c98305b4100b384ba08e07c9d675daf44ae` |
+| AION | index.js | `06cccf95958258c8a76def2711ac03b0b16de807` |
+
+### Batch source bundle
+
+The file `batches/2026-12-02-batch-02.json` contains the full UTF-8 content strings and upstream blob IDs for:
+
+| Source repository | Source path | Original blob SHA |
+|---|---|---|
+| aion-landing | README.md | `d2e77611fd3d959fee0487c41bd27b318be32b04` |
+| aion-landing | package.json | `1b9a4d9a0242fd3a6f712fcad65fbe789dcc896c` |
+| aion-native-core | README.md | `d368109aa12ceeeeda178151f02513493202af27` |
+| aion-native-core | package.json | `62448b8572d4c23b77ad616fe9e830beceb1eb58` |
+| alma-ai | README.md | `8a19b59efd5f6469ab99a984c4ca8475cef123e6` |
+| alma-ai | package.json | `ede388fc5d2e616325fb05ee8fb87c84cc58fddb` |
+| animaxp | README.md | `70f12ff7887afcda65364ccb44df8e4c724aafb2` |
+
+The JSON bundle wraps complete UTF-8 file text as JSON string values. Decode the JSON entry's `content` field to recover the original text. The source blob SHA is the upstream Git object ID.
