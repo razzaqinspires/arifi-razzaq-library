@@ -14,7 +14,9 @@
         "scripts/setup-db.mjs",
         "scripts/test-nexora-integration.mjs"
       ],
-      "limits": "Startup menyiapkan database sebelum Next.js; build Vercel dapat menjalankan bootstrap schema; integration test hanya source-contract test."
+      "limits": "Startup menyiapkan database sebelum Next.js; build Vercel dapat menjalankan bootstrap schema; integration test hanya source-contract test.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
     },
     {
       "name": "nexora-cloud",
@@ -25,7 +27,9 @@
         "package.json",
         "scripts/bootstrap.mjs"
       ],
-      "limits": "Bootstrap menjaga secret lama, membuat secret additive, memeriksa volume PostgreSQL, dan menghentikan proses bila credential pemulihan tidak lengkap."
+      "limits": "Bootstrap menjaga secret lama, membuat secret additive, memeriksa volume PostgreSQL, dan menghentikan proses bila credential pemulihan tidak lengkap.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
     },
     {
       "name": "aisyah-nexora-android",
@@ -36,7 +40,9 @@
         "backend/package.json",
         "backend/src/server.js"
       ],
-      "limits": "README menyebut external configuration dan device validation pending; validasi Firebase, database, model endpoint dan perangkat tetap diperlukan."
+      "limits": "README menyebut external configuration dan device validation pending; validasi Firebase, database, model endpoint dan perangkat tetap diperlukan.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
     },
     {
       "name": "whiskay-bot",
@@ -45,7 +51,9 @@
       "files": [
         "README.md"
       ],
-      "limits": "README menegaskan local tests tidak membuktikan WhatsApp/Supabase live; beberapa transplant/parity masih dinyatakan belum selesai."
+      "limits": "README menegaskan local tests tidak membuktikan WhatsApp/Supabase live; beberapa transplant/parity masih dinyatakan belum selesai.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
     },
     {
       "name": "whiskay-rpg-companion",
@@ -54,7 +62,9 @@
       "files": [
         "README.md"
       ],
-      "limits": "README menandai storm attrition sebagai client-side prototype; ekonomi/reward harus server-authoritative."
+      "limits": "README menandai storm attrition sebagai client-side prototype; ekonomi/reward harus server-authoritative.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
     },
     {
       "name": "indonesian-voice-studio",
@@ -64,14 +74,18 @@
         "README.md",
         "riwayat implementasi percakapan: server.mjs/frontend selector"
       ],
-      "limits": "README repository tertinggal dari perubahan Gemini TTS. Audit source aktual dan sinkronisasi dokumentasi masih diperlukan."
+      "limits": "README repository tertinggal dari perubahan Gemini TTS. Audit source aktual dan sinkronisasi dokumentasi masih diperlukan.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
     },
     {
       "name": "axiom-lm",
       "summary": "Private repository indexed only by public repository metadata; source content is intentionally not mirrored into this public Library.",
       "stack": "Not reviewed in public archive",
       "files": [],
-      "limits": "Repository visibility is private. Do not publish its source, documentation, or configuration into this public Library; use a separate private archive only if explicitly provisioned."
+      "limits": "Repository visibility is private. Do not publish its source, documentation, or configuration into this public Library; use a separate private archive only if explicitly provisioned. Source content is not available in this audit; repository-level metadata only.",
+      "readme_present": false,
+      "review_status": "metadata-only"
     },
     {
       "name": "vyro-ai-content-engine",
@@ -80,7 +94,9 @@
       "files": [
         "README.md"
       ],
-      "limits": "Human review wajib; image API opsional dan dapat menimbulkan biaya provider."
+      "limits": "Human review wajib; image API opsional dan dapat menimbulkan biaya provider.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
     },
     {
       "name": "vyro-ai-voice-studio",
@@ -89,7 +105,9 @@
       "files": [
         "README.md"
       ],
-      "limits": "Model weights tidak dibundel; validasi hardware, versi model, sample rate dan pelafalan diperlukan."
+      "limits": "Model weights tidak dibundel; validasi hardware, versi model, sample rate dan pelafalan diperlukan.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
     },
     {
       "name": "vyro-media-library-site",
@@ -100,7 +118,9 @@
         "package.json",
         "docs/PRIME_STUDIO_ARCHITECTURE.md"
       ],
-      "limits": "Demo ID bukan autentikasi; draft lokal IndexedDB; publisher dan scheduler sengaja tidak terhubung ke website."
+      "limits": "Demo ID bukan autentikasi; draft lokal IndexedDB; publisher dan scheduler sengaja tidak terhubung ke website.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
     },
     {
       "name": "razzaq-ventures-platform",
@@ -109,7 +129,9 @@
       "files": [
         "README.md"
       ],
-      "limits": "Integration endpoint masih validation-only dan mengembalikan accepted:false; belum ada bot action, forwarding atau persistence."
+      "limits": "Integration endpoint masih validation-only dan mengembalikan accepted:false; belum ada bot action, forwarding atau persistence.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
     },
     {
       "name": "nexora-whatsapp-bot",
@@ -118,7 +140,9 @@
       "files": [
         "README.md"
       ],
-      "limits": "Audit README saja; provider integration, runtime configuration dan tests belum ditinjau pada batch ini."
+      "limits": "Audit README saja; provider integration, runtime configuration dan tests belum ditinjau pada batch ini.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
     },
     {
       "name": "github-repo-intelligence",
@@ -127,7 +151,9 @@
       "files": [
         "README.md"
       ],
-      "limits": "Deep scan default disabled; skor adalah alat analisis, bukan kebenaran objektif."
+      "limits": "Deep scan default disabled; skor adalah alat analisis, bukan kebenaran objektif.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
     },
     {
       "name": "wa-bot-esm",
@@ -136,7 +162,9 @@
       "files": [
         "README.md"
       ],
-      "limits": "Session credentials dan .env tidak boleh di-commit."
+      "limits": "Session credentials dan .env tidak boleh di-commit.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
     },
     {
       "name": "razzaq-adzan-engine",
@@ -145,7 +173,9 @@
       "files": [
         "README.md"
       ],
-      "limits": "Bukan otoritas agama atau sertifikasi Kemenag/SIHAT; parameter Indonesia reference preset dan perlu validasi lokal."
+      "limits": "Bukan otoritas agama atau sertifikasi Kemenag/SIHAT; parameter Indonesia reference preset dan perlu validasi lokal.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
     },
     {
       "name": "metacognitive-nexus",
@@ -154,7 +184,9 @@
       "files": [
         "README.md"
       ],
-      "limits": "Manifesto/demo bukan bukti kesadaran fenomenal; dependency dan runtime belum diperiksa."
+      "limits": "Manifesto/demo bukan bukti kesadaran fenomenal; dependency dan runtime belum diperiksa.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
     },
     {
       "name": "HYDRA",
@@ -163,7 +195,9 @@
       "files": [
         "README.md"
       ],
-      "limits": "README ringkas; belum cukup untuk menyimpulkan security posture, detail operasi atau status deploy."
+      "limits": "README ringkas; belum cukup untuk menyimpulkan security posture, detail operasi atau status deploy.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
     },
     {
       "name": "prometheus-wa-bot",
@@ -176,7 +210,9 @@
         "DOCS/CML_REFERENCE.md",
         "DOCS/CLI_REFERENCE.md (dirujuk README)"
       ],
-      "limits": "Klaim consciousness/genome merupakan framing arsitektur; bukan bukti sentience."
+      "limits": "Klaim consciousness/genome merupakan framing arsitektur; bukan bukti sentience.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
     },
     {
       "name": "heru-bali-tour-website",
@@ -185,7 +221,9 @@
       "files": [
         "README.md"
       ],
-      "limits": "Belum ada backend, database, admin auth, kalender ketersediaan, pembayaran atau penyimpanan booking; kendaraan hanya contoh."
+      "limits": "Belum ada backend, database, admin auth, kalender ketersediaan, pembayaran atau penyimpanan booking; kendaraan hanya contoh.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
     },
     {
       "name": "artificial-consciousness-component",
@@ -194,7 +232,9 @@
       "files": [
         "README.md"
       ],
-      "limits": "README menegaskan model komputasional tidak membuktikan subjective experience atau phenomenal consciousness."
+      "limits": "README menegaskan model komputasional tidak membuktikan subjective experience atau phenomenal consciousness.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
     },
     {
       "name": "A-Boat-That-Seeks-Out-Friends",
@@ -678,7 +718,9 @@
         "README.md",
         "package.json"
       ],
-      "limits": "README belum dikustomisasi dari template Vite. Belum cukup bukti untuk menyimpulkan fungsi website atau integrasi AION."
+      "limits": "README belum dikustomisasi dari template Vite. Belum cukup bukti untuk menyimpulkan fungsi website atau integrasi AION.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
     },
     {
       "name": "aion-native-core",
@@ -688,7 +730,9 @@
         "README.md",
         "package.json"
       ],
-      "limits": "README mendeskripsikan arsitektur dan environment variables contoh; belum diverifikasi terhadap seluruh implementasi, deployment, atau koneksi server Minecraft/Telegram. Jangan gunakan nilai contoh API_SECRET sebagai kredensial produksi."
+      "limits": "README mendeskripsikan arsitektur dan environment variables contoh; belum diverifikasi terhadap seluruh implementasi, deployment, atau koneksi server Minecraft/Telegram. Jangan gunakan nilai contoh API_SECRET sebagai kredensial produksi.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
     },
     {
       "name": "alma-ai",
@@ -698,7 +742,9 @@
         "README.md",
         "package.json"
       ],
-      "limits": "Klaim adaptif/proaktif dalam README merupakan sasaran desain dan mekanisme simulasi; tidak membuktikan consciousness. Roadmap README masih mencantumkan fitur dalam pengembangan."
+      "limits": "Klaim adaptif/proaktif dalam README merupakan sasaran desain dan mekanisme simulasi; tidak membuktikan consciousness. Roadmap README masih mencantumkan fitur dalam pengembangan.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
     },
     {
       "name": "animaxp",
@@ -707,7 +753,9 @@
       "files": [
         "README.md"
       ],
-      "limits": "README menggambarkan fitur dan struktur statis; login disebut demo + production hook, sehingga autentikasi produksi dan integrasi layanan eksternal belum terverifikasi."
+      "limits": "README menggambarkan fitur dan struktur statis; login disebut demo + production hook, sehingga autentikasi produksi dan integrasi layanan eksternal belum terverifikasi.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
     },
     {
       "name": "aniverse-pro",
@@ -1403,7 +1451,9 @@
         "README.md",
         "package.json"
       ],
-      "limits": "Dokumentasi menjelaskan rancangan cluster/self-healing; status operasional, keamanan worker, dan ketahanan produksi belum dibuktikan oleh README atau snapshot terbatas."
+      "limits": "Dokumentasi menjelaskan rancangan cluster/self-healing; status operasional, keamanan worker, dan ketahanan produksi belum dibuktikan oleh README atau snapshot terbatas.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
     },
     {
       "name": "sentience-engine",
@@ -1414,7 +1464,9 @@
         "package.json",
         "src/index.js"
       ],
-      "limits": "Istilah sentience dan emotional awareness adalah klaim/tujuan produk; snapshot kode tidak membuktikan pengalaman subjektif atau kesadaran fenomenal."
+      "limits": "Istilah sentience dan emotional awareness adalah klaim/tujuan produk; snapshot kode tidak membuktikan pengalaman subjektif atau kesadaran fenomenal.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
     },
     {
       "name": "vrzaq-protocol-core",
@@ -1425,7 +1477,9 @@
         "package.json",
         "src/index.ts"
       ],
-      "limits": "Klaim Quantum-Cognitive Compilation, obfuscation, dan keamanan tingkat lanjut belum diverifikasi melalui audit kriptografi, benchmark, atau pengujian ancaman."
+      "limits": "Klaim Quantum-Cognitive Compilation, obfuscation, dan keamanan tingkat lanjut belum diverifikasi melalui audit kriptografi, benchmark, atau pengujian ancaman.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
     },
     {
       "name": "zenith-anime",
@@ -1435,7 +1489,9 @@
         "README.md",
         "package.json"
       ],
-      "limits": "README bukan bukti lisensi konten, integrasi Firebase aktif, atau failover produksi; hak distribusi konten dan pengamanan kredensial harus divalidasi sebelum publikasi."
+      "limits": "README bukan bukti lisensi konten, integrasi Firebase aktif, atau failover produksi; hak distribusi konten dan pengamanan kredensial harus divalidasi sebelum publikasi.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
     },
     {
       "name": "Birthday-Lydia",
@@ -1444,7 +1500,9 @@
       "files": [
         "package.json"
       ],
-      "limits": "Tidak ada README pada tree yang diperiksa dan hanya package manifest yang ditinjau; tujuan, halaman, aset, data, dan runtime belum diverifikasi."
+      "limits": "Tidak ada README pada tree yang diperiksa dan hanya package manifest yang ditinjau; tujuan, halaman, aset, data, dan runtime belum diverifikasi.",
+      "readme_present": false,
+      "review_status": "source-reviewed-no-readme"
     },
     {
       "name": "CEO-style-WhatsApp-bot-by-Arifi-Razzaq",
@@ -1454,7 +1512,9 @@
         "package.json",
         "main.js"
       ],
-      "limits": "Tidak ada README; audit terbatas pada manifest dan main entrypoint. SESSION_FILE_PATH menunjukkan penggunaan sesi, tetapi file sesi/kredensial tidak disalin."
+      "limits": "Tidak ada README; audit terbatas pada manifest dan main entrypoint. SESSION_FILE_PATH menunjukkan penggunaan sesi, tetapi file sesi/kredensial tidak disalin.",
+      "readme_present": false,
+      "review_status": "source-reviewed-no-readme"
     },
     {
       "name": "genesis-core",
@@ -1464,7 +1524,9 @@
         "package.json",
         "src/main.js"
       ],
-      "limits": "Tidak ada README; package.json menyatakan test script belum tersedia. Pengoperasian WhatsApp/session dan fitur AI belum diuji runtime."
+      "limits": "Tidak ada README; package.json menyatakan test script belum tersedia. Pengoperasian WhatsApp/session dan fitur AI belum diuji runtime.",
+      "readme_present": false,
+      "review_status": "source-reviewed-no-readme"
     },
     {
       "name": "lily-bot-WhatsApp-by-Arifi-Razzaq",
@@ -1474,7 +1536,9 @@
         "package.json",
         "index.js"
       ],
-      "limits": "Tidak ada README; entrypoint sangat besar dan menunjukkan banyak dependensi serta kemampuan media. Audit keamanan penuh dan verifikasi API/provider belum dilakukan; jangan mengarsipkan config, sessions, database atau credentials."
+      "limits": "Tidak ada README; entrypoint sangat besar dan menunjukkan banyak dependensi serta kemampuan media. Audit keamanan penuh dan verifikasi API/provider belum dilakukan; jangan mengarsipkan config, sessions, database atau credentials.",
+      "readme_present": false,
+      "review_status": "source-reviewed-no-readme"
     },
     {
       "name": "project-lazarus",
@@ -1483,7 +1547,9 @@
       "files": [
         "requirements.txt"
       ],
-      "limits": "Tidak ada README dan hanya requirements file yang ditinjau; fungsi proyek, modul utama, dataset, dan tujuan riset tidak dapat dipastikan dari bukti ini."
+      "limits": "Tidak ada README dan hanya requirements file yang ditinjau; fungsi proyek, modul utama, dataset, dan tujuan riset tidak dapat dipastikan dari bukti ini.",
+      "readme_present": false,
+      "review_status": "source-reviewed-no-readme"
     },
     {
       "name": "seca-aegis",
@@ -1493,7 +1559,9 @@
         "package.json",
         "main.js"
       ],
-      "limits": "Tidak ada README; entrypoint memerlukan config.json dan menjalankan lifecycle/worker management. Jangan salin file konfigurasi atau sesi; perilaku proses dan cleanup perlu audit keamanan tersendiri."
+      "limits": "Tidak ada README; entrypoint memerlukan config.json dan menjalankan lifecycle/worker management. Jangan salin file konfigurasi atau sesi; perilaku proses dan cleanup perlu audit keamanan tersendiri.",
+      "readme_present": false,
+      "review_status": "source-reviewed-no-readme"
     },
     {
       "name": "spirit-bot",
@@ -1504,7 +1572,9 @@
         "scripts/zafkiel-core.js",
         "scripts/zafkiel-mission.js"
       ],
-      "limits": "Tidak ada README atau package manifest pada source bundle; review terbatas pada server lokal dan dua modul inti. Mood/energy adalah state simulasi software, bukan emosi atau kesadaran manusia."
+      "limits": "Tidak ada README atau package manifest pada source bundle; review terbatas pada server lokal dan dua modul inti. Mood/energy adalah state simulasi software, bukan emosi atau kesadaran manusia.",
+      "readme_present": false,
+      "review_status": "source-reviewed-no-readme"
     },
     {
       "name": "sports-WhatsApp-bot-",
@@ -1515,7 +1585,9 @@
         "index.js",
         "app.js"
       ],
-      "limits": "Tidak ada README; entrypoint menginisialisasi satu worker per CPU dan database pada tiap worker. Perilaku beban, transaksi Midtrans, dan koneksi WhatsApp belum diuji."
+      "limits": "Tidak ada README; entrypoint menginisialisasi satu worker per CPU dan database pada tiap worker. Perilaku beban, transaksi Midtrans, dan koneksi WhatsApp belum diuji.",
+      "readme_present": false,
+      "review_status": "source-reviewed-no-readme"
     },
     {
       "name": "Synaptic-Business-Beckend-Multi-Dimensional",
@@ -1527,7 +1599,9 @@
         "synaptic-orchestrator/package.json",
         "synaptic-transport-layer/package.json"
       ],
-      "limits": "Tidak ada README; tree berisi ribuan dependency/node_modules sehingga tidak dibundel. Hanya empat package manifest ditinjau; proses kill-all menghapus semua proses PM2 dan menutup port 6379, berpotensi destruktif pada host bersama."
+      "limits": "Tidak ada README; tree berisi ribuan dependency/node_modules sehingga tidak dibundel. Hanya empat package manifest ditinjau; proses kill-all menghapus semua proses PM2 dan menutup port 6379, berpotensi destruktif pada host bersama.",
+      "readme_present": false,
+      "review_status": "source-reviewed-no-readme"
     },
     {
       "name": "Traine-Management-in-WhatsApp-bots",
@@ -1537,7 +1611,9 @@
         "package.json",
         "src/index.js"
       ],
-      "limits": "Tidak ada README; dependencies menggunakan tag latest, jadi reproducibility perlu dikunci. Main entry mengakses direktori autentikasi dan database; data runtime tidak disalin."
+      "limits": "Tidak ada README; dependencies menggunakan tag latest, jadi reproducibility perlu dikunci. Main entry mengakses direktori autentikasi dan database; data runtime tidak disalin.",
+      "readme_present": false,
+      "review_status": "source-reviewed-no-readme"
     },
     {
       "name": "xarvionex-official-web",
@@ -1547,7 +1623,9 @@
         "package.json",
         "src/index.js"
       ],
-      "limits": "Tidak ada README; package manifest menandai aplikasi sebagai private untuk publikasi package. Entry point memulai WhatsApp agent, sehingga deskripsi official web tidak cukup untuk menyimpulkan keseluruhan fungsi website."
+      "limits": "Tidak ada README; package manifest menandai aplikasi sebagai private untuk publikasi package. Entry point memulai WhatsApp agent, sehingga deskripsi official web tidak cukup untuk menyimpulkan keseluruhan fungsi website.",
+      "readme_present": false,
+      "review_status": "source-reviewed-no-readme"
     },
     {
       "name": "cuankita-market",
@@ -1741,5 +1819,13 @@
       "review_status": "source-reviewed-no-readme",
       "readme_present": false
     }
-  ]
+  ],
+  "coverage": {
+    "readme": 74,
+    "noReadme": 18,
+    "inventory": 3,
+    "empty": 5,
+    "metadata": 1,
+    "unavailable": 0
+  }
 }
