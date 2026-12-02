@@ -27,9 +27,10 @@
 | Neon build blocker removal | COMMITTED | Removed neon.ts/.neon/scripts/setup-neon.sh and Neon dependencies from package/lock |
 | Media upload API and UI | COMMITTED | Source routes/components, signature validation, per-file cap, GitHub Contents API upload |
 | PostgreSQL media binary storage | NOT USED | Schema adds only text[] of public URLs; no binary column/object upload |
-| First GitHub Actions lint pass | FAIL → FIX COMMITTED | First run exposed nine lint errors; preserved archive files were excluded from app lint, /next types tightened, and the community feed effect was refactored. A new run is required to confirm. |
+| First GitHub Actions lint pass | FAIL → FIXED | The initial run exposed lint errors in the /next page, archived source snapshots, and community effect. The corrections are documented below. |
+| Final GitHub Actions quality workflow | PASS | Run 46864092462, commit f7efa531c71a6f13de9e27f5481ea52e4191ab9b: `npm ci`, ESLint, TypeScript, and Next.js production build all completed successfully. |
 | Full local lint/typecheck | NOT RUN locally | No local repository checkout with dependencies was available through the connected GitHub workflow; GitHub Actions is the dependency-backed check path |
-| Latest Vercel build | BLOCKED BY DEPLOYMENT API QUOTA | Vercel rejected a new production deployment with `api-deployments-free-per-day` (more than 100 deployment API calls today). Retry from Vercel after the limit resets or when Vercel allows a new deployment. |
+| Latest Vercel build | BLOCKED BY DEPLOYMENT API QUOTA | Vercel rejected a new production deployment with `api-deployments-free-per-day` (more than 100 deployment API calls in the current daily window). GitHub quality build passed, but Production has not yet been redeployed with this final commit. |
 | Public GitHub media upload end-to-end | BLOCKED | Dedicated public repository and GITHUB_MEDIA_TOKEN must be provisioned before a real upload can succeed |
 
 ### Required one-time media setup
