@@ -7,8 +7,8 @@
 - Fixed the /next repository index type model so optional GitHub metadata fields (description, language, updated_at) are declared before filtering/rendering.
 - Removed the unused root Neon configuration that caused TypeScript to resolve a missing @neon/config/v1 module. Removed the obsolete Neon project config and provisioning shell script from the active app setup.
 - Removed unused @neon/config and @neon/env packages from package.json/package-lock.json, synchronized package version 0.11.0, and bounded Node.js to >=22.16.0 <27.
-- Added authenticated /api/admin/media upload route using GitHub Contents API, with file signature checks, an allowlist of image/video MIME types, and a 3 MB per-file size cap.
-- Added Creator Studio multi-file uploader. Uploads are sent sequentially; the form permits up to six attachments on a post.
+- Added shared GitHub media upload service and two authenticated entry points: admin /api/admin/media and signed-in member /api/community/media. Both use GitHub Contents API, file signature checks, an allowlist of image/video MIME types, and a 3 MB per-file size cap.
+- Added Creator Studio and member-feed multi-file uploader. Uploads are sent sequentially; each post composer permits up to six attachments. Social feed stores only the returned URL strings in its text payload and renders media previews.
 - Added posts.media_urls (text[]) to the idempotent schema. Post create/update APIs persist only URL references. Public feed and detail APIs expose the URL list.
 - Added image/video rendering on post detail pages.
 - Added docs/GITHUB_MEDIA_STORAGE.md and updated README.md, docs/AUTOMATED_STARTUP.md, and docs/SUPABASE_SETUP.md.
