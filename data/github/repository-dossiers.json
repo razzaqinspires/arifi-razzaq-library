@@ -901,6 +901,60 @@
       ],
       "review_status": "source-reviewed-no-readme",
       "readme_present": false
+    },
+    {
+      "name": "bengkel-backend-api",
+      "summary": "> Platform penghubung antara pemilik kendaraan yang membutuhkan servis dengan mitra bengkel terdekat secara real-time. 1. [Tentang Project](#-tentang-project) 2. [Spesifikasi & Tech Stack](#-spesifikasi--tech-stack)",
+      "stack": "Belum diperiksa dari manifest; ringkasan bersumber dari README.",
+      "files": [
+        "README.md"
+      ],
+      "limits": "README dibaca dari branch default. Belum ada audit script, runtime test, security review atau verifikasi deployment.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "774f93bb003b9fdb07dd76b563bde109d3664fc0",
+          "archived": false
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
+    },
+    {
+      "name": "cobamulai-freelance-landing",
+      "summary": "Website landing page sederhana dan responsif untuk keperluan rekrutmen tim freelance (Sales, Web Developer, dan Admin) di startup **Cobamulai**. Project ini dibangun menggunakan **React**, **TypeScript**, dan **Vite** dengan fokus pada performa cepat dan kemudahan penggunaan. * **Informasi Posisi:** Menampilkan detail lowongan (Sales, Developer, Admin).",
+      "stack": "Belum diperiksa dari manifest; ringkasan bersumber dari README.",
+      "files": [
+        "README.md"
+      ],
+      "limits": "README dibaca dari branch default. Belum ada audit script, runtime test, security review atau verifikasi deployment.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "f3be0030e39e95847ad009d2cef8d55a20ca1e0b",
+          "archived": false
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
+    },
+    {
+      "name": "courier-route-memory",
+      "summary": "**Courier Route Memory** adalah aplikasi sederhana untuk membantu kurir menyimpan, mencari, dan mengingat kembali titik pengantaran yang pernah dikunjungi beserta riwayat paket. Aplikasi ini dirancang dengan konsep **offline-first**, sehingga data utama tersimpan langsung di browser perangkat. Tujuan utamanya sederhana:",
+      "stack": "Belum diperiksa dari manifest; ringkasan bersumber dari README.",
+      "files": [
+        "README.md"
+      ],
+      "limits": "README dibaca dari branch default. Belum ada audit script, runtime test, security review atau verifikasi deployment.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "1a4b72a1cd495a80573685895906ddcabe9bd280",
+          "archived": false
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
     }
   ]
 }
