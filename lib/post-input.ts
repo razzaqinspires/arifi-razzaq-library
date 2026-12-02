@@ -10,6 +10,7 @@ export type PostInput = {
   category: string;
   tags: string[];
   coverImageUrl: string | null;
+  mediaUrls: string[];
   externalUrl: string | null;
   featured: boolean;
   published: boolean;
@@ -24,12 +25,22 @@ export function parsePostInput(raw: unknown): { data?: PostInput; error?: string
   const kind = input.kind === "community" || input.kind === "announcement" ? input.kind : "journal";
   const category = typeof input.category === "string" ? input.category.trim().slice(0, 80) : "";
   const coverImageUrl = typeof input.coverImageUrl === "string" && input.coverImageUrl.trim() ? input.coverImageUrl.trim() : null;
+  const mediaUrls = Array.isArray(input.mediaUrls)
+    ? input.mediaUrls
+        .filter((value): value is string => typeof value === "string")
+        .map((value) => value.trim())
+        .filter(Boolean)
+        .slice(0, 6)
+    : [];
   const externalUrl = typeof input.externalUrl === "string" && input.externalUrl.trim() ? input.externalUrl.trim() : null;
 
   if (!title || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug) || !excerpt || !content || !category) {
     return { error: "Judul, slug, ringkasan, isi post, dan kategori wajib diisi dengan benar." };
   }
   if (coverImageUrl && !validHttpUrl(coverImageUrl)) return { error: "URL cover harus berupa http atau https." };
+  if (mediaUrls.some((url) => !validHttpUrl(url) || new URL(url).hostname !== "raw.githubusercontent.com")) {
+    return { error: "Lampiran media harus berasal dari repository GitHub media publik." };
+  }
   if (externalUrl && !validHttpUrl(externalUrl)) return { error: "URL referensi harus berupa http atau https." };
 
   const tags = Array.isArray(input.tags)
@@ -38,7 +49,7 @@ export function parsePostInput(raw: unknown): { data?: PostInput; error?: string
 
   return {
     data: {
-      title, slug, excerpt, content, kind, category, tags, coverImageUrl, externalUrl,
+      title, slug, excerpt, content, kind, category, tags, coverImageUrl, mediaUrls, externalUrl,
       featured: Boolean(input.featured),
       published: input.published !== false,
     },
