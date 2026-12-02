@@ -423,27 +423,13 @@
       "archived": false,
       "url": "https://github.com/razzaqinspires/axiom-lm",
       "audit_status": "readme-reviewed",
-      "source_archive_status": "snapshotted",
-      "source_archived_file_count": 12,
-      "source_archived_paths": [
-        "README.md",
-        "CHANGELOG.md",
-        "docs/ARCHITECTURE.md",
-        "docs/TRAINING.md",
-        "pyproject.toml",
-        "requirements.txt",
-        "src/axiom_lm/__main__.py",
-        "src/axiom_lm/cli.py",
-        "src/axiom_lm/config.py",
-        "src/axiom_lm/model.py",
-        "src/axiom_lm/training.py",
-        "tests/test_model.py"
-      ],
-      "source_archive_batches": [
-        "2026-12-02-batch-11.json"
-      ],
+      "source_archive_status": "private-source-excluded",
+      "source_archived_file_count": 0,
+      "source_archived_paths": [],
+      "source_archive_batches": [],
       "readme_snapshot_status": "not-confirmed",
-      "source_snapshot_count": 0
+      "source_snapshot_count": 0,
+      "source_archive_note": "Repository visibility is private; source bodies are not mirrored in this public Library. Metadata remains indexed."
     },
     {
       "id": "1439994083",
@@ -637,19 +623,14 @@
       "size_kb": 124286,
       "archived": false,
       "url": "https://github.com/razzaqinspires/cuankita-market",
-      "audit_status": "source-reviewed-no-readme",
-      "source_archive_status": "snapshotted",
-      "source_archived_file_count": 3,
-      "source_archived_paths": [
-        "package.json",
-        "index.js",
-        "src/main.js"
-      ],
-      "source_archive_batches": [
-        "2026-12-02-batch-12.json"
-      ],
+      "audit_status": "metadata-only",
+      "source_archive_status": "private-source-excluded",
+      "source_archived_file_count": 0,
+      "source_archived_paths": [],
+      "source_archive_batches": [],
       "readme_snapshot_status": "not-confirmed",
-      "source_snapshot_count": 0
+      "source_snapshot_count": 0,
+      "source_archive_note": "Repository visibility is private; source bodies are not mirrored in this public Library. Metadata remains indexed."
     },
     {
       "id": "1052715768",
@@ -1490,23 +1471,14 @@
       "size_kb": 100,
       "archived": false,
       "url": "https://github.com/razzaqinspires/rise-crystals",
-      "audit_status": "source-reviewed-no-readme",
-      "source_archive_status": "snapshotted",
-      "source_archived_file_count": 7,
-      "source_archived_paths": [
-        "package.json",
-        "main.js",
-        "handler.js",
-        "lib/plugin-loader.js",
-        "lib/groq-provider.js",
-        "plugins/core/genesis.js",
-        "plugins/core/vitality.js"
-      ],
-      "source_archive_batches": [
-        "2026-12-02-batch-13.json"
-      ],
+      "audit_status": "metadata-only",
+      "source_archive_status": "private-source-excluded",
+      "source_archived_file_count": 0,
+      "source_archived_paths": [],
+      "source_archive_batches": [],
       "readme_snapshot_status": "not-confirmed",
-      "source_snapshot_count": 0
+      "source_snapshot_count": 0,
+      "source_archive_note": "Repository visibility is private; source bodies are not mirrored in this public Library. Metadata remains indexed."
     },
     {
       "id": "1130916782",
@@ -2274,13 +2246,15 @@
   ],
   "source_coverage": {
     "total_repositories": 101,
-    "source_snapshotted": 97,
-    "readme_reviewed": 75,
-    "source_snapshotted_without_readme": 22,
+    "source_snapshotted": 94,
+    "readme_reviewed": 74,
+    "source_snapshotted_without_readme": 20,
     "empty_repositories": 4,
-    "bundle_file_entries": 141,
-    "bundle_count": 12,
-    "snapshot_policy": "UTF-8 source snapshots and upstream Git blob SHAs; secrets, sessions, runtime state and binary assets excluded."
+    "private_source_excluded": 3,
+    "private_readme_reviewed_but_not_mirrored": 1,
+    "bundle_file_entries": 119,
+    "bundle_count": 9,
+    "snapshot_policy": "Public repositories only: UTF-8 source snapshots and upstream Git blob SHAs; private source, secrets, sessions, runtime state and binary assets excluded."
   },
   "readme_snapshots_archived": 74,
   "dossier_reviewed": 75,
