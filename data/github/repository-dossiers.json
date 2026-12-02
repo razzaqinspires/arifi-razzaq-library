@@ -76,7 +76,8 @@
       ],
       "limits": "README repository tertinggal dari perubahan Gemini TTS. Audit source aktual dan sinkronisasi dokumentasi masih diperlukan.",
       "readme_present": true,
-      "review_status": "readme-reviewed"
+      "review_status": "readme-reviewed",
+      "inventory_status": "historical"
     },
     {
       "name": "axiom-lm",
@@ -1819,6 +1820,9 @@
     "inventory": 3,
     "empty": 5,
     "metadata": 1,
-    "unavailable": 0
+    "unavailable": 0,
+    "current_repositories": 100,
+    "historical_repository_records": 1,
+    "total_archive_records": 101
   }
 }
