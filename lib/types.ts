@@ -61,6 +61,7 @@ export type PostCard = {
   category: string;
   tags: string[];
   coverImageUrl: string | null;
+  mediaUrls: string[];
   externalUrl: string | null;
   featured: boolean;
   published: boolean;
