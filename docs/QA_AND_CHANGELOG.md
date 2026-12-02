@@ -190,3 +190,27 @@ After `npm start`, verify homepage sections, `/website-templates/index.html` and
 - The database bootstrap guard was not disabled. This avoids publishing a misleading build that cannot support the PostgreSQL-backed application.
 - Next action: configure the pooled PostgreSQL/Neon URL directly in Vercel Project Settings → Environment Variables, then redeploy.
 - No claim is made that v0.8.0 is live on the public site.
+
+
+## v0.9.0 — Expanded GitHub source archive (2026-12-02)
+
+| Check | Status | Evidence / limitation |
+|---|---|---|
+| GitHub repository inventory | PASS | 101 repository records in the local manifest |
+| Dossier register | PASS (scoped) | 81 structured dossier records; review labels and limitations are retained per dossier |
+| README snapshots | PASS (scoped) | 74 repositories marked with archived README snapshots in the manifest |
+| Selected source fetch/archive | PASS (scoped) | VYRO pipeline, Ocha, Claude skill, AION, Lyra-LLM, and Sentience Engine files archived with source blob IDs |
+| Source provenance | PASS (scoped) | Source paths and Git blob SHA-1 IDs recorded in dossier `source_refs` / provenance documentation |
+| Credential exclusion | PASS (pattern screening) | Private keys and common provider/GitHub token patterns were excluded; placeholder values are not treated as live credentials |
+| Same-site `/next` UI | SOURCE UPDATED | Counts and per-file source references are displayed; dossier navigation remains `/next?repo=...` within the site |
+| Local lint / typecheck / production build | NOT RUN | No local checkout with installed dependencies was available in this GitHub connector workflow |
+| Runtime / integration tests | NOT RUN | Source snapshots were not executed against external services |
+| Browser / mobile QA | NOT RUN | Requires a running deployment and browser session |
+| Live Vercel deployment | BLOCKED / NOT VERIFIED | Production/Preview need the pooled PostgreSQL `DATABASE_URL`; the build guard must remain enabled |
+
+### Coverage interpretation
+
+- Current manifest distribution: 74 `readme-reviewed`, 24 `metadata-only`, one `empty-or-no-file`, and two `source-reviewed-no-readme`.
+- The 81 dossier records contain 47 explicit `readme-reviewed` labels, 28 unspecified review labels, four empty/no-file records, and two source-reviewed/no-README records. These counts describe distinct fields in the current data and should not be collapsed into a full code-audit claim.
+- README snapshots and selected scripts are archival evidence. They do not prove that the described feature is implemented completely, secure, tested, deployed or connected to a live third-party account.
+- Do not archive `.env` files, live credentials, private keys, WhatsApp sessions, private runtime modules, user data, or confidential deployment state.
