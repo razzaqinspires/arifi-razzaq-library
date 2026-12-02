@@ -181,3 +181,12 @@ After `npm start`, verify homepage sections, `/website-templates/index.html` and
 - README review is not a full code, security, license, runtime, or deployment audit.
 - Git blob SHA-1 values are Git provenance identifiers, not SHA-256 content digests.
 - Never infer that features described in README are live or operational without source/runtime verification.
+
+
+### v0.8.0 Production deployment follow-up (2026-12-02)
+
+- Vercel build was triggered for commit `5d7a741`.
+- **BLOCKED:** `scripts/build.mjs` stopped before Next.js compilation because Vercel has no `DATABASE_URL` configured. The project environment-variable listing returned an empty set.
+- The database bootstrap guard was not disabled. This avoids publishing a misleading build that cannot support the PostgreSQL-backed application.
+- Next action: configure the pooled PostgreSQL/Neon URL directly in Vercel Project Settings → Environment Variables, then redeploy.
+- No claim is made that v0.8.0 is live on the public site.
