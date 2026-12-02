@@ -264,7 +264,7 @@ Stage 82 publication status and migration notes: `docs/STAGE82-PUBLICATION-STATU
 
 ## v0.8.0 — GitHub engineering archive and /next dossier index
 
-- Added a complete metadata index for 100 repositories visible to the connected GitHub account.
+- Added a complete metadata index for 101 repositories (100 from account listing plus one directly confirmed repository) visible to the connected GitHub account.
 - Added 20 README-level source dossiers, with stack, fetched file list, limitations and explicit audit boundaries.
 - Updated `/next` to read the local repository manifest and dossier data; repository detail navigation remains within the same website route and does not open GitHub View or a new tab.
 - Added source snapshots for 20 README files and selected operational scripts from Arifi Razzaq Library, Nexora Cloud and VYRO MEDIA.
