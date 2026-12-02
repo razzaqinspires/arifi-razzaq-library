@@ -1,0 +1,76 @@
+name: Export Arifi Razzaq Library ZIP
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/export-library-zip.yml"
+      - "README.md"
+      - "package.json"
+      - "package-lock.json"
+      - "app/**"
+      - "components/**"
+      - "data/**"
+      - "docs/**"
+      - "scripts/**"
+      - "archive/**"
+      - "projects/**"
+      - "website-templates/**"
+      - "public/**"
+      - "AGENTS.md"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout current source
+        uses: actions/checkout@v4
+
+      - name: Build sanitized project ZIP
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from zipfile import ZipFile, ZIP_DEFLATED
+
+          root = Path(".")
+          output = Path("arifi-razzaq-library-v0.10.0.zip")
+          excluded_dirs = {
+              ".git", "node_modules", ".next", ".vercel", ".turbo", ".cache",
+              "coverage", "test-results", "playwright-report", "__pycache__",
+          }
+          excluded_suffixes = {".zip", ".pem", ".key", ".p12", ".pfx"}
+          count = 0
+
+          with ZipFile(output, "w", compression=ZIP_DEFLATED, compresslevel=8) as archive:
+              for path in sorted(root.rglob("*")):
+                  if not path.is_file() or path == output:
+                      continue
+                  rel = path.relative_to(root)
+                  if any(part in excluded_dirs for part in rel.parts):
+                      continue
+                  name = path.name
+                  if name.startswith(".env") and name != ".env.example":
+                      continue
+                  if path.suffix.lower() in excluded_suffixes:
+                      continue
+                  if name in {"arifi-razzaq-library.zip", "arifi-razzaq-library-full.zip"}:
+                      continue
+                  archive.write(path, Path("arifi-razzaq-library") / rel)
+                  count += 1
+
+          print(f"Included {count} tracked and source files.")
+          print(f"Created {output} ({output.stat().st_size} bytes).")
+          PY
+
+      - name: Upload ZIP artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: arifi-razzaq-library-v0.10.0
+          path: arifi-razzaq-library-v0.10.0.zip
+          if-no-files-found: error
+          retention-days: 14
