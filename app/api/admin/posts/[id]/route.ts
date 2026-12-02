@@ -15,9 +15,9 @@ export async function PUT(request: Request, context: Context) {
     const p = parsed.data;
     const result = await query(
       `UPDATE posts SET title=$1, slug=$2, excerpt=$3, content=$4, kind=$5, category=$6,
-       tags=$7, cover_image_url=$8, external_url=$9, featured=$10, published=$11, updated_at=NOW()
-       WHERE id=$12 RETURNING id::int AS id, slug, published`,
-      [p.title, p.slug, p.excerpt, p.content, p.kind, p.category, p.tags, p.coverImageUrl, p.externalUrl, p.featured, p.published, id],
+       tags=$7, cover_image_url=$8, media_urls=$9, external_url=$10, featured=$11, published=$12, updated_at=NOW()
+       WHERE id=$13 RETURNING id::int AS id, slug, published`,
+      [p.title, p.slug, p.excerpt, p.content, p.kind, p.category, p.tags, p.coverImageUrl, p.mediaUrls, p.externalUrl, p.featured, p.published, id],
     );
     if (!result.rowCount) return Response.json({ error: "Post tidak ditemukan." }, { status: 404 });
     return Response.json({ ok: true, post: result.rows[0] });
