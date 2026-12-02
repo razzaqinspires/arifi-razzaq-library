@@ -339,3 +339,9 @@ ALTER TABLE public.release_ratings ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.release_comments ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.posts ENABLE ROW LEVEL SECURITY;
 ALTER TABLE public.post_comments ENABLE ROW LEVEL SECURITY;
+
+
+-- Community media binaries live in a dedicated public GitHub repository.
+-- PostgreSQL stores only lightweight public URL metadata, never the media bytes.
+ALTER TABLE public.posts
+  ADD COLUMN IF NOT EXISTS media_urls text[] NOT NULL DEFAULT '{}'::text[];
