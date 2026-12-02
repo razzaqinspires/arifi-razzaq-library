@@ -26,7 +26,7 @@ Migration `initial_arifi_library_schema` was applied successfully. It creates:
 - `posts`
 - `post_comments`
 
-The migration seeds 19 starter journal/community posts. Initial verification found 19 rows in `posts`, zero rows in the other five tables, and all six tables present. All six public-schema tables have Row Level Security enabled.
+The migration seeds 19 starter journal/community posts. The current application schema also has `posts.media_urls` (`text[]`) for public GitHub attachment URLs. It stores URL references only; image and video bytes do not go into PostgreSQL or Supabase Storage. Initial verification found 19 rows in `posts`, zero rows in the other five tables, and all six tables present. All six public-schema tables have Row Level Security enabled.
 
 ## Security model
 
@@ -67,7 +67,11 @@ npm run typecheck
 npm run build
 ```
 
-The hosted Supabase migration was verified through the database tools. The repository's `pg` runtime connection, local startup, and Vercel deployment remain pending until `DATABASE_URL` is configured in those environments and the corresponding checks are run.
+The Vercel build log on 2026-12-02 confirms that the Transaction Pooler `DATABASE_URL` connected successfully and the idempotent schema/seed bootstrap completed before Next.js compilation. The prior build then failed later during TypeScript checking; it was not a database connection failure. The `/api/health` route and authenticated CRUD flows still require post-deployment runtime verification.
+
+## Media storage boundary
+
+Community images/videos are stored in a dedicated public GitHub repository, not in this database. PostgreSQL stores only attachment URL metadata in `posts.media_urls` and the existing `cover_image_url`. Upload setup is described in `GITHUB_MEDIA_STORAGE.md`.
 
 ## Historical provider
 
