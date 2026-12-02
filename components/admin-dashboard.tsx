@@ -5,6 +5,7 @@ import type { FormEvent } from "react";
 import { useEffect, useMemo, useState } from "react";
 import { LIBRARY_CATEGORIES, POST_CATEGORIES, POST_KIND_LABELS } from "@/lib/content";
 import type { PostCard, PostKind, ReleaseCard } from "@/lib/types";
+import { CommunityMediaUploader } from "@/components/community-media-uploader";
 
 type AdminComment = {
   id: number;
@@ -24,7 +25,7 @@ type FormState = {
 };
 type PostFormState = {
   title: string; slug: string; excerpt: string; content: string; kind: PostKind; category: string;
-  tags: string; coverImageUrl: string; externalUrl: string; featured: boolean; published: boolean;
+  tags: string; coverImageUrl: string; mediaUrls: string[]; externalUrl: string; featured: boolean; published: boolean;
 };
 type AdminPost = PostCard & { content: string };
 
@@ -34,7 +35,7 @@ const emptyForm: FormState = {
 };
 const emptyPostForm: PostFormState = {
   title: "", slug: "", excerpt: "", content: "", kind: "journal", category: "Catatan Harian",
-  tags: "", coverImageUrl: "", externalUrl: "", featured: false, published: true,
+  tags: "", coverImageUrl: "", mediaUrls: [], externalUrl: "", featured: false, published: true,
 };
 const slugify = (text: string) => text.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
@@ -199,7 +200,7 @@ export function AdminDashboard() {
   function editPost(post: AdminPost) {
     setPostForm({
       title: post.title, slug: post.slug, excerpt: post.excerpt, content: post.content, kind: post.kind,
-      category: post.category, tags: (post.tags || []).join(", "), coverImageUrl: post.coverImageUrl || "",
+      category: post.category, tags: (post.tags || []).join(", "), coverImageUrl: post.coverImageUrl || "", mediaUrls: post.mediaUrls || [],
       externalUrl: post.externalUrl || "", featured: Boolean(post.featured), published: Boolean(post.published),
     });
     setManualPostSlug(true); setEditingPostId(post.id); setPostError(""); setNotice("");
@@ -301,6 +302,16 @@ export function AdminDashboard() {
             <label>Isi post<textarea value={postForm.content} onChange={(event) => updatePost("content", event.target.value)} rows={12} placeholder="Tulis proses kerja, hal yang dipelajari, konteks teknis, pertanyaan, atau diskusi. Pisahkan paragraf dengan baris kosong." required /></label>
             <label>Kategori<select value={postForm.category} onChange={(event) => updatePost("category", event.target.value)}>{postCategoryOptions.map((item) => <option key={item}>{item}</option>)}</select></label>
             <label>Tags <span className="label-hint">Pisahkan dengan koma</span><input value={postForm.tags} onChange={(event) => updatePost("tags", event.target.value)} placeholder="nodejs, learning, open-source" /></label>
+            <CommunityMediaUploader
+              postSlug={postForm.slug || slugify(postForm.title) || "community-post"}
+              existingCount={postForm.mediaUrls.length}
+              onUploaded={(media) => setPostForm((current) => ({
+                ...current,
+                mediaUrls: [...current.mediaUrls, media.url],
+                coverImageUrl: !current.coverImageUrl && media.type.startsWith("image/") ? media.url : current.coverImageUrl,
+              }))}
+            />
+            <small>{postForm.mediaUrls.length} media sudah ditautkan ke post. File tersimpan di repository GitHub publik; PostgreSQL hanya menyimpan URL.</small>
             <label>URL cover (opsional)<input type="url" value={postForm.coverImageUrl} onChange={(event) => updatePost("coverImageUrl", event.target.value)} placeholder="https://.../cover.jpg" /></label>
             <label>URL referensi / repositori (opsional)<input type="url" value={postForm.externalUrl} onChange={(event) => updatePost("externalUrl", event.target.value)} placeholder="https://github.com/..." /></label>
             <div className="post-toggles"><label className="featured-toggle"><input type="checkbox" checked={postForm.featured} onChange={(event) => updatePost("featured", event.target.checked)} /> <span>Prioritaskan post ini</span></label><label className="featured-toggle"><input type="checkbox" checked={postForm.published} onChange={(event) => updatePost("published", event.target.checked)} /> <span>Publikasikan sekarang</span></label></div>
