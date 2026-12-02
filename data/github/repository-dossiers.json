@@ -1361,6 +1361,39 @@
       ],
       "review_status": "readme-reviewed",
       "readme_present": true
+    },
+    {
+      "name": "I-live-What-awareness-is-this",
+      "summary": "GitHub reported this repository as empty when its README/root contents were requested; no source files were returned in that inspection.",
+      "stack": "No package/build manifest or source tree available in the observed empty repository state.",
+      "files": [],
+      "limits": "Empty repository state was observed during the 2026-12-02 source review. Recheck if files are added later; no implementation, tests, security or deployment claims can be made.",
+      "source_refs": [],
+      "review_status": "empty-or-no-files",
+      "tree_truncated": false,
+      "readme_present": false
+    },
+    {
+      "name": "nemesis-protocol",
+      "summary": "GitHub reported this repository as empty when its README/root contents were requested; no source files were returned in that inspection.",
+      "stack": "No package/build manifest or source tree available in the observed empty repository state.",
+      "files": [],
+      "limits": "Empty repository state was observed during the 2026-12-02 source review. Recheck if files are added later; no implementation, tests, security or deployment claims can be made.",
+      "source_refs": [],
+      "review_status": "empty-or-no-files",
+      "tree_truncated": false,
+      "readme_present": false
+    },
+    {
+      "name": "nexus-anime",
+      "summary": "GitHub reported this repository as empty when its README/root contents were requested; no source files were returned in that inspection.",
+      "stack": "No package/build manifest or source tree available in the observed empty repository state.",
+      "files": [],
+      "limits": "Empty repository state was observed during the 2026-12-02 source review. Recheck if files are added later; no implementation, tests, security or deployment claims can be made.",
+      "source_refs": [],
+      "review_status": "empty-or-no-files",
+      "tree_truncated": false,
+      "readme_present": false
     }
   ]
 }
