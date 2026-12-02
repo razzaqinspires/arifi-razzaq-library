@@ -1,5 +1,50 @@
 # QA and changelog
 
+## v0.11.0 — Build repair and GitHub community media — 2026-12-02
+
+### Implemented and pushed
+
+- Fixed the /next repository index type model so optional GitHub metadata fields (description, language, updated_at) are declared before filtering/rendering.
+- Removed the unused root Neon configuration that caused TypeScript to resolve a missing @neon/config/v1 module. Removed the obsolete Neon project config and provisioning shell script from the active app setup.
+- Removed unused @neon/config and @neon/env packages from package.json/package-lock.json, synchronized package version 0.11.0, and bounded Node.js to >=22.16.0 <27.
+- Added authenticated /api/admin/media upload route using GitHub Contents API, with file signature checks, an allowlist of image/video MIME types, and a 3 MB per-file size cap.
+- Added Creator Studio multi-file uploader. Uploads are sent sequentially; the form permits up to six attachments on a post.
+- Added posts.media_urls (text[]) to the idempotent schema. Post create/update APIs persist only URL references. Public feed and detail APIs expose the URL list.
+- Added image/video rendering on post detail pages.
+- Added docs/GITHUB_MEDIA_STORAGE.md and updated README.md, docs/AUTOMATED_STARTUP.md, and docs/SUPABASE_SETUP.md.
+- Added GITHUB_MEDIA_REPOSITORY and GITHUB_MEDIA_BRANCH to Vercel Production, Preview, and Development environment scopes.
+
+### Verification evidence
+
+| Check | Status | Evidence / limitation |
+|---|---|---|
+| Supabase PostgreSQL build bootstrap | PASS | Supplied Vercel log: Transaction Pooler connection succeeded; schema and seed verification completed |
+| Next.js compilation on previous build | PASS | Supplied log: optimized production compilation succeeded in 6.5s |
+| Original TypeScript failure diagnosis | CONFIRMED | Supplied log showed optional repo metadata fields missing in app/next/page.tsx and unused neon.ts import failing resolution |
+| Source fix for /next type | COMMITTED | Explicit RepositoryItem type includes optional description/language/updated_at |
+| Neon build blocker removal | COMMITTED | Removed neon.ts/.neon/scripts/setup-neon.sh and Neon dependencies from package/lock |
+| Media upload API and UI | COMMITTED | Source routes/components, signature validation, per-file cap, GitHub Contents API upload |
+| PostgreSQL media binary storage | NOT USED | Schema adds only text[] of public URLs; no binary column/object upload |
+| Full local lint/typecheck | NOT RUN | No local repository checkout with dependencies was available through the connected GitHub workflow |
+| Latest Vercel build | PENDING | Must inspect deployment created from the final v0.11.0 main commit |
+| Public GitHub media upload end-to-end | BLOCKED | Dedicated public repository and GITHUB_MEDIA_TOKEN must be provisioned before a real upload can succeed |
+
+### Required one-time media setup
+
+- Create the public repository razzaqinspires/arifi-razzaq-library-media and initialize its main branch with a README.
+- Create a Fine-grained GitHub PAT restricted to that repository and grant Contents: Read and write.
+- Add GITHUB_MEDIA_TOKEN as a Vercel Sensitive/Secret for Production, Preview, and Development.
+- Never commit or expose that token. Do not upload private/consent-restricted media because repository contents are public.
+
+### Security and storage boundaries
+
+- PostgreSQL retains structured text, comments, engagement rows, and media URL metadata only. It does not store image/video bytes.
+- The upload endpoint is guarded by the existing Creator Studio admin session and sends one file per GitHub Contents API request.
+- Public Git history retains uploaded binaries even if a post reference is removed; orphan cleanup is a manual repository operation.
+- The uploader accepts JPEG, PNG, WebP, GIF, MP4, WebM, and MOV; maximum 3 MB/file and six media references per post from Creator Studio.
+
+---
+
 ## v0.5.0 — Automated Startup & Neon Build Bootstrap — 2026-11-14
 
 ### Implemented
