@@ -3,7 +3,7 @@
   "owner": "razzaqinspires",
   "source": "GitHub connected account repository listing",
   "total_repositories": 101,
-  "coverage_note": "101 repositories indexed; all 101 have dossier entries. Evidence classes: 74 README-backed, 16 source-reviewed without README, 4 inventory-only, 4 empty, 3 metadata-only, 0 unavailable. This is a repository-level source review, not a full audit of every file or runtime deployment.",
+  "coverage_note": "101 repositories indexed; all 101 have dossier records. Manifest audit/evidence classes: 74 README-backed, 16 source-reviewed without README, 4 source-inventory-only, 4 empty repositories, and 3 metadata-only. Archive source coverage: 94 public repositories snapshotted (74 README-backed and 20 without README), 4 empty repositories, and 3 private repositories excluded. One private README was reviewed but its body is not mirrored. Source snapshots and dossiers are not a full runtime/security/deployment audit.",
   "repositories": [
     {
       "id": "1135515081",
@@ -2257,25 +2257,27 @@
     "snapshot_policy": "Public repositories only: UTF-8 source snapshots and upstream Git blob SHAs; private source, secrets, sessions, runtime state and binary assets excluded."
   },
   "readme_snapshots_archived": 74,
-  "dossier_reviewed": 75,
+  "dossier_reviewed": 74,
   "source_snapshot_counts_note": "readme_snapshot_status records verified README snapshots. source_snapshot_count includes README plus selected files only for repositories with a known count; zero means no confirmed source snapshot count in this continuation register, not proof the repository has no source.",
   "dossier_count": 101,
   "dossier_review_status_counts": {
-    "unspecified": 39,
-    "readme-reviewed": 47,
-    "empty-or-no-files": 5,
-    "source-reviewed-no-readme": 7,
-    "source-inventory-only": 3
+    "readme-reviewed": 74,
+    "metadata-only": 3,
+    "source-inventory-only": 4,
+    "source-reviewed-no-readme": 16,
+    "empty-or-no-files": 4
   },
-  "dossier_count_note": "Dossier count is taken from data/github/repository-dossiers.json. A dossier may be a README summary, source-reviewed/no-README note, source inventory, or empty-repository record; it does not automatically mean full implementation review.",
+  "dossier_count_note": "Dossier count is taken from data/github/repository-dossiers.json. Review/evidence labels are distinct from the public archive status and do not automatically mean full implementation or runtime review.",
   "private_source_exclusions": [
     "axiom-lm",
     "cuankita-market",
     "rise-crystals"
   ],
   "manifest_audit_status_counts": {
-    "readme-reviewed": 75,
-    "source-reviewed-no-readme": 5,
-    "metadata-only": 21
+    "readme-reviewed": 74,
+    "source-inventory-only": 4,
+    "source-reviewed-no-readme": 16,
+    "metadata-only": 3,
+    "empty-or-no-files": 4
   }
 }
