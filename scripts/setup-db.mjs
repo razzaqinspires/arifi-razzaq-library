@@ -7,7 +7,7 @@ const { Pool } = pg;
 const connectionString = process.env.DATABASE_URL;
 
 if (!connectionString) {
-  console.error('[AR LIBRARY] DATABASE_URL belum diatur. Hubungkan Neon dan masukkan pooled connection string ke .env.local atau environment Vercel.');
+  console.error('[AR LIBRARY] DATABASE_URL belum diatur. Hubungkan Supabase dan masukkan pooled PostgreSQL connection string ke .env.local atau environment Vercel.');
   process.exit(1);
 }
 
@@ -50,7 +50,7 @@ try {
     throw new Error(`Verifikasi skema gagal; tabel belum tersedia: ${missing.join(', ')}`);
   }
 
-  console.log('[AR LIBRARY] Neon PostgreSQL terhubung; skema dan seed idempotent terverifikasi.');
+  console.log('[AR LIBRARY] Supabase PostgreSQL terhubung; skema dan seed idempotent terverifikasi.');
 } catch (error) {
   if (client) {
     try {
