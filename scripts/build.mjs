@@ -28,9 +28,9 @@ function runNodeScript(script, label, args = []) {
 try {
   if (isVercel && process.env.ARIFI_DB_AUTO_MIGRATE !== 'false') {
     if (!process.env.DATABASE_URL) {
-      throw new Error('DATABASE_URL wajib tersedia pada Vercel Production dan Preview. Tambahkan pooled Neon connection string di Project Settings → Environment Variables.');
+      throw new Error('DATABASE_URL wajib tersedia pada Vercel Production dan Preview. Tambahkan pooled PostgreSQL connection string di Project Settings → Environment Variables.');
     }
-    await runNodeScript('scripts/setup-db.mjs', 'Menyiapkan dan memverifikasi Neon PostgreSQL sebelum build Vercel...');
+    await runNodeScript('scripts/setup-db.mjs', 'Menyiapkan dan memverifikasi Supabase PostgreSQL sebelum build Vercel...');
   } else if (isVercel) {
     console.warn('[AR LIBRARY] ARIFI_DB_AUTO_MIGRATE=false; migrasi otomatis dilewati sesuai konfigurasi.');
   } else {
