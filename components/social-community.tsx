@@ -150,11 +150,11 @@ export function SocialCommunity() {
           value={body}
           onChange={(event) => setBody(event.target.value)}
           placeholder="Apa yang ingin kamu bagikan?"
-          required
+          placeholder="Apa yang ingin kamu bagikan? (opsional bila melampirkan media)"
         />
         <div>
           <small>{body.length}/1300 karakter teks</small>
-          <button className="button-primary" disabled={busy || !body.trim()}>
+          <button className="button-primary" disabled={busy || (!body.trim() && uploadedMedia.length === 0)}>
             {busy ? "Mengirim…" : "Publikasikan post"}
           </button>
         </div>
