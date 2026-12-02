@@ -3,7 +3,7 @@
   "owner": "razzaqinspires",
   "source": "GitHub connected account repository listing",
   "total_repositories": 101,
-  "coverage_note": "101 repositories indexed; 66 dossiers: 63 with README evidence, 3 source-reviewed without README or empty, 35 metadata-only awaiting review. README review is not a full code/security/runtime audit.",
+  "coverage_note": "101 repositories indexed; 74 dossiers currently recorded: 71 README-backed, 3 source-reviewed without README or empty, 27 metadata-only awaiting review. README-level records are not full implementation/security/runtime audits.",
   "repositories": [
     {
       "id": "1135515081",
@@ -967,7 +967,7 @@
       "size_kb": 42,
       "archived": false,
       "url": "https://github.com/razzaqinspires/vyro-instagram-publisher",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1468761453",
@@ -989,7 +989,7 @@
       "size_kb": 18,
       "archived": false,
       "url": "https://github.com/razzaqinspires/vyro-publishing-scheduler",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1468609107",
@@ -1000,7 +1000,7 @@
       "size_kb": 13,
       "archived": false,
       "url": "https://github.com/razzaqinspires/vyro-script-intake",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1468611505",
@@ -1011,7 +1011,7 @@
       "size_kb": 70,
       "archived": false,
       "url": "https://github.com/razzaqinspires/vyro-video-render-engine",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1343900651",
@@ -1033,7 +1033,7 @@
       "size_kb": 13,
       "archived": false,
       "url": "https://github.com/razzaqinspires/wa-bot-panel",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1427260182",
@@ -1055,7 +1055,7 @@
       "size_kb": 872,
       "archived": false,
       "url": "https://github.com/razzaqinspires/whiskay-instagram-growth",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1427422026",
@@ -1077,7 +1077,7 @@
       "size_kb": 548,
       "archived": false,
       "url": "https://github.com/razzaqinspires/xara-ai",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1141173327",
@@ -1088,7 +1088,7 @@
       "size_kb": 686,
       "archived": false,
       "url": "https://github.com/razzaqinspires/xarvionex",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1284672397",
