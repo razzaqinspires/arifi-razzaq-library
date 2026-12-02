@@ -12,6 +12,17 @@ Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, 
 Konten publik tidak dimaksudkan sebagai salinan catatan internal bisnis. Jangan publikasikan modal, data pribadi, kredensial, token, password, konfigurasi privat, atau informasi pihak lain tanpa izin.
 
 
+## Yang berubah pada v0.11.1 — build repair and storage boundaries
+
+- Memperbaiki TypeScript pada katalog `/next` dengan normalisasi metadata repository yang opsional sebelum filter dan render.
+- Mengecualikan `archive/` dari pemeriksaan TypeScript aplikasi. Folder tersebut berisi snapshot sumber/provenance dari repository lain, bukan modul runtime aplikasi; file historis seperti integrasi Neon tidak boleh ikut dikompilasi.
+- Menetapkan GitHub sebagai object/media store komunitas: file gambar dan video berada pada repository publik khusus `razzaqinspires/arifi-razzaq-library-media`; PostgreSQL tidak menyimpan binary media.
+- PostgreSQL/Supabase tetap dipakai secara terbatas untuk record post, komentar, rating, likes, URL media, dan relasi yang memang memerlukan query terstruktur. Tidak ada Supabase Storage atau tabel binary media.
+- Upload media memakai GitHub Contents API dari server, dengan validasi MIME dan signature, ukuran maksimal 3 MB per file, hingga enam lampiran per post, serta token fine-grained yang hanya diberi Contents read/write pada repository media.
+- Repository media publik dan `GITHUB_MEDIA_TOKEN` merupakan prasyarat operasional. Jangan menganggap upload publik sudah aktif sampai repository dibuat, token dipasang sebagai Vercel Secret, dan upload uji berhasil.
+- Build Vercel sebelumnya sudah membuktikan koneksi Supabase PostgreSQL dan bootstrap skema/seed berhasil; kegagalan terjadi pada type-check, bukan koneksi database.
+- Vercel build berikutnya harus memverifikasi kembali TypeScript, lint, Next.js production build, dan deployment Production setelah commit ini.
+
 ## Yang berubah pada v0.11.0 — GitHub media storage and lightweight PostgreSQL
 
 - Memperbaiki type-check /next dengan tipe repository eksplisit untuk metadata description, language, dan tanggal pembaruan yang bersifat opsional.
