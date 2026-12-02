@@ -80,13 +80,20 @@
     },
     {
       "name": "axiom-lm",
-      "summary": "Private repository indexed only through account metadata; its source content is intentionally not copied to this public Library.",
-      "stack": "Not reviewed in public archive",
-      "files": [],
-      "limits": "Repository visibility is private. Do not mirror README, code, configuration, assets, or runtime data into this public repository. Keep only non-sensitive repository metadata here.",
-      "readme_present": false,
-      "review_status": "metadata-only",
-      "source_refs": []
+      "summary": "AXIOM-LM v0.1.0 is a native decoder-only Transformer research prototype trained from scratch with locally initialized parameters, a UTF-8 byte tokenizer, causal self-attention, local checkpoints and autoregressive sampling. An optional JSONL Cloud bridge is disabled by default.",
+      "stack": "Python 3.10+; PyTorch 2.3+; CLI; local training/checkpoint pipeline",
+      "files": [
+        "README.md",
+        "CHANGELOG.md",
+        "docs/ARCHITECTURE.md",
+        "docs/CLOUD_BRIDGE.md",
+        "docs/TRAINING.md",
+        "pyproject.toml",
+        "src/axiom_lm/__main__.py",
+        "src/axiom_lm/inference.py",
+        "src/axiom_lm/training.py"
+      ],
+      "limits": "README explicitly says sample corpus is only a smoke-test corpus and does not create a useful general-purpose assistant. A few training steps verify pipeline, not intelligence. Training reproducibility is not guaranteed bit-for-bit across hardware/kernels/library versions."
     },
     {
       "name": "vyro-ai-content-engine",
@@ -1638,13 +1645,17 @@
     },
     {
       "name": "cuankita-market",
-      "summary": "Private repository indexed only through account metadata; its source content is intentionally not copied to this public Library.",
-      "stack": "Not reviewed in public archive",
-      "files": [],
-      "limits": "Repository visibility is private. Do not mirror README, code, configuration, assets, or runtime data into this public repository. Keep only non-sensitive repository metadata here.",
-      "source_refs": [],
-      "review_status": "metadata-only",
-      "readme_present": false
+      "summary": "Cuankita Market / Autonomous System V3.0 is a Node.js application with a bootstrapper, main controller, intent engine, command registry and a local storage vault using live/temp/backup/archive/inspection zones.",
+      "stack": "Node.js; CommonJS; Express (port 3000 referenced by bootstrapper); Rust renderer crate; local filesystem persistence",
+      "files": [
+        "package.json",
+        "index.js",
+        "src/main.js",
+        "src/engine/intentEngine.js",
+        "src/engine/commandRegistry.js",
+        "src/database/core.js"
+      ],
+      "limits": "No README was present in the default-branch tree. Repository is private and relatively large; selected files were reviewed, not all 1,801 files. Storage behavior and runtime safety were not tested; bootstrapper attempts to terminate any process on TCP port 3000."
     },
     {
       "name": "my-assets",
@@ -1726,13 +1737,17 @@
     },
     {
       "name": "rise-crystals",
-      "summary": "Private repository indexed only through account metadata; its source content is intentionally not copied to this public Library.",
-      "stack": "Not reviewed in public archive",
-      "files": [],
-      "limits": "Repository visibility is private. Do not mirror README, code, configuration, assets, or runtime data into this public repository. Keep only non-sensitive repository metadata here.",
-      "source_refs": [],
-      "review_status": "metadata-only",
-      "readme_present": false
+      "summary": "Rise Crystals WhatsApp bot uses Baileys-style message handling, plugin modules, Groq-backed conversational responses, XP/level progression and a scheduled-task loader that scans task modules every minute in Asia/Jakarta time.",
+      "stack": "Node.js ES Modules; WhatsApp Baileys; Axios; Groq API; moment-timezone; plugin architecture",
+      "files": [
+        "package.json",
+        "main.js",
+        "handler.js",
+        "lib/plugin-loader.js",
+        "lib/groq-provider.js",
+        "lib/scheduler.js"
+      ],
+      "limits": "No README was present in the default-branch tree. Config and runtime credentials were intentionally not archived. Provider behavior, WhatsApp connectivity, scheduler idempotency and production security were not tested."
     },
     {
       "name": "RPG-War-Game-on-WhatsApp-Bot",
