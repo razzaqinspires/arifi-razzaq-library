@@ -159,3 +159,25 @@ After `npm start`, verify homepage sections, `/website-templates/index.html` and
 - Added separate landscape SVG cover assets for the Journal and Community posts (`whiskay-stage82-reliability.svg` and `whiskay-stage82-community.svg`). These are original vector illustrations, not AI-generated images.
 - Recorded the actual local test evidence: `npm run verify:stage82-all` passed 94/94 tests across Stage 82/81/80/79/75; an additional Stage 75/78/79 run passed 32/32 tests.
 - Production verification, deployment, dependency-backed Library lint/typecheck/build, and database migration against the live database remain pending. This source package does not claim that the community post is already published to the live site.
+
+
+## v0.8.0 — GitHub repository archive and same-site /next index (2026-12-02)
+
+| Check | Status | Evidence / limitation |
+|---|---|---|
+| Repository metadata inventory | PASS | 100 repositories fetched from connected GitHub account and stored in `data/github/repositories.json` |
+| README review | PASS (scoped) | 20 README files fetched; dossier data and source audit document created |
+| README snapshots | PASS | 20 source README snapshots stored under `archive/github-source/` |
+| Selected script snapshots | PASS | 9 source scripts/API files fetched and preserved with source blob SHA provenance |
+| Provenance register | PASS | Original Git blob SHA-1 IDs and source paths recorded in `archive/github-source/PROVENANCE.md` |
+| /next same-site navigation | SOURCE UPDATED | Next.js page uses local JSON manifest and `Link` to `/next?repo=...`; no GitHub View links are authored |
+| Lint / TypeScript / production build | NOT RUN | No local checkout/dependency installation was available in this GitHub connector workflow |
+| Browser/mobile QA | NOT RUN | Requires running deployment/browser session |
+| Live Library deployment | NOT VERIFIED | GitHub source commits do not prove that the public website deployment completed |
+
+### Known audit boundaries
+
+- 80 repositories remain metadata-only in this batch.
+- README review is not a full code, security, license, runtime, or deployment audit.
+- Git blob SHA-1 values are Git provenance identifiers, not SHA-256 content digests.
+- Never infer that features described in README are live or operational without source/runtime verification.
