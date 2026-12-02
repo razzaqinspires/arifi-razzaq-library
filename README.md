@@ -1,6 +1,6 @@
 # Arifi Razzaq Library — Projects, Products & Documentation
 
-**Versi: 0.10.0** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
+**Versi: 0.11.0** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
 
 Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, eksperimen, dan diskusi komunitas. Website ini mengembangkan Creator Library menjadi pusat proyek dan dokumentasi dengan area yang dipisahkan melalui navigasi khusus:
 
@@ -12,6 +12,20 @@ Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, 
 Konten publik tidak dimaksudkan sebagai salinan catatan internal bisnis. Jangan publikasikan modal, data pribadi, kredensial, token, password, konfigurasi privat, atau informasi pihak lain tanpa izin.
 
 
+## Yang berubah pada v0.11.0 — GitHub media storage and lightweight PostgreSQL
+
+- Memperbaiki type-check /next dengan tipe repository eksplisit untuk metadata description, language, dan tanggal pembaruan yang bersifat opsional.
+- Menghapus konfigurasi serta skrip provisioning Neon yang tidak lagi digunakan; menghapus dependency Neon yang tidak diperlukan dari lockfile.
+- Memperbarui label, script, versi package ke 0.11.0, dan rentang Node.js menjadi >=22.16.0 <27.
+- Menambahkan API admin /api/admin/media yang menerima upload terautentikasi, memvalidasi MIME dan signature file, lalu mengunggah file ke GitHub Contents API.
+- Menambahkan uploader media ke Creator Studio; gambar/video diunggah berurutan, maksimal 3 MB per file dan 6 file per post.
+- Menambahkan lampiran media_urls pada post. PostgreSQL hanya menyimpan URL media; byte gambar/video disimpan sebagai file pada repository GitHub publik khusus.
+- Menambahkan rendering lampiran gambar dan video pada halaman detail post serta style uploader/gallery.
+- Menambahkan dokumentasi konfigurasi repository media dan token. Repository razzaqinspires/arifi-razzaq-library-media dan GITHUB_MEDIA_TOKEN masih harus disiapkan sebelum upload publik dapat dipakai.
+- Menambahkan environment GITHUB_MEDIA_REPOSITORY dan GITHUB_MEDIA_BRANCH pada Vercel Production, Preview, dan Development. Token upload tidak disimpan ke source code atau Git.
+- Memperbarui README dan panduan database agar PostgreSQL tetap dipakai untuk data ringan terstruktur, bukan penyimpanan binary.
+
+Status QA: source changes sudah dipush ke main; build Vercel untuk commit perubahan ini perlu diperiksa setelah deployment. Upload media end-to-end masih menunggu repository publik dan token scoped.
 ## Yang berubah pada v0.10.0 — inventory refresh and reproducible sync
 
 - Menyelaraskan inventaris aktif menjadi 100 repository yang dikembalikan oleh koneksi GitHub; satu repository lama tetap disimpan sebagai record historis dan tidak dihitung sebagai repository aktif.
@@ -43,11 +57,11 @@ Konten publik tidak dimaksudkan sebagai salinan catatan internal bisnis. Jangan 
 
 - Menjadikan `npm start` sebagai satu perintah startup lokal: memuat environment, memeriksa koneksi PostgreSQL, menerapkan skema idempotent dengan advisory lock, memverifikasi tabel, membuat production build jika belum ada, lalu menjalankan Next.js.
 - Menjadikan `npm run dev` memakai bootstrap database yang sama sebelum menjalankan server pengembangan.
-- Mengubah `npm run build` agar pada Vercel menjalankan bootstrap Neon PostgreSQL sebelum `next build`; build berhenti jika database tidak tersedia atau skema gagal disiapkan.
+- Mengubah `npm run build` agar pada Vercel menjalankan bootstrap PostgreSQL sebelum `next build`; build berhenti jika database tidak tersedia atau skema gagal disiapkan.
 - Menambahkan endpoint health check `/api/health` dan perintah diagnostik `npm run db:check`.
-- Mengoptimalkan pool PostgreSQL untuk fungsi serverless dengan satu koneksi per warm instance dan menganjurkan pooled Neon connection URI.
-- Menambahkan `docs/AUTOMATED_STARTUP.md` untuk membedakan startup aplikasi dari provisioning infrastruktur Neon.
-- Menegaskan bahwa `neon init` / `neon deploy` adalah langkah infrastruktur terotorisasi yang dijalankan sekali, bukan proses yang dipanggil pada setiap start atau request Vercel.
+- Mengoptimalkan pool PostgreSQL untuk fungsi serverless dengan satu koneksi per warm instance dan menganjurkan pooled connection URI.
+- Menambahkan `docs/AUTOMATED_STARTUP.md` untuk membedakan startup aplikasi dari provisioning infrastruktur database.
+- Menegaskan bahwa provisioning infrastruktur database adalah langkah terpisah, bukan proses yang dipanggil pada setiap start atau request Vercel.
 
 ## Yang berubah pada v0.4.0
 
@@ -57,7 +71,7 @@ Konten publik tidak dimaksudkan sebagai salinan catatan internal bisnis. Jangan 
 - Menyimpan source HERU BALI TOUR pada `projects/client-work/heru-bali-tour/` beserta URL publiknya. Source tersebut adalah client work dan tidak otomatis berlisensi untuk penggunaan ulang.
 - Mencatat WHISKAY-BOT dan AISYAH × NEXORA sebagai sistem/proyek internal; vendor database dan hosting tetap menjadi detail operasional privat, bukan portofolio.
 - Menambahkan `docs/WORKLOG.md`, `docs/PORTFOLIO_AND_SERVICES.md`, `docs/NEON_SETUP.md`, dan `AGENTS.md`.
-- Menambahkan skrip opsional `npm run neon:setup`; provisioning Neon memerlukan sesi autentikasi akun dan tidak dieksekusi otomatis saat build.
+- Menambahkan panduan setup provider database sebagai langkah infrastruktur terpisah; provisioning tidak dieksekusi otomatis saat build.
 - Menyesuaikan `db:setup` agar membaca `.env` dan `.env.local`.
 
 ## Yang berubah pada v0.3.0
@@ -129,7 +143,7 @@ cd arifi-razzaq-library
 # Siapkan environment
 cp .env.example .env
 nvim .env
-# Neon CLI may also write .env.local; keep both files private
+# .env.local is ignored by Git; keep real credentials only in local/Vercel secrets
 
 # Install dependency
 npm install
@@ -191,11 +205,12 @@ Setiap item yang diterbitkan ke Library harus memiliki keterangan lisensi atau i
 ## Arsitektur singkat
 
 - Next.js App Router: halaman publik, API routes, dan Creator Studio.
-- PostgreSQL: tabel `releases` untuk materi unduhan; `posts` untuk jurnal/diskusi; `release_comments` dan `post_comments` untuk komentar; tabel likes/ratings untuk release.
+- PostgreSQL: hanya data ringan terstruktur—record `releases`, teks dan metadata `posts`, `media_urls` (array URL publik), komentar, likes, dan ratings. Database tidak menyimpan byte gambar/video.
 - Cookie anonim untuk identitas visitor like/rating dan komentar; bukan sistem akun komunitas.
 - Admin berbasis password dan HMAC-signed HTTP-only cookie.
 - File rilis tetap di-host pada layanan eksternal; aplikasi menyimpan URL dan menghitung redirect download.
-- Tidak ada binary storage maupun upload file langsung dalam versi ini.
+- Lampiran komunitas disimpan sebagai file pada repository GitHub publik khusus; PostgreSQL hanya menyimpan URL/metadata media.
+- API upload server-side menggunakan `GITHUB_MEDIA_TOKEN`, memerlukan sesi admin, memvalidasi format file, dan mengirim file melalui GitHub Contents API.
 
 ## Database migration
 
@@ -222,7 +237,9 @@ Schema menggunakan `CREATE TABLE IF NOT EXISTS` dan starter posts memakai `ON CO
 | `app/api/admin/post-comments/` | API moderasi komentar post |
 | `db/schema.sql` | Schema release, post, engagement, dan komentar |
 | `lib/content.ts` | Taksonomi kategori dan label jenis post |
-| `lib/post-input.ts` | Sanitasi dan validasi input post |
+| `lib/post-input.ts` | Sanitasi dan validasi input post/media URL |
+| `app/api/admin/media/route.ts` | Upload media admin ke repository GitHub publik |
+| `components/community-media-uploader.tsx` | UI upload gambar/video post |
 | `docs/PUBLICATION_GUIDELINES.md` | Checklist publikasi dan praktik aman |
 
 ## Perintah
@@ -235,8 +252,7 @@ npm run db:check   # uji koneksi dan tabel inti
 npm run db:setup   # jalankan bootstrap skema secara manual
 npm run lint       # ESLint
 npm run typecheck  # TypeScript check
-npm run neon:setup # provisioning Neon sekali, dari terminal terotorisasi
-npm run neon:status # tampilkan project/branch terhubung
+npm run github:sync # Sinkronisasi inventaris GitHub
 ```
 
 Panduan satu-perintah dan alur Vercel: `docs/AUTOMATED_STARTUP.md`. Pada Vercel, platform memakai Build Command dan Node.js Functions; bukan proses `npm start` permanen. Pastikan `DATABASE_URL` production dan preview diatur pada Vercel sebelum deployment.
@@ -255,9 +271,9 @@ Lihat `docs/PORTFOLIO_AND_SERVICES.md` dan `docs/WORKLOG.md` untuk catatan lengk
 
 ## Supabase PostgreSQL
 
-Database aktif Arifi Razzaq Library menggunakan Supabase PostgreSQL di region Singapore (`ap-southeast-1`). Detail proyek, skema awal, keamanan RLS, dan langkah konfigurasi koneksi tercatat di `docs/SUPABASE_SETUP.md`. Setelah pooled `DATABASE_URL` dipasang di `.env.local` dan Vercel, `npm start` / `npm run dev` menyiapkan skema sebelum server lokal berjalan, sedangkan setiap Vercel build menyiapkan skema sebelum `next build`. Lihat `docs/AUTOMATED_STARTUP.md`. Jangan menyimpan database URI, kata sandi, atau API key ke repository.
+Database aktif Arifi Razzaq Library menggunakan Supabase PostgreSQL di region Singapore (`ap-southeast-1`). Detail proyek, skema awal, keamanan RLS, dan langkah konfigurasi koneksi tercatat di `docs/SUPABASE_SETUP.md`. Setelah pooled `DATABASE_URL` dipasang di `.env.local` dan Vercel, `npm start` / `npm run dev` menyiapkan skema sebelum server lokal berjalan, sedangkan setiap Vercel build menyiapkan skema sebelum `next build`. PostgreSQL hanya menampung data katalog, post, komentar, dan metadata/URL; file media binary tidak disimpan di database. Lihat `docs/AUTOMATED_STARTUP.md` dan `docs/GITHUB_MEDIA_STORAGE.md`. Jangan menyimpan database URI, kata sandi, atau API key ke repository.
 
-Dokumentasi `docs/NEON_SETUP.md` dan perintah `neon:*` dipertahankan sebagai catatan historis; tidak lagi digunakan oleh konfigurasi database aktif.
+Dokumentasi `docs/NEON_SETUP.md` dipertahankan sebagai catatan historis; konfigurasi aktif menggunakan Supabase PostgreSQL.
 
 ## Status publikasi v0.6.0
 
@@ -265,11 +281,11 @@ Source Library telah diperbarui dan dikemas untuk ditinjau. Pembaruan ini belum 
 
 ## Deployment
 
-Deploy di platform yang mendukung Next.js 16 dan PostgreSQL, misalnya Vercel dengan database terkelola. Atur `DATABASE_URL`, `ADMIN_PASSWORD`, `SESSION_SECRET`, dan `NEXT_PUBLIC_SITE_URL` pada environment deployment. Untuk Supabase, gunakan pooled PostgreSQL URI (Transaction pooler) untuk route Node.js pada deployment serverless. Pada Vercel, `npm run build` menjalankan bootstrap skema otomatis dan membutuhkan `DATABASE_URL` yang valid; secara lokal, `npm start` atau `npm run dev` menjalankan bootstrap sebelum server aktif. Jangan mengandalkan filesystem deployment untuk menyimpan file unduhan.
+Deploy di platform yang mendukung Next.js 16 dan PostgreSQL, misalnya Vercel dengan database terkelola. Atur `DATABASE_URL`, `ADMIN_PASSWORD`, `SESSION_SECRET`, `NEXT_PUBLIC_SITE_URL`, `GITHUB_MEDIA_REPOSITORY`, `GITHUB_MEDIA_BRANCH`, dan `GITHUB_MEDIA_TOKEN` pada environment deployment. `GITHUB_MEDIA_TOKEN` harus berupa Fine-grained PAT yang hanya memiliki Contents: Read and write pada repository media publik khusus, disimpan sebagai Vercel Secret. Untuk Supabase, gunakan pooled PostgreSQL URI (Transaction pooler) untuk route Node.js pada deployment serverless. Pada Vercel, `npm run build` menjalankan bootstrap skema otomatis dan membutuhkan `DATABASE_URL` yang valid; secara lokal, `npm start` atau `npm run dev` menjalankan bootstrap sebelum server aktif. Jangan mengandalkan filesystem deployment untuk menyimpan file unduhan atau lampiran komunitas.
 
 ## QA status
 
-Status v0.6.0 dicatat di `docs/QA_AND_CHANGELOG.md`. Jangan menganggap deployment Neon, migration database, atau end-to-end test berhasil sebelum perintahnya dijalankan dan output-nya dicatat.
+Pada log build sebelum perbaikan, koneksi Supabase PostgreSQL dan bootstrap skema berhasil; build gagal pada TypeScript check karena tipe metadata `/next` dan import konfigurasi Neon yang tidak digunakan. Kedua sumber kegagalan tersebut sudah diperbaiki pada v0.11.0. Hasil build deployment terbaru serta upload media end-to-end harus diverifikasi terpisah. Lihat `docs/QA_AND_CHANGELOG.md`.
 
 ## Public website structure (v0.6.0)
 
