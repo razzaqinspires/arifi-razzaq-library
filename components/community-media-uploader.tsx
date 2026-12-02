@@ -2,17 +2,18 @@
 
 import { useState } from "react";
 
-type UploadedMedia = { url: string; type: string; path: string; size: number };
+export type UploadedMedia = { url: string; type: string; path: string; size: number };
 type Props = {
   postSlug: string;
   existingCount: number;
   onUploaded: (media: UploadedMedia) => void;
+  uploadEndpoint?: string;
 };
 
 const MAX_FILE_BYTES = 3 * 1024 * 1024;
 const MAX_MEDIA_PER_POST = 6;
 
-export function CommunityMediaUploader({ postSlug, existingCount, onUploaded }: Props) {
+export function CommunityMediaUploader({ postSlug, existingCount, onUploaded, uploadEndpoint = "/api/admin/media" }: Props) {
   const [files, setFiles] = useState<File[]>([]);
   const [uploading, setUploading] = useState(false);
   const [progress, setProgress] = useState("");
@@ -39,7 +40,7 @@ export function CommunityMediaUploader({ postSlug, existingCount, onUploaded }: 
         const form = new FormData();
         form.set("file", file);
         form.set("postSlug", postSlug);
-        const response = await fetch("/api/admin/media", { method: "POST", body: form });
+        const response = await fetch(uploadEndpoint, { method: "POST", body: form });
         const data = await response.json();
         if (!response.ok) throw new Error(data.error || `Upload ${file.name} gagal.`);
         onUploaded(data.media as UploadedMedia);
