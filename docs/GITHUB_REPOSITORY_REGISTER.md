@@ -2,11 +2,11 @@
 
 **Generated:** 2026-12-02  
 **Owner:** `razzaqinspires`  
-**Repositories visible to connected GitHub account:** 100
+**Repositories indexed:** 101
 
 ## Coverage
 
-- All 100 repositories are indexed in `data/github/repositories.json`.
+- All 101 indexed repositories are indexed in `data/github/repositories.json`.
 - 20 repositories have README-level review in the current source audit; the remainder are marked metadata-only.
 - `/next` reads the local manifest and opens repository dossiers through same-site navigation. It does not send visitors to GitHub View or open a new tab.
 - README review and selected script review are not equivalent to a full code, security, runtime, license, or deployment audit.
