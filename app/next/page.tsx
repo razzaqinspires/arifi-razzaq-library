@@ -2,11 +2,29 @@ import Link from "next/link";
 import repoIndex from "@/data/github/repositories.json";
 import dossierIndex from "@/data/github/repository-dossiers.json";
 
+type RepositoryItem = {
+  id: string;
+  full_name: string;
+  name: string;
+  visibility: string;
+  default_branch: string;
+  size_kb: number;
+  archived: boolean;
+  url: string;
+  audit_status: string;
+  source_archive_status: string;
+  inventory_status?: string;
+  description?: string | null;
+  language?: string | null;
+  updated_at?: string | null;
+  source_archived_paths?: string[];
+};
+
 export default async function NextArchivePage({searchParams}:{searchParams:Promise<{repo?:string;q?:string}>}) {
  const params=await searchParams;
  const selected=params.repo;
  const query=(params.q??"").trim().toLowerCase();
- const allRepos=repoIndex.repositories;
+ const allRepos=repoIndex.repositories as RepositoryItem[];
  const selectedRepo=allRepos.find(item=>item.name===selected);
  const dossier=dossierIndex.dossiers.find(item=>item.name===selected);
  const coverage=repoIndex.source_coverage;
