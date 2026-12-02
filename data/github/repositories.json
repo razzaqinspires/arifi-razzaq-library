@@ -23,7 +23,10 @@
         "main.js",
         "package.json"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/A-Boat-That-Seeks-Out-Friends/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1126592038",
@@ -49,7 +52,10 @@
         "system/limbs/py_bridge/animate_svd.py",
         "system/limbs/py_bridge/search_engine.py"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/AION/README.md",
+      "source_snapshot_count": 4
     },
     {
       "id": "1126299888",
@@ -68,7 +74,9 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-08.json"
-      ]
+      ],
+      "readme_snapshot_status": "not-confirmed",
+      "source_snapshot_count": 0
     },
     {
       "id": "1127311514",
@@ -89,7 +97,10 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-02.json"
-      ]
+      ],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/aion-landing/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1135631604",
@@ -110,7 +121,10 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-02.json"
-      ]
+      ],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/aion-native-core/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1443631491",
@@ -127,7 +141,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/aisyah-nexora-android/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1085678938",
@@ -148,7 +165,10 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-02.json"
-      ]
+      ],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/alma-ai/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1449509851",
@@ -168,7 +188,10 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-02.json"
-      ]
+      ],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/animaxp/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1448514543",
@@ -185,7 +208,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/aniverse-pro/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1090348121",
@@ -205,7 +231,9 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-08.json"
-      ]
+      ],
+      "readme_snapshot_status": "not-confirmed",
+      "source_snapshot_count": 0
     },
     {
       "id": "1045591271",
@@ -222,7 +250,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/ARGUS/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1045642226",
@@ -239,7 +270,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/ARGUS-v2/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1054066171",
@@ -260,7 +294,10 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-03.json"
-      ]
+      ],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/arifi-01-protocol-runner/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1449931126",
@@ -281,7 +318,10 @@
         "scripts/setup-db.mjs",
         "scripts/test-nexora-integration.mjs"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/arifi-razzaq-library/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1469522426",
@@ -298,7 +338,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/artificial-consciousness-component/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1331541671",
@@ -318,7 +361,10 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-03.json"
-      ]
+      ],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/arzzq-picks/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1334203984",
@@ -338,7 +384,10 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-03.json"
-      ]
+      ],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/arzzq-picks-admin/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1135601171",
@@ -360,7 +409,9 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-03.json"
-      ]
+      ],
+      "readme_snapshot_status": "not-confirmed",
+      "source_snapshot_count": 0
     },
     {
       "id": "1476378080",
@@ -375,7 +426,9 @@
       "source_archive_status": "not-archived",
       "source_archived_file_count": 0,
       "source_archived_paths": [],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "not-confirmed",
+      "source_snapshot_count": 0
     },
     {
       "id": "1439994083",
@@ -396,7 +449,10 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-03.json"
-      ]
+      ],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/baileys-consciousness-bot/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1151929252",
@@ -417,7 +473,10 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-03.json"
-      ]
+      ],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/bengkel-backend-api/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1300506035",
@@ -436,7 +495,9 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-06.json"
-      ]
+      ],
+      "readme_snapshot_status": "not-confirmed",
+      "source_snapshot_count": 0
     },
     {
       "id": "1135642745",
@@ -456,7 +517,9 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-06.json"
-      ]
+      ],
+      "readme_snapshot_status": "not-confirmed",
+      "source_snapshot_count": 0
     },
     {
       "id": "1011949851",
@@ -473,7 +536,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/cerebrum-ai-framework/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1476315272",
@@ -495,7 +561,10 @@
         "scripts/doctor.py",
         "scripts/release_audit.py"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/claude-ai-connector-skill/README.md",
+      "source_snapshot_count": 6
     },
     {
       "id": "1150452710",
@@ -515,7 +584,10 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-04.json"
-      ]
+      ],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/cobamulai-freelance-landing/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1344275716",
@@ -536,7 +608,10 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-04.json"
-      ]
+      ],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/courier-route-memory/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1104528241",
@@ -551,7 +626,9 @@
       "source_archive_status": "not-archived",
       "source_archived_file_count": 0,
       "source_archived_paths": [],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "not-confirmed",
+      "source_snapshot_count": 0
     },
     {
       "id": "1052715768",
@@ -568,7 +645,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/donation-portofolio/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1045939662",
@@ -589,7 +669,10 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-04.json"
-      ]
+      ],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/ECHO/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1432864093",
@@ -611,7 +694,10 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-04.json"
-      ]
+      ],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/egg-calculator/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1045606641",
@@ -632,7 +718,10 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-04.json"
-      ]
+      ],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/EIDOLON/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1022945755",
@@ -652,7 +741,9 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-05.json"
-      ]
+      ],
+      "readme_snapshot_status": "not-confirmed",
+      "source_snapshot_count": 0
     },
     {
       "id": "1343710171",
@@ -669,7 +760,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/github-repo-intelligence/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1457689814",
@@ -686,7 +780,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/heru-bali-tour-website/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1045634772",
@@ -703,7 +800,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/HYDRA/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1135588170",
@@ -719,7 +819,9 @@
       "source_archived_file_count": 0,
       "source_archived_paths": [],
       "source_archive_batches": [],
-      "source_archive_note": "GitHub Git Trees returned HTTP 409: Git Repository is empty."
+      "source_archive_note": "GitHub Git Trees returned HTTP 409: Git Repository is empty.",
+      "readme_snapshot_status": "not-confirmed",
+      "source_snapshot_count": 0
     },
     {
       "id": "1312937637",
@@ -736,7 +838,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/ig-bot-notoken/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1312915109",
@@ -757,7 +862,10 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-05.json"
-      ]
+      ],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/ig-bot-webhook/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1480164273",
@@ -775,7 +883,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/indonesian-voice-studio/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1052533094",
@@ -798,7 +909,10 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-05.json"
-      ]
+      ],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/konversi-pro/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1135639252",
@@ -818,7 +932,9 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-05.json"
-      ]
+      ],
+      "readme_snapshot_status": "not-confirmed",
+      "source_snapshot_count": 0
     },
     {
       "id": "1070708001",
@@ -840,7 +956,10 @@
         "train_lora.py",
         "training_webhook.py"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/lyra-llm/README.md",
+      "source_snapshot_count": 6
     },
     {
       "id": "1022839614",
@@ -857,7 +976,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/metacognitive-nexus/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1152767307",
@@ -874,7 +996,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/mexa-frontend/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1045697253",
@@ -891,7 +1016,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/MIMIR/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1134577595",
@@ -908,7 +1036,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/Minicraft-Bot-On-Telegram/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1230670726",
@@ -927,7 +1058,9 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-08.json"
-      ]
+      ],
+      "readme_snapshot_status": "not-confirmed",
+      "source_snapshot_count": 0
     },
     {
       "id": "1230674800",
@@ -946,7 +1079,9 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-08.json"
-      ]
+      ],
+      "readme_snapshot_status": "not-confirmed",
+      "source_snapshot_count": 0
     },
     {
       "id": "1025890321",
@@ -962,7 +1097,9 @@
       "source_archived_file_count": 0,
       "source_archived_paths": [],
       "source_archive_batches": [],
-      "source_archive_note": "GitHub Git Trees returned HTTP 409: Git Repository is empty."
+      "source_archive_note": "GitHub Git Trees returned HTTP 409: Git Repository is empty.",
+      "readme_snapshot_status": "not-confirmed",
+      "source_snapshot_count": 0
     },
     {
       "id": "1016116422",
@@ -979,7 +1116,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/neuralsim-framework/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1457740588",
@@ -997,7 +1137,10 @@
         "README.md",
         "scripts/bootstrap.mjs"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/nexora-cloud/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1352781650",
@@ -1014,7 +1157,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/nexora-whatsapp-bot/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1135693560",
@@ -1030,7 +1176,9 @@
       "source_archived_file_count": 0,
       "source_archived_paths": [],
       "source_archive_batches": [],
-      "source_archive_note": "GitHub Git Trees returned HTTP 409: Git Repository is empty."
+      "source_archive_note": "GitHub Git Trees returned HTTP 409: Git Repository is empty.",
+      "readme_snapshot_status": "not-confirmed",
+      "source_snapshot_count": 0
     },
     {
       "id": "1326430068",
@@ -1047,7 +1195,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/nova-cee-bot/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1463787278",
@@ -1079,7 +1230,10 @@
         "src/core/source-batch.js",
         "test/hot-reload-batch.test.js"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/ocha-lidya-whatsapp-bot/README.md",
+      "source_snapshot_count": 13
     },
     {
       "id": "1045580317",
@@ -1096,7 +1250,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/ORACLE/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1100207251",
@@ -1113,7 +1270,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/portofolio/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1226166687",
@@ -1132,7 +1292,9 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-08.json"
-      ]
+      ],
+      "readme_snapshot_status": "not-confirmed",
+      "source_snapshot_count": 0
     },
     {
       "id": "1071264555",
@@ -1151,7 +1313,9 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-06.json"
-      ]
+      ],
+      "readme_snapshot_status": "not-confirmed",
+      "source_snapshot_count": 0
     },
     {
       "id": "1045567657",
@@ -1168,7 +1332,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/prometheus-validator/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1047321938",
@@ -1185,7 +1352,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/prometheus-wa-bot/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1052683462",
@@ -1202,7 +1372,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/pushup-counter/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1441004072",
@@ -1219,7 +1392,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/razzaq-adzan-engine/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1065827917",
@@ -1236,7 +1412,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/razzaq-pretty/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1414010161",
@@ -1253,7 +1432,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/razzaq-ventures-platform/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1135686478",
@@ -1274,7 +1456,9 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-05.json"
-      ]
+      ],
+      "readme_snapshot_status": "not-confirmed",
+      "source_snapshot_count": 0
     },
     {
       "id": "1057236140",
@@ -1289,7 +1473,9 @@
       "source_archive_status": "not-archived",
       "source_archived_file_count": 0,
       "source_archived_paths": [],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "not-confirmed",
+      "source_snapshot_count": 0
     },
     {
       "id": "1130916782",
@@ -1306,7 +1492,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/roco-ai/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1135637989",
@@ -1327,7 +1516,9 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-08.json"
-      ]
+      ],
+      "readme_snapshot_status": "not-confirmed",
+      "source_snapshot_count": 0
     },
     {
       "id": "1414036133",
@@ -1343,7 +1534,9 @@
       "source_archived_file_count": 0,
       "source_archived_paths": [],
       "source_archive_batches": [],
-      "source_archive_note": "GitHub Git Trees returned HTTP 409: Git Repository is empty."
+      "source_archive_note": "GitHub Git Trees returned HTTP 409: Git Repository is empty.",
+      "readme_snapshot_status": "not-confirmed",
+      "source_snapshot_count": 0
     },
     {
       "id": "1070445263",
@@ -1363,7 +1556,9 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-06.json"
-      ]
+      ],
+      "readme_snapshot_status": "not-confirmed",
+      "source_snapshot_count": 0
     },
     {
       "id": "1072747483",
@@ -1383,7 +1578,10 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-06.json"
-      ]
+      ],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/seca-aegis-final/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1074507439",
@@ -1406,7 +1604,10 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-06.json"
-      ]
+      ],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/sentience-engine/README.md",
+      "source_snapshot_count": 5
     },
     {
       "id": "1345017719",
@@ -1423,7 +1624,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/share-text-tracker/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1033147662",
@@ -1440,7 +1644,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/signal-framework/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1064410535",
@@ -1461,7 +1668,9 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-07.json"
-      ]
+      ],
+      "readme_snapshot_status": "not-confirmed",
+      "source_snapshot_count": 0
     },
     {
       "id": "1135685023",
@@ -1482,7 +1691,9 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-07.json"
-      ]
+      ],
+      "readme_snapshot_status": "not-confirmed",
+      "source_snapshot_count": 0
     },
     {
       "id": "1135524061",
@@ -1504,7 +1715,9 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-07.json"
-      ]
+      ],
+      "readme_snapshot_status": "not-confirmed",
+      "source_snapshot_count": 0
     },
     {
       "id": "1439937539",
@@ -1521,7 +1734,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/teamdrop-portal/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1130918880",
@@ -1538,7 +1754,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/tesla-radix/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1135676736",
@@ -1558,7 +1777,9 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-07.json"
-      ]
+      ],
+      "readme_snapshot_status": "not-confirmed",
+      "source_snapshot_count": 0
     },
     {
       "id": "1063016386",
@@ -1575,7 +1796,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/vrzaq/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1025943134",
@@ -1596,7 +1820,10 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-07.json"
-      ]
+      ],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/vrzaq-protocol-core/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1468601297",
@@ -1613,7 +1840,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/vyro-ai-content-engine/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1468606817",
@@ -1630,7 +1860,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/vyro-ai-voice-studio/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1468614885",
@@ -1660,7 +1893,10 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-09.json"
-      ]
+      ],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/vyro-instagram-publisher/README.md",
+      "source_snapshot_count": 10
     },
     {
       "id": "1468761453",
@@ -1681,7 +1917,10 @@
         "scripts/validate_library.py",
         "server/api-guard.js"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/vyro-media-library-site/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1468618237",
@@ -1705,7 +1944,10 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-09.json"
-      ]
+      ],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/vyro-publishing-scheduler/README.md",
+      "source_snapshot_count": 5
     },
     {
       "id": "1468609107",
@@ -1730,7 +1972,10 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-09.json"
-      ]
+      ],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/vyro-script-intake/README.md",
+      "source_snapshot_count": 6
     },
     {
       "id": "1468611505",
@@ -1761,7 +2006,10 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-09.json"
-      ]
+      ],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/vyro-video-render-engine/README.md",
+      "source_snapshot_count": 11
     },
     {
       "id": "1343900651",
@@ -1778,7 +2026,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/wa-bot-esm/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1343905584",
@@ -1799,7 +2050,10 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-09.json"
-      ]
+      ],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/wa-bot-panel/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1427260182",
@@ -1816,7 +2070,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/whiskay-bot/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1449521938",
@@ -1839,7 +2096,10 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-10.json"
-      ]
+      ],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/whiskay-instagram-growth/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1427422026",
@@ -1856,7 +2116,10 @@
       "source_archived_paths": [
         "README.md"
       ],
-      "source_archive_batches": []
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/whiskay-rpg-companion/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1323645795",
@@ -1878,7 +2141,10 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-10.json"
-      ]
+      ],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/xara-ai/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1141173327",
@@ -1903,7 +2169,10 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-10.json"
-      ]
+      ],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/xarvionex/README.md",
+      "source_snapshot_count": 1
     },
     {
       "id": "1284672397",
@@ -1923,7 +2192,9 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-07.json"
-      ]
+      ],
+      "readme_snapshot_status": "not-confirmed",
+      "source_snapshot_count": 0
     },
     {
       "id": "1448508663",
@@ -1942,7 +2213,9 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-08.json"
-      ]
+      ],
+      "readme_snapshot_status": "not-confirmed",
+      "source_snapshot_count": 0
     },
     {
       "id": "1448517646",
@@ -1962,7 +2235,10 @@
       ],
       "source_archive_batches": [
         "2026-12-02-batch-08.json"
-      ]
+      ],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/zenith-anime/README.md",
+      "source_snapshot_count": 1
     }
   ],
   "source_coverage": {
@@ -1974,5 +2250,8 @@
     "bundle_file_entries": 119,
     "bundle_count": 9,
     "snapshot_policy": "UTF-8 source snapshots and upstream Git blob SHAs; secrets, sessions, runtime data and binary assets excluded."
-  }
+  },
+  "readme_snapshots_archived": 74,
+  "dossier_reviewed": 74,
+  "source_snapshot_counts_note": "readme_snapshot_status records verified README snapshots. source_snapshot_count includes README plus selected files only for repositories with a known count; zero means no confirmed source snapshot count in this continuation register, not proof the repository has no source."
 }
