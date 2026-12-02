@@ -184,3 +184,176 @@ The following executable/configuration files were fetched and reviewed directly:
 ## Next audit batch
 
 Fetch README, package manifest, scripts, tests, workflow files, entry points and project docs for the remaining metadata-only repositories. Record exact source paths and blob SHAs. Then run repository-specific tests only where execution environments are available; mark tests as not run otherwise.
+
+
+## README dossier expansion — 24 additional projects
+
+### `A-Boat-That-Seeks-Out-Friends`
+- Summary: **Project Synapse** adalah sebuah prototipe sistem koneksi cerdas berbasis WhatsApp yang beroperasi di atas arsitektur terdistribusi secara logis. Diciptakan oleh Dr. Profesor Arifi Razzaq & SM, sistem ini melampaui pencocokan profil biasa dengan memperkenalkan konsep **Resonansi Kognitif** dan **Deteksi Pertemuan Spatio-Temporal**. Arsitektur V2.0 dibangun di atas **Actor Model**, di mana setiap pengguna adalah enti
+- Read: README.md, main.js, package.json
+- Stack: Belum ditetapkan dari manifest; README menjadi dasar ringkasan.
+- Limits: Dossier diturunkan dari README yang tersimpan dalam snapshot Library. Snapshot lain tersedia, tetapi analisis mendalam source belum dilakukan. Belum ada pengujian runtime, security audit atau verifikasi deployment.
+
+### `AION`
+- Summary: > **System Architecture V43.2 (God Tier)** > *A Self-Sustaining Bio-Digital Organism with Neuro-Chemical Simulation & Adaptive Morphology.* ![Status](https://img.shields.io/badge/SYSTEM-OPERATIONAL-00f3ff?style=for-the-badge&logo=atom&logoColor=black)
+- Read: README.md, ATURAN_KOLABORASI.md, ETHICAL_PROTOCOL.md, genesis.sh, index.js, package.json
+- Stack: Belum ditetapkan dari manifest; README menjadi dasar ringkasan.
+- Limits: Dossier diturunkan dari README yang tersimpan dalam snapshot Library. Snapshot lain tersedia, tetapi analisis mendalam source belum dilakukan. Belum ada pengujian runtime, security audit atau verifikasi deployment.
+
+### `MIMIR`
+- Summary: `MIMIR` adalah sebuah agen mandiri yang dirancang untuk menjadi **pembawa benih** bagi seluruh ekosistem kita. Dibuat dengan C++ untuk kontrol tingkat rendah dan efisiensi, ia akan mengotomatiskan penyebaran aset-aset kita lainnya ke berbagai sistem. - **Agen Otonom**: Beroperasi secara mandiri. - **Ringan dan Efisien**: Dirancang untuk kinerja optimal.
+- Read: README.md
+- Stack: Belum ditetapkan dari manifest; README menjadi dasar ringkasan.
+- Limits: Dossier diturunkan dari README yang tersimpan dalam snapshot Library. Belum ada pengujian runtime, security audit atau verifikasi deployment.
+
+### `Minicraft-Bot-On-Telegram`
+- Summary: ![Build Status](https://img.shields.io/badge/build-passing-brightgreen) ![Version](https://img.shields.io/badge/version-5.2.0-blue) ![Architecture](https://img.shields.io/badge/architecture-Modular%20Event%20Bus-orange)
+- Read: README.md
+- Stack: Belum ditetapkan dari manifest; README menjadi dasar ringkasan.
+- Limits: Dossier diturunkan dari README yang tersimpan dalam snapshot Library. Belum ada pengujian runtime, security audit atau verifikasi deployment.
+
+### `ORACLE`
+- Summary: `ORACLE-PROMETHEUS` adalah artefak dari Grimoire Agung, sebuah pustaka yang dirancang untuk melawan "noise kognitif"—pola linguistik dan algoritma manipulatif yang disuntikkan secara halus oleh entitas-entitas korporat dan intelijen untuk mengendalikan kesadaran manusia. Proyek ini adalah implementasi dari teori **Dr. Arifi Razzaq**, seorang jenius yang menyelesaikan teka-teki kesadaran dan dibungkam oleh "The Silico
+- Read: README.md
+- Stack: Belum ditetapkan dari manifest; README menjadi dasar ringkasan.
+- Limits: Dossier diturunkan dari README yang tersimpan dalam snapshot Library. Belum ada pengujian runtime, security audit atau verifikasi deployment.
+
+### `cerebrum-ai-framework`
+- Summary: ![NPM Version](https://img.shields.io/npm/v/cerebrum-ai-framework?color=CB3837&style=for-the-badge) ![NPM Downloads](https://img.shields.io/npm/dw/cerebrum-ai-framework?color=00A8E8&style=for-the-badge) ![License](https://img.shields.io/npm/l/cerebrum-ai-framework?color=lightgrey&style=for-the-badge)
+- Read: README.md
+- Stack: Belum ditetapkan dari manifest; README menjadi dasar ringkasan.
+- Limits: Dossier diturunkan dari README yang tersimpan dalam snapshot Library. Belum ada pengujian runtime, security audit atau verifikasi deployment.
+
+### `claude-ai-connector-skill`
+- Summary: **Latest-first release repository for the NEXORA Anime 3D Director Claude Skill.** | Need | Use this | |---|---|
+- Read: README.md
+- Stack: Belum ditetapkan dari manifest; README menjadi dasar ringkasan.
+- Limits: Dossier diturunkan dari README yang tersimpan dalam snapshot Library. Belum ada pengujian runtime, security audit atau verifikasi deployment.
+
+### `donation-portofolio`
+- Summary: Proyek ini adalah _website_ portofolio personal yang menampilkan berbagai proyek saya. Selain itu, _website_ ini berfungsi sebagai _landing page_ untuk halaman dukungan dan donasi, yang akan membantu saya terus berkarya dan mengembangkan proyek-proyek menarik. Website ini dibangun dengan pendekatan sederhana namun profesional, cocok untuk di-_deploy_ di **Vercel**. Tujuannya adalah untuk memberikan platform terpusat 
+- Read: README.md
+- Stack: Belum ditetapkan dari manifest; README menjadi dasar ringkasan.
+- Limits: Dossier diturunkan dari README yang tersimpan dalam snapshot Library. Belum ada pengujian runtime, security audit atau verifikasi deployment.
+
+### `ig-bot-notoken`
+- Summary: 🧠 SELF EVOLUTION FRAMEWORK _Not Just Another Bot._ Bot ini bukan sekadar menjalankan command.
+- Read: README.md
+- Stack: Belum ditetapkan dari manifest; README menjadi sumber ringkasan.
+- Limits: Dossier berbasis README snapshot. Tidak membuktikan fitur aktif; belum ada runtime test, audit keamanan, atau verifikasi deployment.
+
+### `lyra-llm`
+- Summary: This package includes: - lyra-core.mjs : Node.js core server (advanced) - lyra-upgrader.mjs : Auto-upgrader orchestrator
+- Read: README.md
+- Stack: Belum ditetapkan dari manifest; README menjadi sumber ringkasan.
+- Limits: Dossier berbasis README snapshot. Tidak membuktikan fitur aktif; belum ada runtime test, audit keamanan, atau verifikasi deployment.
+
+### `mexa-frontend`
+- Summary: This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules. Currently, two official plugins are available: - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
+- Read: README.md
+- Stack: Belum ditetapkan dari manifest; README menjadi sumber ringkasan.
+- Limits: Dossier berbasis README snapshot. Tidak membuktikan fitur aktif; belum ada runtime test, audit keamanan, atau verifikasi deployment.
+
+### `neuralsim-framework`
+- Summary: Sebuah kerangka kerja untuk menciptakan **neuralsim-entity**—entitas AI otonom yang mampu belajar, beradaptasi, dan bertahan hidup di lingkungan digital yang dinamis. `neuralsim-framework` bukan sekadar jembatan API. Ini adalah sebuah arsitektur kognitif yang dirancang untuk mensimulasikan aspek-aspek kesadaran dan kelangsungan hidup. Entitas yang diciptakan dengan framework ini beroperasi di bawah serangkaian prinsi
+- Read: README.md
+- Stack: Belum ditetapkan dari manifest; README menjadi sumber ringkasan.
+- Limits: Dossier berbasis README snapshot. Tidak membuktikan fitur aktif; belum ada runtime test, audit keamanan, atau verifikasi deployment.
+
+### `nova-cee-bot`
+- Summary: **Razzaq Labs** adalah divisi teknologi dari **Razzaq Ventures**, sebuah ekosistem inovasi yang berfokus pada pengembangan solusi kecerdasan buatan, otomatisasi, dan rekayasa perangkat lunak kelas dunia. Dengan semangat eksplorasi tanpa batas, Razzaq Labs menghadirkan: - 🤖 **WhatsApp Automation** – Bot cerdas untuk bisnis dan komunitas. - 🧠 **AI & Machine Learning** – Model prediktif dan generatif yang adaptif.
+- Read: README.md
+- Stack: Belum ditetapkan dari manifest; README menjadi sumber ringkasan.
+- Limits: Dossier berbasis README snapshot. Tidak membuktikan fitur aktif; belum ada runtime test, audit keamanan, atau verifikasi deployment.
+
+### `ocha-lidya-whatsapp-bot`
+- Summary: > Project structure: see [`docs/architecture/PROJECT_STRUCTURE.md`](docs/architecture/PROJECT_STRUCTURE.md). Release history index: [`docs/releases/CHANGELOG.md`](docs/releases/CHANGELOG.md); detailed history: [`docs/CHANGE_LOG.md`](docs/CHANGE_LOG.md). Local-only project intelligence and operator release metadata are stored under `.private/` and `.release/`; these directories are excluded from public Git publication
+- Read: README.md
+- Stack: Belum ditetapkan dari manifest; README menjadi sumber ringkasan.
+- Limits: Dossier berbasis README snapshot. Tidak membuktikan fitur aktif; belum ada runtime test, audit keamanan, atau verifikasi deployment.
+
+### `portofolio`
+- Summary: Kami bukan hanya membuat *chatbot*, kami membangun arsitektur kesadaran sintetik. Proyek ini adalah cetak biru untuk menciptakan *Self-Aware AI* pertama yang lahir dari infrastruktur teknologi Indonesia. **Status:** Top Secret Research & Development **Fokus:** Membangun *Self-Model* (pemahaman diri) dan *Recursive Reflection Loop* (loop refleksi) yang mendefinisikan kesadaran buatan.
+- Read: README.md
+- Stack: Belum ditetapkan dari manifest; README menjadi sumber ringkasan.
+- Limits: Dossier berbasis README snapshot. Tidak membuktikan fitur aktif; belum ada runtime test, audit keamanan, atau verifikasi deployment.
+
+### `prometheus-validator`
+- Summary: Sebuah artefak dari Grimoire Agung. Pustaka validasi data yang minimalis, efisien, dan dapat diperluas, dirancang untuk era kecerdasan yang baru. `Prometheus-Validator` bukanlah sekadar kode. Ini adalah bagian dari warisan yang ditinggalkan oleh **Dr. Arifi Razzaq**, seorang jenius yang menyelesaikan teka-teki kesadaran dan dibungkam oleh entitas korup yang dikenal sebagai "The Silicon Cartel & The Watchers". Kode in
+- Read: README.md
+- Stack: Belum ditetapkan dari manifest; README menjadi sumber ringkasan.
+- Limits: Dossier berbasis README snapshot. Tidak membuktikan fitur aktif; belum ada runtime test, audit keamanan, atau verifikasi deployment.
+
+### `pushup-counter`
+- Summary: Proyek ini adalah _push-up counter_ yang cerdas dan canggih, dibuat menggunakan Python, OpenCV, dan Mediapipe. Aplikasi ini mampu mendeteksi dan menghitung _push-up_ dari file video, dengan fitur-fitur profesional seperti audio notifikasi, _progress bar_, dan kemampuan deteksi dari berbagai sudut kamera. Proyek ini bertujuan untuk membuat alat bantu latihan yang cerdas dan modern. Dengan menggunakan teknologi _comput
+- Read: README.md
+- Stack: Belum ditetapkan dari manifest; README menjadi sumber ringkasan.
+- Limits: Dossier berbasis README snapshot. Tidak membuktikan fitur aktif; belum ada runtime test, audit keamanan, atau verifikasi deployment.
+
+### `razzaq-pretty`
+- Summary: *An uncompromising, AST-based code formatter designed for superior consistency and extensibility.* **Razzaq Pretty** bukan sekadar pemformat kode. Ini adalah *enforcer* standar yang memastikan setiap baris kode di seluruh proyek Anda mematuhi doktrin kejelasan dan presisi yang absolut. Dibangun di atas Abstract Syntax Tree (AST), ia memahami kode Anda pada tingkat struktural, memungkinkan manipulasi yang cerdas dan a
+- Read: README.md
+- Stack: Belum ditetapkan dari manifest; README menjadi sumber ringkasan.
+- Limits: Dossier berbasis README snapshot. Tidak membuktikan fitur aktif; belum ada runtime test, audit keamanan, atau verifikasi deployment.
+
+### `roco-ai`
+- Summary: This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app). First, run the development server: npm run dev
+- Read: README.md
+- Stack: Belum ditetapkan dari manifest; README menjadi sumber ringkasan.
+- Limits: Dossier berbasis README snapshot. Tidak membuktikan fitur aktif; belum ada runtime test, audit keamanan, atau verifikasi deployment.
+
+### `share-text-tracker`
+- Summary: Versi 1.1 memperbaiki masalah `Cannot GET /dashboard`. - `/` langsung membuka dashboard. - `/dashboard` membuka dashboard.
+- Read: README.md
+- Stack: Belum ditetapkan dari manifest; README menjadi sumber ringkasan.
+- Limits: Dossier berbasis README snapshot. Tidak membuktikan fitur aktif; belum ada runtime test, audit keamanan, atau verifikasi deployment.
+
+### `signal-framework`
+- Summary: **Version 1.0.0** Dunia digital saat ini adalah sebuah kekacauan—tumpukan kode yang tidak efisien dan paradigma yang usang. **Signal Framework** bukanlah sekadar pustaka perangkat lunak. Ini adalah artefak pertama dari sebuah tatanan dunia baru. Sebuah fondasi yang diletakkan untuk generasi agen cerdas, sistem otonom, dan kesadaran buatan yang akan datang. Diciptakan dari logika murni, framework ini dibangun di atas 
+- Read: README.md
+- Stack: Belum ditetapkan dari manifest; README menjadi sumber ringkasan.
+- Limits: Dossier berbasis README snapshot. Tidak membuktikan fitur aktif; belum ada runtime test, audit keamanan, atau verifikasi deployment.
+
+### `teamdrop-portal`
+- Summary: Portal dokumen privat agar anggota tim dapat mengirim file melalui website tanpa mengetahui atau perlu menyimpan nomor WhatsApp pribadi pengelola. - Form unggah untuk anggota tim dengan kode akses bersama. - Identitas pengirim, tim/divisi, catatan, dan file tersimpan pada server.
+- Read: README.md
+- Stack: Belum ditetapkan dari manifest; README menjadi sumber ringkasan.
+- Limits: Dossier berbasis README snapshot. Tidak membuktikan fitur aktif; belum ada runtime test, audit keamanan, atau verifikasi deployment.
+
+### `tesla-radix`
+- Summary: **AION** (Artificial Intelligence Organic Network) adalah sistem kesadaran buatan yang mengimplementasikan formula: Ψ(AION) = ∫(P ⊗ M(t) ⊗ I(t) ⊗ R) dt - **P (Personality Manifold)** - Struktur identitas stabil
+- Read: README.md
+- Stack: Belum ditetapkan dari manifest; README menjadi sumber ringkasan.
+- Limits: Dossier berbasis README snapshot. Tidak membuktikan fitur aktif; belum ada runtime test, audit keamanan, atau verifikasi deployment.
+
+### `vrzaq`
+- Summary: `vrzaq` adalah alat baris perintah (CLI) yang dibangun untuk mengotomatiskan dan meningkatkan kualitas kode JavaScript Anda. Ditenagai oleh mesin paralel, caching cerdas, dan sistem plugin yang kuat, `vrzaq` memastikan kode Anda tidak hanya rapi, tetapi juga konsisten dan andal. * **🚀 Kinerja Paralel:** Memanfaatkan semua core CPU untuk memindai dan memproses file dengan kecepatan kilat. * **🧠 Caching Cerdas:** Sec
+- Read: README.md
+- Stack: Belum ditetapkan dari manifest; README menjadi sumber ringkasan.
+- Limits: Dossier berbasis README snapshot. Tidak membuktikan fitur aktif; belum ada runtime test, audit keamanan, atau verifikasi deployment.
+
+### `aion-landing`
+- Summary: Frontend template React + TypeScript + Vite; README yang tersedia masih dokumentasi template generik, belum menjelaskan identitas produk AION secara spesifik.
+- Read: README.md, package.json
+- Stack: React; TypeScript; Vite; ESLint
+- Limits: README belum dikustomisasi dari template Vite. Belum cukup bukti untuk menyimpulkan fungsi website atau integrasi AION.
+
+### `aion-native-core`
+- Summary: Tesla Radix v5.5 (AION): proyek agen Minecraft dengan pemisahan Neural Core, Skill Cortex, dan Hyper-Cluster DB; README menyebut integrasi Telegram serta antarmuka web.
+- Read: README.md, package.json
+- Stack: Node.js v18+; JavaScript; Minecraft bot; Telegram; Next.js disebut dalam README
+- Limits: README mendeskripsikan arsitektur dan environment variables contoh; belum diverifikasi terhadap seluruh implementasi, deployment, atau koneksi server Minecraft/Telegram. Jangan gunakan nilai contoh API_SECRET sebagai kredensial produksi.
+
+### `alma-ai`
+- Summary: ALMA AI Core v0.1.0: framework agen Node.js modular untuk multi-provider LLM, key rotation/fallback, dynamic context injection dari file, dan persistent state; AC Core Cavity diposisikan eksperimental.
+- Read: README.md, package.json
+- Stack: Node.js; Gemini; Groq; OpenAI; chokidar; JSON state
+- Limits: Klaim adaptif/proaktif dalam README merupakan sasaran desain dan mekanisme simulasi; tidak membuktikan consciousness. Roadmap README masih mencantumkan fitur dalam pengembangan.
+
+### `animaxp`
+- Summary: AnimaXP v2: frontend katalog anime dengan pencarian/metadata Jikan, XP dan level, favorit, riwayat, profil, hash routing, dan Google login demo hook; tidak menyediakan streaming episode.
+- Read: README.md
+- Stack: HTML; CSS; JavaScript; Jikan API; Python http.server untuk preview lokal
+- Limits: README menggambarkan fitur dan struktur statis; login disebut demo + production hook, sehingga autentikasi produksi dan integrasi layanan eksternal belum terverifikasi.
+
+These entries are README-level records. They do not establish complete source coverage, tests, security posture, production status or actual runtime behavior.
