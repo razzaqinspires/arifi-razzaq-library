@@ -197,7 +197,7 @@ After `npm start`, verify homepage sections, `/website-templates/index.html` and
 | Check | Status | Evidence / limitation |
 |---|---|---|
 | GitHub repository inventory | PASS | 101 repository records in the local manifest |
-| Dossier register | PASS (scoped) | 81 structured dossier records; review labels and limitations are retained per dossier |
+| Dossier register | PASS (scoped) | 92 structured dossier records; review labels and limitations are retained per dossier |
 | README snapshots | PASS (scoped) | 74 repositories marked with archived README snapshots in the manifest |
 | Selected source fetch/archive | PASS (scoped) | VYRO pipeline, Ocha, Claude skill, AION, Lyra-LLM, and Sentience Engine files archived with source blob IDs |
 | Source provenance | PASS (scoped) | Source paths and Git blob SHA-1 IDs recorded in dossier `source_refs` / provenance documentation |
@@ -211,6 +211,7 @@ After `npm start`, verify homepage sections, `/website-templates/index.html` and
 ### Coverage interpretation
 
 - Current manifest distribution: 74 `readme-reviewed`, 24 `metadata-only`, one `empty-or-no-file`, and two `source-reviewed-no-readme`.
-- The 81 dossier records contain 47 explicit `readme-reviewed` labels, 28 unspecified review labels, four empty/no-file records, and two source-reviewed/no-README records. These counts describe distinct fields in the current data and should not be collapsed into a full code-audit claim.
+- The 92 dossier records contain 47 explicit `readme-reviewed` labels, 39 unspecified review labels, four empty/no-file records, and two source-reviewed/no-README records. These counts describe distinct fields in the current data and should not be collapsed into a full code-audit claim.
+- Archive-level `source_coverage` separately reports 94 repositories with source snapshots (74 README-backed and 20 without README), four empty repositories, and three private repositories excluded from public mirroring. It also reports 119 bundle file entries across nine bundles.
 - README snapshots and selected scripts are archival evidence. They do not prove that the described feature is implemented completely, secure, tested, deployed or connected to a live third-party account.
 - Do not archive `.env` files, live credentials, private keys, WhatsApp sessions, private runtime modules, user data, or confidential deployment state.
