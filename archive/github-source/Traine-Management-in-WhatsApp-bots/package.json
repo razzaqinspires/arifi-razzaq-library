@@ -1,0 +1,39 @@
+{
+  "name": "traine-management-bot",
+  "version": "1.0.0",
+  "description": "Bot Bisnis WhatsApp Multi-Toko canggih dengan arsitektur plugin, cache metadata, JID dinamis, VIP, galeri, dan fitur ekonomi.",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "author": "Profesor Arifi Razzaq (via Gemini)",
+  "license": "ISC",
+  "dependencies": {
+    "@resvg/resvg-js": "latest",
+    "@whiskeysockets/baileys": "latest",
+    "axios": "latest",
+    "axios-cookiejar-support": "latest",
+    "canvas": "latest",
+    "chart.js": "latest",
+    "chartjs-node-canvas": "latest",
+    "cheerio": "latest",
+    "chokidar": "latest",
+    "form-data": "latest",
+    "http-proxy-agent": "latest",
+    "https-proxy-agent": "latest",
+    "jimp": "latest",
+    "node-cron": "latest",
+    "p-limit": "latest",
+    "p-retry": "latest",
+    "pdfkit": "latest",
+    "pino": "latest",
+    "puppeteer-core": "latest",
+    "sharp": "latest",
+    "sqlite": "latest",
+    "sqlite3": "latest",
+    "tough-cookie": "latest",
+    "winston": "latest"
+  }
+}
