@@ -197,7 +197,7 @@ After `npm start`, verify homepage sections, `/website-templates/index.html` and
 | Check | Status | Evidence / limitation |
 |---|---|---|
 | GitHub repository inventory | PASS | 101 repository records in the local manifest |
-| Dossier register | PASS (scoped) | 92 structured dossier records; review labels and limitations are retained per dossier |
+| Dossier register | PASS (scoped) | 101 structured dossier records; review labels and limitations are retained per dossier |
 | README snapshots | PASS (scoped) | 74 repositories marked with archived README snapshots in the manifest |
 | Selected source fetch/archive | PASS (scoped) | VYRO pipeline, Ocha, Claude skill, AION, Lyra-LLM, and Sentience Engine files archived with source blob IDs |
 | Source provenance | PASS (scoped) | Source paths and Git blob SHA-1 IDs recorded in dossier `source_refs` / provenance documentation |
@@ -210,8 +210,18 @@ After `npm start`, verify homepage sections, `/website-templates/index.html` and
 
 ### Coverage interpretation
 
-- Current manifest distribution: 74 `readme-reviewed`, 24 `metadata-only`, one `empty-or-no-file`, and two `source-reviewed-no-readme`.
-- The 92 dossier records contain 47 explicit `readme-reviewed` labels, 39 unspecified review labels, four empty/no-file records, and two source-reviewed/no-README records. These counts describe distinct fields in the current data and should not be collapsed into a full code-audit claim.
-- Archive-level `source_coverage` separately reports 94 repositories with source snapshots (74 README-backed and 20 without README), four empty repositories, and three private repositories excluded from public mirroring. It also reports 119 bundle file entries across nine bundles.
+- Current manifest audit-state distribution: 75 `readme-reviewed`, 5 `source-reviewed-no-readme`, and 21 `metadata-only`. The README snapshot register independently marks 74 snapshots as archived.
+- The 101 dossier records contain 47 explicit `readme-reviewed` labels, 39 unspecified review labels, five empty/no-file records, seven source-reviewed/no-README records, and three source-inventory-only records. These counts describe distinct fields in the current data and should not be collapsed into a full code-audit claim.
+- The archive collector's separate `source_coverage` reports 97 source-snapshotted repositories (75 README-reviewed and 22 without README), four empty repositories, and 141 file entries across 12 bundles. This is a collection-stage counter and should be read separately from the manifest audit states and dossier review labels. Three private repositories are excluded from public source mirroring.
 - README snapshots and selected scripts are archival evidence. They do not prove that the described feature is implemented completely, secure, tested, deployed or connected to a live third-party account.
 - Do not archive `.env` files, live credentials, private keys, WhatsApp sessions, private runtime modules, user data, or confidential deployment state.
+
+
+### Latest index reconciliation — 2026-12-02
+
+- Dossier count: 101 across the 101-repository metadata inventory.
+- Manifest audit states: 75 README reviewed, 5 source reviewed without a README, and 21 metadata-only.
+- README snapshot register: 74 archived README snapshots.
+- Dossier review labels: 47 explicit README-reviewed, 39 unspecified, 5 empty/no-file, 7 source-reviewed/no-README, and 3 source-inventory-only.
+- Archive collector aggregate: 97 source-snapshotted repositories (75 README-reviewed and 22 without README), 4 empty repositories, 141 file entries across 12 bundles.
+- The three private repositories listed in provenance exclusions are not mirrored as source into this public repository.
