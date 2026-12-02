@@ -991,6 +991,24 @@
       ],
       "review_status": "readme-reviewed",
       "readme_present": true
+    },
+    {
+      "name": "EIDOLON",
+      "summary": "`EIDOLON` adalah layanan backend yang dirancang untuk menghasilkan dan menyajikan konten yang secara psikologis dioptimalkan, berfungsi sebagai agen untuk mendorong pemikiran logis. - Layanan server HTTP ringan. - Konten yang dihasilkan secara dinamis.",
+      "stack": "Belum diperiksa dari manifest; ringkasan bersumber dari README.",
+      "files": [
+        "README.md"
+      ],
+      "limits": "README dibaca dari branch default. Belum ada audit script, runtime test, security review atau verifikasi deployment.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "09e05722ea51ccd8ccd4523865598b5e1167f4b7",
+          "archived": false
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
     }
   ]
 }
