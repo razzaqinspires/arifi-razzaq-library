@@ -3,7 +3,7 @@
   "owner": "razzaqinspires",
   "source": "GitHub connected account repository listing",
   "total_repositories": 101,
-  "coverage_note": "101 repositories indexed; 74 dossiers currently recorded: 71 README-backed, 3 source-reviewed without README or empty, 27 metadata-only awaiting review. README-level records are not full implementation/security/runtime audits.",
+  "coverage_note": "101 repositories indexed. The current dossier file contains 92 records. Manifest audit_status fields: 74 readme-reviewed, 24 metadata-only, 1 empty-or-no-files, 2 source-reviewed-no-readme. Separate archive source_coverage records 94 repositories with source snapshots (74 README-backed and 20 without README), 4 empty repositories, and 3 private repositories excluded from public source mirroring. Dossier review labels are tracked separately and are not a full code/runtime/security audit.",
   "repositories": [
     {
       "id": "1135515081",
@@ -2253,5 +2253,18 @@
   },
   "readme_snapshots_archived": 74,
   "dossier_reviewed": 74,
-  "source_snapshot_counts_note": "readme_snapshot_status records verified README snapshots. source_snapshot_count includes README plus selected files only for repositories with a known count; zero means no confirmed source snapshot count in this continuation register, not proof the repository has no source."
+  "source_snapshot_counts_note": "readme_snapshot_status records verified README snapshots. source_snapshot_count includes README plus selected files only for repositories with a known count; zero means no confirmed source snapshot count in this continuation register, not proof the repository has no source.",
+  "dossier_count": 92,
+  "dossier_review_status_counts": {
+    "unspecified": 39,
+    "readme-reviewed": 47,
+    "empty-or-no-files": 4,
+    "source-reviewed-no-readme": 2
+  },
+  "dossier_count_note": "Dossier count is taken from data/github/repository-dossiers.json. A dossier record can be a README summary, a source-reviewed/no-README note, an empty-repository record, or a metadata-oriented record; it does not automatically mean full implementation review.",
+  "private_source_exclusions": [
+    "axiom-lm",
+    "cuankita-market",
+    "rise-crystals"
+  ]
 }
