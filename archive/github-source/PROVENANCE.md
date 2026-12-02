@@ -121,7 +121,6 @@ The table below is generated from the current Library Git tree and lists every s
 | `razzaqinspires/arifi-razzaq-library` | `main` | `scripts/setup-db.mjs` | `f13ba57b92ceaf2755418453bb18e6e8cbdf510c` | 2396 | `archive/github-source/arifi-razzaq-library/scripts/setup-db.mjs` |
 | `razzaqinspires/arifi-razzaq-library` | `main` | `scripts/test-nexora-integration.mjs` | `0d9bb0492ead175eb4f4d4ab50305807606a20f3` | 923 | `archive/github-source/arifi-razzaq-library/scripts/test-nexora-integration.mjs` |
 | `razzaqinspires/artificial-consciousness-component` | `main` | `README.md` | `06ed9775fe72af7a3871a75166e2513fedb67616` | 6625 | `archive/github-source/artificial-consciousness-component/README.md` |
-| `razzaqinspires/axiom-lm` | `main` | `README.md` | `88c7e4f8ad5c561d04175743d5c5dad5b0d1215c` | 4198 | `archive/github-source/axiom-lm/README.md` |
 | `razzaqinspires/baileys-consciousness-bot` | `main` | `README.md` | `4da8c66c3a74ffcf27fcaf06035e75d97a1109cd` | 1306 | `archive/github-source/baileys-consciousness-bot/README.md` |
 | `razzaqinspires/batches` | `unknown` | `2026-12-02-batch-02.json` | `933366d3607bcfa8d8562748e6d1d244db21b80c` | 16887 | `archive/github-source/batches/2026-12-02-batch-02.json` |
 | `razzaqinspires/batches` | `unknown` | `2026-12-02-batch-03.json` | `6075e596f92017de7717fd3679762970b126cfb7` | 39925 | `archive/github-source/batches/2026-12-02-batch-03.json` |
