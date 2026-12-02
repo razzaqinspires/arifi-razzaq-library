@@ -1,6 +1,6 @@
 # Automated startup — Arifi Razzaq Library
 
-**Version:** 0.5.0  
+**Version:** 0.11.0  
 **Goal:** one-command local startup and automatic PostgreSQL schema preparation during Vercel builds.
 
 ## One command on a local machine
@@ -50,16 +50,19 @@ Set these under Project → Settings → Environment Variables:
 - `ADMIN_PASSWORD`: a long, unique password for Creator Studio.
 - `SESSION_SECRET`: a cryptographically random secret of at least 32 characters.
 - `NEXT_PUBLIC_SITE_URL`: the public Library URL.
+- `GITHUB_MEDIA_REPOSITORY`: public GitHub media repository in `owner/name` format.
+- `GITHUB_MEDIA_BRANCH`: destination branch for media commits.
+- `GITHUB_MEDIA_TOKEN`: Fine-grained GitHub token with Contents read/write on the media repository only; store as a Vercel Secret..
 
-Set values separately for Production and Preview. Production must target the Supabase production database. Preview should target a separate separate Supabase project/database so preview builds cannot migrate production data. Do not copy a local `.env.local` file into Git. Never commit or display the real connection string or secret values.
+Set values separately for Production and Preview. Production must target the Supabase production database. Preview should target a separate Supabase project/database so preview builds cannot migrate production data. Do not copy a local `.env.local` file into Git. Never commit or display the real connection string or secret values.
 
-After these one-time settings are present, each Vercel build performs the schema bootstrap automatically before Next.js compilation. Database-backed route handlers then connect lazily at runtime through the Node.js `pg` pool, using one client per warm function instance and the pooled connection URI.
+After these one-time settings are present, each Vercel build performs the schema bootstrap automatically before Next.js compilation. Database-backed route handlers then connect lazily at runtime through the Node.js `pg` pool, using one client per warm function instance and the pooled connection URI. PostgreSQL is intentionally limited to structured text and metadata (releases, posts, comments, likes, ratings, and public media URL references). Media binaries are uploaded directly to the dedicated public GitHub repository by `/api/admin/media`; they are never written to PostgreSQL or Supabase Storage.
 
 ## Important: Supabase Dashboard is not an application startup process
 
-The Supabase is a managed PostgreSQL service. Create and manage the project in the Supabase Dashboard; the application startup does not provision cloud infrastructure. Use the Dashboard Connect panel to obtain the pooled connection URI. Keep database credentials out of the repository.
+Supabase is a managed PostgreSQL service. Create and manage the project in the Supabase Dashboard; the application startup does not provision cloud infrastructure. Use the Dashboard Connect panel to obtain the pooled connection URI. Keep database credentials out of the repository.
 
-The Library's app startup only verifies/connects to the existing PostgreSQL service and applies its application schema. It does not provision Neon Auth, AI Gateway, Object Storage, Functions, or Realtime. Those services require separate feature implementation, environment configuration, and end-to-end validation before they can be marked active.
+The Library's app startup only verifies/connects to the existing PostgreSQL service and applies its application schema. Community media is a separate GitHub Contents API workflow; the app repository only stores media URLs in the `posts.media_urls` column. It does not provision Supabase Storage, Edge Functions, Realtime, or other optional services. Those services require separate feature implementation, environment configuration, and end-to-end validation before they can be marked active.
 
 Vercel deploys Next.js using its build and function runtime. It does not keep a user-controlled `npm start` process running as a permanent server. Therefore, `npm start` is the single-command local Node.js startup; Vercel uses the build hook plus serverless Node.js functions.
 
@@ -70,11 +73,11 @@ Vercel deploys Next.js using its build and function runtime. It does not keep a 
 - This schema bootstrap is not a substitute for a versioned migration framework for future destructive/structural changes. Add explicit migrations and a tested backup/rollback plan before those changes.
 - A successful build proves build-time DB connection and schema preparation. It does not by itself prove every database-backed API workflow; test `/api/health` and the relevant CRUD flows after deployment.
 - The active Supabase project and schema are recorded in `SUPABASE_SETUP.md`.
+- GitHub media repository setup, token permissions, upload limits, and public data boundaries are recorded in `GITHUB_MEDIA_STORAGE.md`.
 
 ## Official documentation
 
 - Vercel system environment variables (`VERCEL`, `VERCEL_ENV`): <https://vercel.com/docs/environment-variables/system-environment-variables>
 - Vercel build configuration: <https://vercel.com/docs/builds/configure-a-build>
 - Supabase PostgreSQL connection methods and poolers: <https://supabase.com/docs/guides/database/connecting-to-postgres>
-- Neon CLI `init` lifecycle: <https://neon.com/docs/reference/cli-init>
 - Next.js Node.js deployment scripts: <https://nextjs.org/docs/app/getting-started/deploying>
