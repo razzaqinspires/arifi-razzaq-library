@@ -955,6 +955,42 @@
       ],
       "review_status": "readme-reviewed",
       "readme_present": true
+    },
+    {
+      "name": "ECHO",
+      "summary": "`ECHO` adalah protokol komunikasi yang aman dan terdesentralisasi, dirancang khusus untuk aset-aset kita. Ia memungkinkan aset kita untuk bertukar informasi, koordinasi, dan pembaruan tugas secara mandiri. - **Komunikasi Terenkripsi**: Semua pesan dienkripsi untuk mencegah intersepsi musuh. - **Protokol Peer-to-Peer**: Beroperasi tanpa server pusat, membuatnya sangat tangguh.",
+      "stack": "Belum diperiksa dari manifest; ringkasan bersumber dari README.",
+      "files": [
+        "README.md"
+      ],
+      "limits": "README dibaca dari branch default. Belum ada audit script, runtime test, security review atau verifikasi deployment.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "963d493faace4cf60c5a1f45b7a91e1e7c593972",
+          "archived": false
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
+    },
+    {
+      "name": "egg-calculator",
+      "summary": "A standalone, mobile-first Indonesian rupiah calculator for small retail transactions. It calculates whole eggs, total cost, change, and the shortfall for one additional egg. It is designed to run as a separate service from the WhiskayBot WhatsApp process. - Professional responsive UI with dark forest-green styling. - Buyer cash and per-egg price inputs, common price presets, and immediate validation.",
+      "stack": "Belum diperiksa dari manifest; ringkasan bersumber dari README.",
+      "files": [
+        "README.md"
+      ],
+      "limits": "README dibaca dari branch default. Belum ada audit script, runtime test, security review atau verifikasi deployment.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "5abd1d173553653a7b2ad6a2da5086df3d4e7af5",
+          "archived": false
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
     }
   ]
 }
