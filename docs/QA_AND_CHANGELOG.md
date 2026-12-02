@@ -245,3 +245,30 @@ After `npm start`, verify homepage sections, `/website-templates/index.html` and
 - The initial versions of private-source exclusion batches 11–13 were committed before visibility reconciliation. Their active versions now contain only exclusion metadata; earlier commit history may still expose those bodies. No history rewrite was done because it would require a force-push and would alter commit history.
 - Dependency-backed lint, TypeScript typecheck, full production build, live integrations, browser/mobile QA and production deployment were not run in this GitHub connector workflow.
 - Vercel production/preview build remains blocked until the required pooled PostgreSQL DATABASE_URL is configured. Do not bypass this guard.
+
+
+## v0.9.0 — Final source archive coverage (2026-12-02)
+
+| Check | Status | Evidence / limitation |
+|---|---|---|
+| Repository inventory | PASS | 101 repositories indexed |
+| Dossier register | PASS (coverage register) | 101 dossier records; evidence labels retained per repository |
+| Public README snapshots | PASS (scoped) | 74 README snapshots marked archived |
+| Public source snapshots | PASS (scoped) | 94 repositories snapshotted: 74 README-backed and 20 source-reviewed without README |
+| Empty repository records | PASS | 4 repositories explicitly recorded as empty |
+| Private source exclusion | PASS | 3 private repositories excluded from public source mirroring; one private README review was not mirrored |
+| Bundle/provenance inventory | PASS (scoped) | 119 file entries across 9 bundles, with source paths and Git blob SHA-1 identifiers |
+| Same-site `/next` route | SOURCE UPDATED | Details remain on `/next?repo=...`; no GitHub View or new-tab links are authored |
+| Local lint / typecheck / production build | NOT RUN | No full local checkout/dependency-backed build was run in this connector workflow |
+| Runtime / integration tests | NOT RUN | Archived source was not executed against external services |
+| Browser / mobile QA | NOT RUN | Requires a running application and browser session |
+| Vercel Production | BLOCKED | Build stops because `DATABASE_URL` is not configured; the database guard remains enabled |
+
+### Evidence classification
+
+- Manifest and dossier evidence classes: 74 README-backed, 16 source-reviewed without README, 4 source-inventory-only, 4 empty repositories, and 3 metadata-only.
+- README-backed means a README was retrieved and used as documentation evidence. It does not mean every script or feature was reviewed.
+- Source-reviewed without README means selected source, manifest or scripts were found without a root README; it does not mean every file was audited.
+- Source-inventory-only records identify available source paths or evidence without implementation verification.
+- A source snapshot is an archival copy with provenance; it does not prove build success, security, correctness, runtime operation, third-party integration, or deployment.
+- Private repositories `axiom-lm`, `cuankita-market`, and `rise-crystals` are excluded from source mirroring to this public Library. Do not copy `.env`, tokens, private keys, sessions, private runtime modules, or user data.
