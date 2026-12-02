@@ -124,3 +124,6 @@ The original Library supported downloadable releases, detail pages, engagement a
 - Updated repository register and source audit documents. Metadata-only repositories are explicitly not presented as source-audited.
 
 **Verification boundary:** GitHub fetch and write operations succeeded for the files listed in the provenance manifest. A local dependency-backed lint/typecheck/build, browser QA, and live Library deployment were not run in this session. README-level review does not prove runtime or deployment status.
+
+
+**Production deployment follow-up (2026-12-02):** GitHub push triggered Vercel Production build for commit `5d7a741`. The build reached the project build script and stopped because `DATABASE_URL` is absent from the Vercel project environment. The environment-variable listing returned no configured project variables. This is an infrastructure configuration blocker, not evidence of a source compilation error. The database guard was intentionally not bypassed. Configure the pooled Neon/PostgreSQL URL directly in Vercel Project Settings → Environment Variables for Production (and Preview if needed), then redeploy. Do not paste the credential into chat or commit it.
