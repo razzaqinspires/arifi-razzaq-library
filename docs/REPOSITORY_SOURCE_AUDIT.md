@@ -2,9 +2,9 @@
 
 ## Audit scope
 
-The connected account listing returned **100 repositories**; a direct repository lookup also confirmed **indonesian-voice-studio**, bringing the archive inventory to **101 repositories**. This update refreshes metadata for all 100, and performs a README-level review of 20 selected repositories. It is not a full source-code, security, deployment, license, or runtime audit of all projects.
+The latest connected account listing returned **100 active repositories**. The earlier register also contained `indonesian-voice-studio`; that name is absent from the latest inventory and is retained as one historical archive record, for **101 total archive records**. The source snapshot counts below cover the preserved archive, not a claim that every upstream repository remains active. It is not a full source-code, security, deployment, license, or runtime audit of all projects.
 
-The source review is based on files fetched from each repository's default branch. Repository names, visibility, branch and size are recorded in `data/github/repositories.json`. Per-repository summary data is in `data/github/repository-dossiers.json`.
+The source review is based on files fetched from each repository's default branch. Repository names, visibility, branch, size, active/historical state and snapshot coverage are recorded in `data/github/repositories.json`. Per-repository summary data is in `data/github/repository-dossiers.json`.
 
 ## Reviewed repositories
 
