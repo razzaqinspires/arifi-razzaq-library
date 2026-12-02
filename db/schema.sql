@@ -330,3 +330,12 @@ Silakan berbagi contoh implementasi, trade-off, dan hasil pengujian. Fokus disku
     'https://github.com/razzaqinspires/whiskay-bot', FALSE, TRUE
   )
 ON CONFLICT (slug) DO NOTHING;
+
+-- Supabase Row Level Security: application access is through trusted server-side pg connections.
+-- No public Data API policies are granted until a separate user authorization model is designed.
+ALTER TABLE public.releases ENABLE ROW LEVEL SECURITY;
+ALTER TABLE public.release_likes ENABLE ROW LEVEL SECURITY;
+ALTER TABLE public.release_ratings ENABLE ROW LEVEL SECURITY;
+ALTER TABLE public.release_comments ENABLE ROW LEVEL SECURITY;
+ALTER TABLE public.posts ENABLE ROW LEVEL SECURITY;
+ALTER TABLE public.post_comments ENABLE ROW LEVEL SECURITY;
