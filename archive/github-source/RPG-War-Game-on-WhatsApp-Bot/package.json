@@ -1,0 +1,18 @@
+{
+  "name": "warlords-of-whatsapp",
+  "version": "1.0.0",
+  "description": "A complex RPG WhatsApp Bot Game built with Baileys.",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "author": "Arifi Razzaq Ofc",
+  "license": "ISC",
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.2",
+    "lowdb": "^6.0.1",
+    "pino": "^8.16.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
