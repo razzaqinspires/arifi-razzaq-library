@@ -163,3 +163,15 @@ The original Library supported downloadable releases, detail pages, engagement a
 
 
 **Latest index reconciliation (2026-12-02):** The dossier JSON now contains 101 records. Manifest audit states are 75 `readme-reviewed`, 5 `source-reviewed-no-readme`, and 21 `metadata-only`. The README snapshot register marks 74 snapshots as archived. Dossier labels are 47 `readme-reviewed`, 39 unspecified, 5 empty/no-file, 7 source-reviewed/no-README, and 3 source-inventory-only. The archive collector separately reports 97 source-snapshotted repositories, including 75 README-reviewed and 22 without README, plus 4 empty repositories and 141 file entries across 12 bundles. Private source repositories remain excluded from the public archive. These are collection and classification counts, not a claim that all code was audited or executed.
+
+
+## 2026-12-02 — Repository archive continuation and coverage reconciliation
+
+- Audited Git trees for the 81 repositories previously labelled metadata-only and selected README files, manifests, documentation, scripts, entrypoints, and tests based on actual paths.
+- Added twelve source-derived dossiers, bringing the current dossier register to 81 records.
+- Reconciled the public archive to 94 source-snapshotted repositories: 74 README snapshots and 20 no-README source snapshots. Four Git repositories are empty; three private repositories are not mirrored in the public Library.
+- Added source-bundle manifests and retained upstream Git blob object IDs. Current content bundles are batch-02 through batch-10, totaling 119 file entries.
+- Kept private axiom-lm, cuankita-market, and rise-crystals source bodies out of the active public archive. WhatsApp auth/session data, pre-keys, runtime database state, environment credentials, and binary assets are excluded.
+- Refined /next to show source snapshot state separately from README review, private-source exclusion, empty repository state, and metadata-only entries. Detail navigation remains the same-site /next?repo=... route; no GitHub View link or new tab was added.
+
+**Verification boundary:** repository trees and source files were fetched through the connected GitHub integration; archive writes and manifest updates returned commit IDs. No local dependency-backed lint/typecheck/build, live integration tests, browser QA, or production deployment was performed. Vercel still requires the pooled PostgreSQL DATABASE_URL. Batches 11–13 are public-source exclusion records; their original earlier versions may remain in Git commit history. No force-push/history rewrite was performed.
