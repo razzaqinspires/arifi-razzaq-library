@@ -1,6 +1,6 @@
 # Arifi Razzaq Library — Projects, Products & Documentation
 
-**Versi: 0.6.0** · Next.js 16 · React 19 · TypeScript · PostgreSQL
+**Versi: 0.8.0** · Next.js 16 · React 19 · TypeScript · PostgreSQL
 
 Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, eksperimen, dan diskusi komunitas. Website ini mengembangkan Creator Library menjadi pusat proyek dan dokumentasi dengan area yang dipisahkan melalui navigasi khusus:
 
@@ -260,3 +260,17 @@ The paired Nexora Cloud source adds identity, database-backed sessions, OTP chal
 See `docs/RELEASE-NOTES-v0.7.1.md`, `docs/WORKLOG.md`, and `docs/QA_AND_CHANGELOG.md`. Stage 82 worklog and community discussion are seeded idempotently in `db/schema.sql`; the dedicated landscape cover is `public/images/posts/whiskay-stage82-reliability.svg`.
 
 Stage 82 publication status and migration notes: `docs/STAGE82-PUBLICATION-STATUS.md`.
+
+
+## v0.8.0 — GitHub engineering archive and /next dossier index
+
+- Added a complete metadata index for 100 repositories visible to the connected GitHub account.
+- Added 20 README-level source dossiers, with stack, fetched file list, limitations and explicit audit boundaries.
+- Updated `/next` to read the local repository manifest and dossier data; repository detail navigation remains within the same website route and does not open GitHub View or a new tab.
+- Added source snapshots for 20 README files and selected operational scripts from Arifi Razzaq Library, Nexora Cloud and VYRO MEDIA.
+- Added Git blob SHA provenance records in `archive/github-source/PROVENANCE.md`.
+- Added `docs/GITHUB_REPOSITORY_REGISTER.md` and `docs/REPOSITORY_SOURCE_AUDIT.md`.
+- Metadata-only repositories remain clearly marked; no unsupported technical details are invented.
+- Secrets, session files, .env values, database URLs, and private runtime data are excluded.
+
+Audit scope and limitations: README review is not a full code/security/runtime/deployment audit. Dependency-backed lint, typecheck, build, browser QA and live deployment must be run separately.
