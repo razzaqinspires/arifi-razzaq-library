@@ -135,3 +135,12 @@ The original Library supported downloadable releases, detail pages, engagement a
 - Current source-index state: 48 dossiers in the Library index, with 28 additions beyond the original 20 selected dossiers.
 - Manifest status was updated to reflect repositories with reviewed README evidence; metadata-only records remain explicitly marked for repositories without a dossier.
 - Audit register now includes the added source summaries, fetched-file lists, and verification boundaries.
+
+
+## 2026-12-02 — Repository source audit continuation
+
+- Expanded repository dossier index to 66 of 101 repositories.
+- Coverage now includes 63 README-backed dossiers, 3 source-reviewed/no-README or empty records, and 35 metadata-only repositories pending further inspection.
+- Reconciled `data/github/repositories.json` audit status to match the dossier records.
+- Updated source audit register with the additional 18 dossiers and consolidated coverage counts.
+- README capture is not a full implementation, dependency, test, security, or production-deployment audit. Selected scripts and manifests remain identified separately.
