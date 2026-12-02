@@ -274,3 +274,8 @@ Stage 82 publication status and migration notes: `docs/STAGE82-PUBLICATION-STATU
 - Secrets, session files, .env values, database URLs, and private runtime data are excluded.
 
 Audit scope and limitations: README review is not a full code/security/runtime/deployment audit. Dependency-backed lint, typecheck, build, browser QA and live deployment must be run separately.
+
+
+## v0.8.0 deployment status
+
+The GitHub source update is committed, but the Vercel Production build is blocked because the project has no `DATABASE_URL` environment variable. Configure the pooled PostgreSQL/Neon URL in Vercel Project Settings → Environment Variables and redeploy. Do not share the database credential in chat or commit it.
