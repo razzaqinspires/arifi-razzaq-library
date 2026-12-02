@@ -149,7 +149,6 @@ export function SocialCommunity() {
           maxLength={1300}
           value={body}
           onChange={(event) => setBody(event.target.value)}
-          placeholder="Apa yang ingin kamu bagikan?"
           placeholder="Apa yang ingin kamu bagikan? (opsional bila melampirkan media)"
         />
         <div>
