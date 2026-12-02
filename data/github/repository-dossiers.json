@@ -1548,6 +1548,198 @@
         "src/index.js"
       ],
       "limits": "Tidak ada README; package manifest menandai aplikasi sebagai private untuk publikasi package. Entry point memulai WhatsApp agent, sehingga deskripsi official web tidak cukup untuk menyimpulkan keseluruhan fungsi website."
+    },
+    {
+      "name": "cuankita-market",
+      "summary": "Bot WhatsApp autonomous dengan intention engine, registrasi rule finance, exchange, mining, trading, marketing, games, store dan AI, serta layanan Express.",
+      "stack": "Node.js 18+; CommonJS; Baileys 7 RC; Express; Google Generative AI; OpenAI; Sharp; SQLite/JSON storage components",
+      "files": [
+        "package.json",
+        "src/main.js"
+      ],
+      "limits": "README root tidak ditemukan. Tree memuat auth_info_baileys dan file sesi/kredensial; direktori autentikasi, data live, backups, dan archives sengaja tidak diambil atau disalin. Snapshot hanya package manifest dan main source; tidak ada runtime test.",
+      "source_refs": [
+        {
+          "path": "package.json",
+          "blob_sha": "b9075b38a6f22c6f151b276bddeb41cf9c9a8b27",
+          "archived": true
+        },
+        {
+          "path": "src/main.js",
+          "blob_sha": "1f1b750b75516662ee0fcfedf4527092024134c9",
+          "archived": true
+        }
+      ],
+      "review_status": "source-reviewed-no-readme",
+      "readme_present": false
+    },
+    {
+      "name": "my-assets",
+      "summary": "Repository hanya memperlihatkan satu entry point HTML bernama index.html pada recursive tree yang diperiksa.",
+      "stack": "Belum dapat ditetapkan dari file yang dibaca.",
+      "files": [
+        "index.html"
+      ],
+      "limits": "README dan manifest tidak ditemukan pada tree hasil pemeriksaan. Konten HTML tidak diambil karena perlu pemeriksaan lebih lanjut terhadap konfigurasi Firebase/credential dan izin redistribusi.",
+      "source_refs": [
+        {
+          "path": "index.html",
+          "blob_sha": "2580aad46bd98f4209ff41bbbd47ba856d788ca4",
+          "archived": false
+        }
+      ],
+      "review_status": "source-inventory-only",
+      "readme_present": false
+    },
+    {
+      "name": "my-assets-admin",
+      "summary": "Repository memperlihatkan satu entry point HTML bernama index.html; nama repository mengindikasikan panel administrasi aset, tetapi fungsi aktual belum diverifikasi.",
+      "stack": "Belum dapat ditetapkan dari file yang dibaca.",
+      "files": [
+        "index.html"
+      ],
+      "limits": "README dan manifest tidak ditemukan pada tree hasil pemeriksaan. HTML tidak diambil untuk menghindari menyalin konfigurasi atau kredensial yang mungkin tertanam.",
+      "source_refs": [
+        {
+          "path": "index.html",
+          "blob_sha": "ebace510e83cc5815f1fd83dfa60fa6448b5e01a",
+          "archived": false
+        }
+      ],
+      "review_status": "source-inventory-only",
+      "readme_present": false
+    },
+    {
+      "name": "portofolio-kerja",
+      "summary": "Website CV/portofolio statis dengan halaman HTML tunggal dan aset foto pendukung.",
+      "stack": "HTML; CSS; JavaScript inline; no build manifest observed",
+      "files": [
+        "index.html",
+        "foto.png"
+      ],
+      "limits": "Halaman berisi informasi kontak dan identitas personal. Snapshot konten tidak disalin ke Library; catatan ini hanya menyimpan inventaris sumber dan hash file.",
+      "source_refs": [
+        {
+          "path": "index.html",
+          "blob_sha": "4307799f835c249ed714dc320db5118426187414",
+          "archived": false
+        }
+      ],
+      "review_status": "source-inventory-only",
+      "readme_present": false
+    },
+    {
+      "name": "rise-crystal-WhatsApp-bot-made-by-Arifi-Razzaq-",
+      "summary": "Bot WhatsApp ESM berbasis Baileys v7 RC dengan plugin loader, event and group handlers, scheduler, workload tracker, provider AI dan modul database.",
+      "stack": "Node.js 20+; ESM; Baileys 7 RC; Axios; dotenv; pino; node-cache",
+      "files": [
+        "package.json",
+        "main.js",
+        "handler.js",
+        "lib/plugin-loader.js",
+        "lib/scheduler.js",
+        "lib/workload-tracker.js"
+      ],
+      "limits": "README root tidak ditemukan. package.json secara eksplisit menyatakan UNLICENSED; source tidak disalin ke arsip. File config/database/session tidak diambil.",
+      "source_refs": [
+        {
+          "path": "package.json",
+          "blob_sha": "f3d94edcd3240dcd0555c33d7627065a8628a5b5",
+          "archived": false
+        }
+      ],
+      "review_status": "source-reviewed-no-readme",
+      "readme_present": false
+    },
+    {
+      "name": "rise-crystals",
+      "summary": "Bot WhatsApp ESM dengan koneksi Baileys, plugin loader dan watcher, penyimpanan database, scheduler serta autentikasi via environment/session path.",
+      "stack": "Node.js 20+; ESM; Baileys 7 RC; Axios; dotenv; pino; node-cache",
+      "files": [
+        "package.json",
+        "main.js",
+        "lib/plugin-loader.js",
+        "lib/scheduler.js",
+        "lib/database.js"
+      ],
+      "limits": "README root tidak ditemukan. Package menyatakan UNLICENSED; hanya manifest dan entry point dibaca, tanpa menyalin source code atau session/config.",
+      "source_refs": [
+        {
+          "path": "package.json",
+          "blob_sha": "f3d94edcd3240dcd0555c33d7627065a8628a5b5",
+          "archived": false
+        },
+        {
+          "path": "main.js",
+          "blob_sha": "f01199d733d86b40c06a5bf7f26863819b209f04",
+          "archived": false
+        }
+      ],
+      "review_status": "source-reviewed-no-readme",
+      "readme_present": false
+    },
+    {
+      "name": "RPG-War-Game-on-WhatsApp-Bot",
+      "summary": "Bot game RPG WhatsApp bertema Warlords dengan pemisahan entry point, message handler, command loader dan layanan database untuk sistem permainan.",
+      "stack": "Node.js ESM; Baileys 6.7.2; lowdb; pino; qrcode-terminal",
+      "files": [
+        "package.json",
+        "main.js",
+        "commands/",
+        "assets/database/resources/"
+      ],
+      "limits": "README root tidak ditemukan. Source mengaktifkan useMultiFileAuthState untuk sesi WhatsApp; hanya manifest dan main entry point diarsipkan, tidak ada session data. Belum menjalankan test.",
+      "source_refs": [
+        {
+          "path": "package.json",
+          "blob_sha": "9e15b917f9c22cd19491c82dd7467e397c823148",
+          "archived": true
+        },
+        {
+          "path": "main.js",
+          "blob_sha": "f86ec14323ebb152382587d48d883cdcceb79178",
+          "archived": true
+        }
+      ],
+      "review_status": "source-reviewed-no-readme",
+      "readme_present": false
+    },
+    {
+      "name": "rv-owner-control-bundle",
+      "summary": "GitHub melaporkan repository sebagai empty ketika recursive tree diminta.",
+      "stack": "Tidak ada manifest atau source yang tersedia pada pemeriksaan.",
+      "files": [],
+      "limits": "Empty repository state observed on 2026-12-02; status dapat berubah apabila file ditambahkan.",
+      "source_refs": [],
+      "review_status": "empty-or-no-files",
+      "readme_present": false
+    },
+    {
+      "name": "yoru-anime",
+      "summary": "Frontend web/PWA katalog anime dengan home/explore UI, katalog, playback client dan API proxy contract; aset visual dan trailer ikut berada di repository.",
+      "stack": "HTML; CSS; JavaScript; PWA; backend API expected under /api",
+      "files": [
+        "index.html",
+        "app.js",
+        "boot.js",
+        "manifest.webmanifest",
+        "offline.html"
+      ],
+      "limits": "README/package manifest tidak ditemukan dalam tree yang diperiksa. Aplikasi meminta access/refresh/CSRF tokens dari API; token data tidak disimpan dalam dossier. Asset film/gambar/video tidak disalin karena provenance/lisensi tidak diverifikasi.",
+      "source_refs": [
+        {
+          "path": "index.html",
+          "blob_sha": "fbfcbd9c363afeb4ed31512743dc196061aaacf0",
+          "archived": false
+        },
+        {
+          "path": "app.js",
+          "blob_sha": "67e3354374065f29216a3de6a145d6e695317d31",
+          "archived": false
+        }
+      ],
+      "review_status": "source-reviewed-no-readme",
+      "readme_present": false
     }
   ]
 }
