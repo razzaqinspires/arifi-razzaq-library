@@ -28,12 +28,12 @@ export default async function NextArchivePage({searchParams}:{searchParams:Promi
  const selectedRepo=allRepos.find(item=>item.name===selected);
  const dossier=dossierIndex.dossiers.find(item=>item.name===selected);
  const coverage=repoIndex.source_coverage;
- const activeCount=coverage.current_inventory_count??coverage.total_repositories??allRepos.filter((item:any)=>item.inventory_status==="active").length;
- const historicalCount=coverage.historical_repository_count??allRepos.filter((item:any)=>item.inventory_status==="historical").length;
+ const activeCount=coverage.current_inventory_count??coverage.total_repositories??allRepos.filter((item: RepositoryItem)=>item.inventory_status==="active").length;
+ const historicalCount=coverage.historical_repository_count??allRepos.filter((item: RepositoryItem)=>item.inventory_status==="historical").length;
  const filtered=allRepos.filter(item=>!query || [item.name,item.full_name,item.visibility,item.default_branch,item.audit_status,item.source_archive_status,item.inventory_status,item.description,item.language].some(value=>String(value??"").toLowerCase().includes(query)));
  const sourcePaths=selectedRepo?.source_archived_paths??[];
  const archiveStatus=selectedRepo?.source_archive_status;
- const statusLabel=(item:any)=>{
+ const statusLabel=(item: RepositoryItem)=>{
   if(item.inventory_status==="historical") return "Historis · tidak terlihat pada inventaris aktif";
   if(item.source_archive_status==="snapshotted") return item.audit_status==="readme-reviewed"?"README & source snapshot":"Source snapshot";
   if(item.source_archive_status==="private-source-excluded") return "Private · tidak disalin";
@@ -56,7 +56,7 @@ export default async function NextArchivePage({searchParams}:{searchParams:Promi
   </section>}
   <section className="library-home"><div className="section-heading"><div><span className="eyebrow">REPOSITORY INDEX</span><h2>Seluruh repositori</h2></div><span>{filtered.length} / {allRepos.length}</span></div>
    <form action="/next" method="get" className="archive-search"><label htmlFor="repo-search">Cari repository</label><input id="repo-search" name="q" defaultValue={params.q??""} placeholder="Nama repository, visibility, branch, status..." /><button className="button-secondary" type="submit">Cari</button></form>
-   <div className="project-detail-list">{filtered.map((item:any)=><article className="project-detail-card" key={item.full_name}><div className="project-detail-copy"><div className="project-card-meta"><span className="project-type">{item.visibility} · {item.default_branch}</span><span className="project-status">{statusLabel(item)}</span></div><h3>{item.name}</h3><p>{item.description || item.full_name} · {item.size_kb.toLocaleString("en-US")} KB{item.language ? " · " + item.language : ""}{item.updated_at ? " · update " + item.updated_at.slice(0,10) : ""}</p><Link className="project-link" href={`/next?repo=${encodeURIComponent(item.name)}`}>Buka dossier di halaman ini <span>→</span></Link></div></article>)}</div>
+   <div className="project-detail-list">{filtered.map((item: RepositoryItem)=><article className="project-detail-card" key={item.full_name}><div className="project-detail-copy"><div className="project-card-meta"><span className="project-type">{item.visibility} · {item.default_branch}</span><span className="project-status">{statusLabel(item)}</span></div><h3>{item.name}</h3><p>{item.description || item.full_name} · {item.size_kb.toLocaleString("en-US")} KB{item.language ? " · " + item.language : ""}{item.updated_at ? " · update " + item.updated_at.slice(0,10) : ""}</p><Link className="project-link" href={`/next?repo=${encodeURIComponent(item.name)}`}>Buka dossier di halaman ini <span>→</span></Link></div></article>)}</div>
   </section>
   <section className="library-home"><div className="section-heading"><div><span className="eyebrow">ARCHIVE STANDARD</span><h2>Source, provenance & audit.</h2></div></div><p>Standar dossier: identitas, README, package manifest, dokumentasi, entry point, command scripts, tests, arsitektur, status, batasan, risiko, commit/ref, dan provenance file. Source snapshot tidak otomatis berarti seluruh source sudah ditinjau atau diuji.</p><p>Metadata-only berarti belum ada source review publik. Source-reviewed-no-readme berarti file kode/manifest terpilih telah diperiksa tetapi README tidak tersedia. Private source dikecualikan dari arsip publik. Empty repository berarti Git tree sumber tidak tersedia. Jangan mengarsipkan secret, token, .env, session, data pengguna, atau kredensial. Catatan audit: <code>docs/REPOSITORY_SOURCE_AUDIT.md</code>.</p></section>
  </div></main>;
