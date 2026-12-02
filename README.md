@@ -18,7 +18,7 @@ Konten publik tidak dimaksudkan sebagai salinan catatan internal bisnis. Jangan 
 - Menghapus konfigurasi serta skrip provisioning Neon yang tidak lagi digunakan; menghapus dependency Neon yang tidak diperlukan dari lockfile.
 - Memperbarui label, script, versi package ke 0.11.0, dan rentang Node.js menjadi >=22.16.0 <27.
 - Menambahkan API admin /api/admin/media yang menerima upload terautentikasi, memvalidasi MIME dan signature file, lalu mengunggah file ke GitHub Contents API.
-- Menambahkan uploader media ke Creator Studio dan feed komunitas anggota; gambar/video diunggah berurutan, maksimal 3 MB per file dan 6 file per post. Feed anggota menyimpan URL publik sebagai baris di body post dan merender preview media.
+- Menambahkan uploader media ke Creator Studio dan feed komunitas anggota; gambar/video diunggah berurutan, maksimal 3 MB per file dan 6 file per post. Feed anggota menyimpan URL publik sebagai baris di body post dan merender preview media; post dapat berisi teks, media, atau keduanya.
 - Menambahkan lampiran media_urls pada post. PostgreSQL hanya menyimpan URL media; byte gambar/video disimpan sebagai file pada repository GitHub publik khusus.
 - Menambahkan rendering lampiran gambar dan video pada halaman detail post serta style uploader/gallery.
 - Menambahkan dokumentasi konfigurasi repository media dan token. Repository razzaqinspires/arifi-razzaq-library-media dan GITHUB_MEDIA_TOKEN masih harus disiapkan sebelum upload publik dapat dipakai.
