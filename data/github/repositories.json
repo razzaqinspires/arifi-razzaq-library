@@ -3,7 +3,7 @@
   "owner": "razzaqinspires",
   "source": "GitHub connected account repository listing",
   "total_repositories": 101,
-  "coverage_note": "101 repositories indexed. Source review status is explicit. Reviewed projects have README/source snapshots or are included in source bundles under archive/github-source; metadata-only means content has not yet been reviewed.",
+  "coverage_note": "101 repository metadata records. 44 repositories have README-based dossiers and archived README snapshots. Selected project scripts/manifests exist for a smaller subset and are listed in the dossier/provenance. Remaining 57 are metadata-only or require separate source inspection.",
   "repositories": [
     {
       "id": "1135515081",
@@ -273,7 +273,7 @@
       "size_kb": 334,
       "archived": false,
       "url": "https://github.com/razzaqinspires/cerebrum-ai-framework",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1476315272",
@@ -284,7 +284,7 @@
       "size_kb": 21397,
       "archived": false,
       "url": "https://github.com/razzaqinspires/claude-ai-connector-skill",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1150452710",
@@ -328,7 +328,7 @@
       "size_kb": 387,
       "archived": false,
       "url": "https://github.com/razzaqinspires/donation-portofolio",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1045939662",
@@ -427,7 +427,7 @@
       "size_kb": 1972,
       "archived": false,
       "url": "https://github.com/razzaqinspires/ig-bot-notoken",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1312915109",
@@ -483,7 +483,7 @@
       "size_kb": 151445,
       "archived": false,
       "url": "https://github.com/razzaqinspires/lyra-llm",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1022839614",
@@ -505,7 +505,7 @@
       "size_kb": 33,
       "archived": false,
       "url": "https://github.com/razzaqinspires/mexa-frontend",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1045697253",
@@ -516,7 +516,7 @@
       "size_kb": 22,
       "archived": false,
       "url": "https://github.com/razzaqinspires/MIMIR",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1134577595",
@@ -527,7 +527,7 @@
       "size_kb": 23,
       "archived": false,
       "url": "https://github.com/razzaqinspires/Minicraft-Bot-On-Telegram",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1230670726",
@@ -571,7 +571,7 @@
       "size_kb": 34,
       "archived": false,
       "url": "https://github.com/razzaqinspires/neuralsim-framework",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1457740588",
@@ -615,7 +615,7 @@
       "size_kb": 143,
       "archived": false,
       "url": "https://github.com/razzaqinspires/nova-cee-bot",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1463787278",
@@ -626,7 +626,7 @@
       "size_kb": 5944,
       "archived": false,
       "url": "https://github.com/razzaqinspires/ocha-lidya-whatsapp-bot",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1045580317",
@@ -637,7 +637,7 @@
       "size_kb": 4,
       "archived": false,
       "url": "https://github.com/razzaqinspires/ORACLE",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1100207251",
@@ -648,7 +648,7 @@
       "size_kb": 130,
       "archived": false,
       "url": "https://github.com/razzaqinspires/portofolio",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1226166687",
@@ -681,7 +681,7 @@
       "size_kb": 4,
       "archived": false,
       "url": "https://github.com/razzaqinspires/prometheus-validator",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1047321938",
@@ -703,7 +703,7 @@
       "size_kb": 32072,
       "archived": false,
       "url": "https://github.com/razzaqinspires/pushup-counter",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1441004072",
@@ -725,7 +725,7 @@
       "size_kb": 4102,
       "archived": false,
       "url": "https://github.com/razzaqinspires/razzaq-pretty",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1414010161",
@@ -769,7 +769,7 @@
       "size_kb": 1586,
       "archived": false,
       "url": "https://github.com/razzaqinspires/roco-ai",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1135637989",
@@ -835,7 +835,7 @@
       "size_kb": 4482,
       "archived": false,
       "url": "https://github.com/razzaqinspires/share-text-tracker",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1033147662",
@@ -846,7 +846,7 @@
       "size_kb": 5,
       "archived": false,
       "url": "https://github.com/razzaqinspires/signal-framework",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1064410535",
@@ -890,7 +890,7 @@
       "size_kb": 22,
       "archived": false,
       "url": "https://github.com/razzaqinspires/teamdrop-portal",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1130918880",
@@ -901,7 +901,7 @@
       "size_kb": 591,
       "archived": false,
       "url": "https://github.com/razzaqinspires/tesla-radix",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1135676736",
@@ -923,7 +923,7 @@
       "size_kb": 109,
       "archived": false,
       "url": "https://github.com/razzaqinspires/vrzaq",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1025943134",
