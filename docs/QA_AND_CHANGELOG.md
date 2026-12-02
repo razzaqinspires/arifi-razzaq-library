@@ -165,7 +165,7 @@ After `npm start`, verify homepage sections, `/website-templates/index.html` and
 
 | Check | Status | Evidence / limitation |
 |---|---|---|
-| Repository metadata inventory | PASS | 100 repositories fetched from connected GitHub account and stored in `data/github/repositories.json` |
+| Repository metadata inventory | PASS | 101 repositories indexed (100 from account listing plus one direct lookup) and stored in `data/github/repositories.json` |
 | README review | PASS (scoped) | 20 README files fetched; dossier data and source audit document created |
 | README snapshots | PASS | 20 source README snapshots stored under `archive/github-source/` |
 | Selected script snapshots | PASS | 9 source scripts/API files fetched and preserved with source blob SHA provenance |
