@@ -12,6 +12,8 @@
 - Added posts.media_urls (text[]) to the idempotent schema. Post create/update APIs persist only URL references. Public feed and detail APIs expose the URL list.
 - Added image/video rendering on post detail pages.
 - Added docs/GITHUB_MEDIA_STORAGE.md and updated README.md, docs/AUTOMATED_STARTUP.md, and docs/SUPABASE_SETUP.md.
+- Added `.github/workflows/quality-checks.yml` to run npm ci, ESLint, TypeScript, and Next.js build on pushes/PRs to main.
+- Fixed the first CI lint result: preserved source snapshots under `archive/` are excluded from app lint, the /next page no longer uses explicit any types, and the community social feed loads through promise callbacks rather than synchronous state calls in an effect.
 - Added GITHUB_MEDIA_REPOSITORY and GITHUB_MEDIA_BRANCH to Vercel Production, Preview, and Development environment scopes.
 
 ### Verification evidence
@@ -25,8 +27,9 @@
 | Neon build blocker removal | COMMITTED | Removed neon.ts/.neon/scripts/setup-neon.sh and Neon dependencies from package/lock |
 | Media upload API and UI | COMMITTED | Source routes/components, signature validation, per-file cap, GitHub Contents API upload |
 | PostgreSQL media binary storage | NOT USED | Schema adds only text[] of public URLs; no binary column/object upload |
-| Full local lint/typecheck | NOT RUN | No local repository checkout with dependencies was available through the connected GitHub workflow |
-| Latest Vercel build | PENDING | Must inspect deployment created from the final v0.11.0 main commit |
+| First GitHub Actions lint pass | FAIL → FIX COMMITTED | First run exposed nine lint errors; preserved archive files were excluded from app lint, /next types tightened, and the community feed effect was refactored. A new run is required to confirm. |
+| Full local lint/typecheck | NOT RUN locally | No local repository checkout with dependencies was available through the connected GitHub workflow; GitHub Actions is the dependency-backed check path |
+| Latest Vercel build | BLOCKED BY DEPLOYMENT API QUOTA | Vercel rejected a new production deployment with `api-deployments-free-per-day` (more than 100 deployment API calls today). Retry from Vercel after the limit resets or when Vercel allows a new deployment. |
 | Public GitHub media upload end-to-end | BLOCKED | Dedicated public repository and GITHUB_MEDIA_TOKEN must be provisioned before a real upload can succeed |
 
 ### Required one-time media setup
