@@ -1,6 +1,6 @@
 # Arifi Razzaq Library — Projects, Products & Documentation
 
-**Versi: 0.10.0** · Next.js 16 · React 19 · TypeScript · PostgreSQL
+**Versi: 0.10.0** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
 
 Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, eksperimen, dan diskusi komunitas. Website ini mengembangkan Creator Library menjadi pusat proyek dan dokumentasi dengan area yang dipisahkan melalui navigasi khusus:
 
@@ -253,9 +253,11 @@ Portofolio ringkas ditampilkan pada homepage; rincian proyek, layanan, template,
 
 Lihat `docs/PORTFOLIO_AND_SERVICES.md` dan `docs/WORKLOG.md` untuk catatan lengkap.
 
-## Neon database
+## Supabase PostgreSQL
 
-Project Neon yang ditentukan pemilik dicatat di `docs/NEON_SETUP.md`. Provisioning Neon (`neon init` / `neon deploy`) tetap merupakan langkah infrastruktur satu kali dengan sesi akun terotorisasi. Setelah pooled `DATABASE_URL` dipasang di `.env.local` dan Vercel, `npm start` / `npm run dev` menyiapkan skema sebelum server lokal berjalan, sedangkan setiap Vercel build menyiapkan skema sebelum `next build`. Lihat `docs/AUTOMATED_STARTUP.md`. Jangan menyimpan database URI, kata sandi, atau API key ke repository.
+Database aktif Arifi Razzaq Library menggunakan Supabase PostgreSQL di region Singapore (`ap-southeast-1`). Detail proyek, skema awal, keamanan RLS, dan langkah konfigurasi koneksi tercatat di `docs/SUPABASE_SETUP.md`. Setelah pooled `DATABASE_URL` dipasang di `.env.local` dan Vercel, `npm start` / `npm run dev` menyiapkan skema sebelum server lokal berjalan, sedangkan setiap Vercel build menyiapkan skema sebelum `next build`. Lihat `docs/AUTOMATED_STARTUP.md`. Jangan menyimpan database URI, kata sandi, atau API key ke repository.
+
+Dokumentasi `docs/NEON_SETUP.md` dan perintah `neon:*` dipertahankan sebagai catatan historis; tidak lagi digunakan oleh konfigurasi database aktif.
 
 ## Status publikasi v0.6.0
 
@@ -263,7 +265,7 @@ Source Library telah diperbarui dan dikemas untuk ditinjau. Pembaruan ini belum 
 
 ## Deployment
 
-Deploy di platform yang mendukung Next.js 16 dan PostgreSQL, misalnya Vercel dengan database terkelola. Atur `DATABASE_URL`, `ADMIN_PASSWORD`, `SESSION_SECRET`, dan `NEXT_PUBLIC_SITE_URL` pada environment deployment. Untuk Neon, gunakan pooled PostgreSQL URI untuk route Node.js pada deployment serverless. Pada Vercel, `npm run build` menjalankan bootstrap skema otomatis dan membutuhkan `DATABASE_URL` yang valid; secara lokal, `npm start` atau `npm run dev` menjalankan bootstrap sebelum server aktif. Jangan mengandalkan filesystem deployment untuk menyimpan file unduhan.
+Deploy di platform yang mendukung Next.js 16 dan PostgreSQL, misalnya Vercel dengan database terkelola. Atur `DATABASE_URL`, `ADMIN_PASSWORD`, `SESSION_SECRET`, dan `NEXT_PUBLIC_SITE_URL` pada environment deployment. Untuk Supabase, gunakan pooled PostgreSQL URI (Transaction pooler) untuk route Node.js pada deployment serverless. Pada Vercel, `npm run build` menjalankan bootstrap skema otomatis dan membutuhkan `DATABASE_URL` yang valid; secara lokal, `npm start` atau `npm run dev` menjalankan bootstrap sebelum server aktif. Jangan mengandalkan filesystem deployment untuk menyimpan file unduhan.
 
 ## QA status
 
