@@ -79,6 +79,21 @@ export function PostDetailView({ slug }: { slug: string }) {
           <div className="post-article-cover" style={{ backgroundImage: `linear-gradient(180deg,rgba(0,0,0,.02),rgba(0,0,0,.08)),url("${post.coverImageUrl || postImage(post.category, post.kind)}")` }} role="img" aria-label={`Cover landscape ${post.title}`} />
         </header>
         <div className="post-article-content">{post.content}</div>
+        {post.mediaUrls?.length > 0 && (
+          <section className="post-media-grid" aria-label="Media post">
+            {post.mediaUrls.map((url, index) => {
+              const video = /\\.(mp4|webm|mov)(?:$|\\?)/i.test(url);
+              return video ? (
+                <video key={url} className="post-media-video" controls preload="metadata" playsInline>
+                  <source src={url} />
+                </video>
+              ) : (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img key={url} className="post-media-image" src={url} alt={`Lampiran ${index + 1} untuk ${post.title}`} loading="lazy" />
+              );
+            })}
+          </section>
+        )}
         {post.tags.length > 0 && <div className="tag-list post-tags">{post.tags.map((tag) => <span key={tag}>#{tag}</span>)}</div>}
         {post.externalUrl && <a href={post.externalUrl} target="_blank" rel="noreferrer" className="button-secondary post-reference-link">Lihat referensi terkait ↗</a>}
       </article>
