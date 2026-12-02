@@ -25,7 +25,7 @@ try {
   if (!state.connected || !state.releases || !state.posts) {
     throw new Error('Koneksi berhasil tetapi tabel inti belum siap. Jalankan npm start atau npm run db:setup.');
   }
-  console.log('[AR LIBRARY] DB CHECK OK — Neon reachable; tabel releases dan posts tersedia.');
+  console.log('[AR LIBRARY] DB CHECK OK — PostgreSQL reachable; tabel releases dan posts tersedia.');
 } catch (error) {
   console.error('[AR LIBRARY] DB CHECK FAILED:', error instanceof Error ? error.message : error);
   process.exitCode = 1;
