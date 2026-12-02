@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-02",
-  "source_basis": "Fetched README.md and selected package/script/documentation files from the listed repositories. See docs/REPOSITORY_SOURCE_AUDIT.md for scope and caveats.",
+  "source_basis": "Fetched README.md and selected manifests, documentation, entrypoints and scripts from GitHub. Source bundle contents and upstream blob SHAs are retained under archive/github-source/. See docs/REPOSITORY_SOURCE_AUDIT.md for scope and caveats.",
   "dossiers": [
     {
       "name": "arifi-razzaq-library",
@@ -671,6 +671,45 @@
       ],
       "review_status": "readme-reviewed",
       "readme_present": true
+    },
+    {
+      "name": "aion-landing",
+      "summary": "Frontend template React + TypeScript + Vite; README yang tersedia masih dokumentasi template generik, belum menjelaskan identitas produk AION secara spesifik.",
+      "stack": "React; TypeScript; Vite; ESLint",
+      "files": [
+        "README.md",
+        "package.json"
+      ],
+      "limits": "README belum dikustomisasi dari template Vite. Belum cukup bukti untuk menyimpulkan fungsi website atau integrasi AION."
+    },
+    {
+      "name": "aion-native-core",
+      "summary": "Tesla Radix v5.5 (AION): proyek agen Minecraft dengan pemisahan Neural Core, Skill Cortex, dan Hyper-Cluster DB; README menyebut integrasi Telegram serta antarmuka web.",
+      "stack": "Node.js v18+; JavaScript; Minecraft bot; Telegram; Next.js disebut dalam README",
+      "files": [
+        "README.md",
+        "package.json"
+      ],
+      "limits": "README mendeskripsikan arsitektur dan environment variables contoh; belum diverifikasi terhadap seluruh implementasi, deployment, atau koneksi server Minecraft/Telegram. Jangan gunakan nilai contoh API_SECRET sebagai kredensial produksi."
+    },
+    {
+      "name": "alma-ai",
+      "summary": "ALMA AI Core v0.1.0: framework agen Node.js modular untuk multi-provider LLM, key rotation/fallback, dynamic context injection dari file, dan persistent state; AC Core Cavity diposisikan eksperimental.",
+      "stack": "Node.js; Gemini; Groq; OpenAI; chokidar; JSON state",
+      "files": [
+        "README.md",
+        "package.json"
+      ],
+      "limits": "Klaim adaptif/proaktif dalam README merupakan sasaran desain dan mekanisme simulasi; tidak membuktikan consciousness. Roadmap README masih mencantumkan fitur dalam pengembangan."
+    },
+    {
+      "name": "animaxp",
+      "summary": "AnimaXP v2: frontend katalog anime dengan pencarian/metadata Jikan, XP dan level, favorit, riwayat, profil, hash routing, dan Google login demo hook; tidak menyediakan streaming episode.",
+      "stack": "HTML; CSS; JavaScript; Jikan API; Python http.server untuk preview lokal",
+      "files": [
+        "README.md"
+      ],
+      "limits": "README menggambarkan fitur dan struktur statis; login disebut demo + production hook, sehingga autentikasi produksi dan integrasi layanan eksternal belum terverifikasi."
     }
   ]
 }
