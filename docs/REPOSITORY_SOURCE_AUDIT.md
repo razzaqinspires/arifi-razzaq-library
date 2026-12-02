@@ -169,8 +169,8 @@ The following executable/configuration files were fetched and reviewed directly:
 
 ## Coverage labels
 
-- **README reviewed:** README was fetched and reviewed; selected manifests/scripts may also be listed in this document.
-- **Metadata only:** repository identity metadata exists, but this update does not claim that its README or source has been reviewed.
+- **README reviewed:** README was fetched and reviewed; selected manifests/scripts may also be listed in this document. The current inventory contains 48 repositories in this category.
+- **Metadata only:** repository identity metadata exists, but this update does not claim that its README or source has been reviewed. The current inventory contains 53 repositories in this category.
 - **Not a full audit:** README summaries do not establish that all described features are implemented, deployed, secure, or operational.
 
 ## Provenance and preservation rules
@@ -358,3 +358,23 @@ Fetch README, package manifest, scripts, tests, workflow files, entry points and
 - Limits: README menggambarkan fitur dan struktur statis; login disebut demo + production hook, sehingga autentikasi produksi dan integrasi layanan eksternal belum terverifikasi.
 
 These are README-level records unless the inspected-file list explicitly identifies additional source. A README does not prove implementation, test success, security posture, deployment, or runtime behavior.
+
+
+## 2026-12-02 continuation — source batch 02
+
+### Additional reviewed projects
+
+| Repository | Source-derived finding | Files fetched / preserved | Audit limitation |
+|---|---|---|---|
+| `A-Boat-That-Seeks-Out-Friends` | Project Synapse V2.0, WhatsApp matching prototype using Actor Model, cognitive resonance and spatio-temporal meeting detection | README.md, package.json, main.js | Core modules and runtime integrations were not exhaustively audited |
+| `AION` | AION-OMEGA research prototype with adapters, command modules, persistence and a bootloader; includes collaboration and ethics documents | README.md, ATURAN_KOLABORASI.md, ETHICAL_PROTOCOL.md, package.json, genesis.sh, index.js | Consciousness terminology is project framing, not evidence of subjective experience; the full tree is much larger |
+| `aion-landing` | README is still the generic React + TypeScript + Vite template | README.md, package.json | Product identity and AION integration are not established by the current README |
+| `aion-native-core` | Tesla Radix v5.5 / AION Minecraft agent with Neural Core, Skill Cortex and Hyper-Cluster DB described in README | README.md, package.json | Runtime connectivity to Minecraft/Telegram and production deployment remain unverified |
+| `alma-ai` | Modular Node.js agent framework with multi-provider LLM integrations, provider fallback, file context monitoring and persistent state | README.md, package.json | README roadmap remains partly planned; experimental AC features do not establish sentience |
+| `animaxp` | Static anime catalog with Jikan metadata, XP/level mechanics, favorites, history, profiles and demo Google-login hook | README.md | Production authentication and external service behavior are not verified |
+
+The four latter repositories' complete README and package-manifest text are retained in `archive/github-source/batches/2026-12-02-batch-02.json` with source blob IDs. Synapse and AION files are stored as individual source snapshots under their repository folders. See `archive/github-source/PROVENANCE.md`.
+
+## Remaining source-review queue
+
+53 repositories remain metadata-only in the current 101-repository inventory. Continue in small batches by inspecting each repository's default-branch tree first, then fetching the actual README/docs/manifests/entrypoints that exist. Repositories without a README must be labelled accordingly rather than treated as README-reviewed. Large generated/vendor/build trees must not be bulk-copied. Secrets, local environment files, sessions and runtime data remain excluded.
