@@ -19,7 +19,6 @@ This directory preserves fetched source files from the repositories listed below
 | vyro-ai-content-engine | README.md | `165c46ed040944bbe23793007eb2e5efe0f911b1` |
 | vyro-ai-voice-studio | README.md | `a1f5dc956d10ca2ee37939c2bfd1d39792f2cbb1` |
 | vyro-media-library-site | README.md | `7277fcc13e6d150e2d1eb37e548a097e4f2b7895` |
-| axiom-lm | README.md | `88c7e4f8ad5c561d04175743d5c5dad5b0d1215c` |
 | nexora-whatsapp-bot | README.md | `29ec31d1730d784844ed95f975cadb79f2b964f0` |
 | razzaq-ventures-platform | README.md | `5e5569742ef7a539c59e1eb8fcf47965d96879e9` |
 | github-repo-intelligence | README.md | `191bd836dabb8c47de38706b80155408a431cedc` |
@@ -228,3 +227,16 @@ The table below is generated from the current Library Git tree and lists every s
 | `razzaqinspires/whiskay-rpg-companion` | `main` | `README.md` | `d98951b9bd221439af9b2ce1d95d488668287ea7` | 41956 | `archive/github-source/whiskay-rpg-companion/README.md` |
 | `razzaqinspires/xara-ai` | `main` | `README.md` | `16ef13eba749df6a121b9ba6243c4eec9944d5a7` | 2537 | `archive/github-source/xara-ai/README.md` |
 | `razzaqinspires/xarvionex` | `main` | `README.md` | `3a9de2eed00806ef4d5524cf4eae69dbc515cca2` | 6611 | `archive/github-source/xarvionex/README.md` |
+
+
+## Private source exclusions
+
+The destination Library repository is public. Repository metadata may be indexed, but source content from private repositories is not mirrored publicly.
+
+| Private source repository | Action |
+|---|---|
+| axiom-lm | Removed the README snapshot from the public archive |
+| cuankita-market | Removed package.json, index.js and src/main.js from batch 04 |
+| rise-crystals | Removed package.json and main.js from batch 05 |
+
+Do not add source files from these repositories to this public repository. Keep their metadata-only register entries unless a separate private archive destination is explicitly provisioned.
