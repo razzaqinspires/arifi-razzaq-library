@@ -1436,6 +1436,118 @@
         "package.json"
       ],
       "limits": "README bukan bukti lisensi konten, integrasi Firebase aktif, atau failover produksi; hak distribusi konten dan pengamanan kredensial harus divalidasi sebelum publikasi."
+    },
+    {
+      "name": "Birthday-Lydia",
+      "summary": "Project berbasis Next.js dengan komponen 3D dan motion untuk pengalaman birthday microsite; ini baru dapat disimpulkan dari dependency manifest.",
+      "stack": "Next.js 15; React 19; Three.js; React Three Fiber; Drei; GSAP; Framer Motion; Lenis; Howler; Lottie",
+      "files": [
+        "package.json"
+      ],
+      "limits": "Tidak ada README pada tree yang diperiksa dan hanya package manifest yang ditinjau; tujuan, halaman, aset, data, dan runtime belum diverifikasi."
+    },
+    {
+      "name": "CEO-style-WhatsApp-bot-by-Arifi-Razzaq",
+      "summary": "Bot WhatsApp ESM dengan Baileys, konfigurasi modular, loader perintah, database, worker threads, workload manager, dan modul AI yang diinisialisasi dari entrypoint.",
+      "stack": "Node.js ESM; Baileys 6.7.21; chokidar; worker_threads; pino; qrcode-terminal",
+      "files": [
+        "package.json",
+        "main.js"
+      ],
+      "limits": "Tidak ada README; audit terbatas pada manifest dan main entrypoint. SESSION_FILE_PATH menunjukkan penggunaan sesi, tetapi file sesi/kredensial tidak disalin."
+    },
+    {
+      "name": "genesis-core",
+      "summary": "Genesis Core v3.0 / Quantum Command & Adaptive Runtime untuk bot WhatsApp; entrypoint menyatukan sesi Baileys, event handler, command loader, task scheduler, guard, dan Metacognitive Nexus.",
+      "stack": "Node.js ESM; Baileys 6.7.18; Metacognitive Nexus; dotenv",
+      "files": [
+        "package.json",
+        "src/main.js"
+      ],
+      "limits": "Tidak ada README; package.json menyatakan test script belum tersedia. Pengoperasian WhatsApp/session dan fitur AI belum diuji runtime."
+    },
+    {
+      "name": "lily-bot-WhatsApp-by-Arifi-Razzaq",
+      "summary": "Bot WhatsApp multifungsi CommonJS dengan Lily Baileys, banyak utilitas media/scraping, AI provider packages, scheduler dan penyimpanan database.",
+      "stack": "Node.js CommonJS; Lily Baileys; Google Generative AI; OpenAI; Mongoose; LowDB; FFmpeg; Sharp",
+      "files": [
+        "package.json",
+        "index.js"
+      ],
+      "limits": "Tidak ada README; entrypoint sangat besar dan menunjukkan banyak dependensi serta kemampuan media. Audit keamanan penuh dan verifikasi API/provider belum dilakukan; jangan mengarsipkan config, sessions, database atau credentials."
+    },
+    {
+      "name": "project-lazarus",
+      "summary": "Repository Python dengan daftar dependency numerik/ilmiah: NumPy, SciPy, Qiskit, TensorFlow, PyTorch, Plotly, dan Matplotlib.",
+      "stack": "Python; NumPy; SciPy; Qiskit; TensorFlow; PyTorch; Plotly; Matplotlib",
+      "files": [
+        "requirements.txt"
+      ],
+      "limits": "Tidak ada README dan hanya requirements file yang ditinjau; fungsi proyek, modul utama, dataset, dan tujuan riset tidak dapat dipastikan dari bukti ini."
+    },
+    {
+      "name": "seca-aegis",
+      "summary": "Bot WhatsApp AEGIS v1.7 dengan pola Overmind berbasis Node.js cluster, Express/Socket.IO, Redis, Baileys dan watcher untuk perubahan source.",
+      "stack": "Node.js ESM; Baileys 7 RC; Express; Socket.IO; Redis via ioredis; chokidar",
+      "files": [
+        "package.json",
+        "main.js"
+      ],
+      "limits": "Tidak ada README; entrypoint memerlukan config.json dan menjalankan lifecycle/worker management. Jangan salin file konfigurasi atau sesi; perilaku proses dan cleanup perlu audit keamanan tersendiri."
+    },
+    {
+      "name": "spirit-bot",
+      "summary": "Proyek Zafkiel dengan server lokal Express/LiveReload dan simulasi karakter interaktif yang memodelkan energy, mood, trust/traits, serta sistem misi.",
+      "stack": "JavaScript; Express; LiveReload; Canvas API pada modul Zafkiel",
+      "files": [
+        "server.js",
+        "scripts/zafkiel-core.js",
+        "scripts/zafkiel-mission.js"
+      ],
+      "limits": "Tidak ada README atau package manifest pada source bundle; review terbatas pada server lokal dan dua modul inti. Mood/energy adalah state simulasi software, bukan emosi atau kesadaran manusia."
+    },
+    {
+      "name": "sports-WhatsApp-bot-",
+      "summary": "Bot WhatsApp modular berbasis Baileys dengan arsitektur cluster, container/DI, database, listener group update, workout/learning scheduler, dan webhook server.",
+      "stack": "Node.js ESM; Baileys 7 RC; Express 5; Google Generative AI; Midtrans; node-cron; LRU cache",
+      "files": [
+        "package.json",
+        "index.js",
+        "app.js"
+      ],
+      "limits": "Tidak ada README; entrypoint menginisialisasi satu worker per CPU dan database pada tiap worker. Perilaku beban, transaksi Midtrans, dan koneksi WhatsApp belum diuji."
+    },
+    {
+      "name": "Synaptic-Business-Beckend-Multi-Dimensional",
+      "summary": "SYNAPTIC multi-layer business agent dengan controller PM2, transport layer Baileys, orchestrator, dan cognitive core berbasis Gemini/Redis.",
+      "stack": "Node.js ESM; PM2; Baileys 7 RC; Google Generative AI; Redis/ioredis; pino",
+      "files": [
+        "package.json",
+        "synaptic-core/package.json",
+        "synaptic-orchestrator/package.json",
+        "synaptic-transport-layer/package.json"
+      ],
+      "limits": "Tidak ada README; tree berisi ribuan dependency/node_modules sehingga tidak dibundel. Hanya empat package manifest ditinjau; proses kill-all menghapus semua proses PM2 dan menutup port 6379, berpotensi destruktif pada host bersama."
+    },
+    {
+      "name": "Traine-Management-in-WhatsApp-bots",
+      "summary": "Bot bisnis WhatsApp multi-toko dengan plugin loader, metadata/contact cache, scheduler laporan mingguan dan VIP, worker pool, serta SQLite storage.",
+      "stack": "Node.js ESM; Baileys; SQLite; worker_threads; node-cron; Puppeteer Core; Sharp; Chart.js",
+      "files": [
+        "package.json",
+        "src/index.js"
+      ],
+      "limits": "Tidak ada README; dependencies menggunakan tag latest, jadi reproducibility perlu dikunci. Main entry mengakses direktori autentikasi dan database; data runtime tidak disalin."
+    },
+    {
+      "name": "xarvionex-official-web",
+      "summary": "Fondasi web XARVIONEX berbasis Next.js dan Prisma, dengan entrypoint src/index.js yang memulai layanan WhatsApp agent melalui bot/client.",
+      "stack": "Next.js 14; React 18; Prisma; PostgreSQL-compatible Prisma client; Tailwind CSS; Node.js ESM",
+      "files": [
+        "package.json",
+        "src/index.js"
+      ],
+      "limits": "Tidak ada README; package manifest menandai aplikasi sebagai private untuk publikasi package. Entry point memulai WhatsApp agent, sehingga deskripsi official web tidak cukup untuk menyimpulkan keseluruhan fungsi website."
     }
   ]
 }
