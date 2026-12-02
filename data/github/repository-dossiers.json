@@ -1,0 +1,202 @@
+{
+  "generated_at": "2026-12-02",
+  "source_basis": "Fetched README.md and selected package/script/documentation files from the listed repositories. See docs/REPOSITORY_SOURCE_AUDIT.md for scope and caveats.",
+  "dossiers": [
+    {
+      "name": "arifi-razzaq-library",
+      "summary": "Creator Library: proyek, rilis, jurnal kerja, komunitas, layanan dan dokumentasi.",
+      "stack": "Next.js 16.4.5; React 19.2.0; TypeScript; PostgreSQL; pg",
+      "files": [
+        "README.md",
+        "package.json",
+        "scripts/launch.mjs",
+        "scripts/build.mjs",
+        "scripts/setup-db.mjs",
+        "scripts/test-nexora-integration.mjs"
+      ],
+      "limits": "Startup menyiapkan database sebelum Next.js; build Vercel dapat menjalankan bootstrap schema; integration test hanya source-contract test."
+    },
+    {
+      "name": "nexora-cloud",
+      "summary": "Private control plane untuk identitas proyek, API access, persistent state, dan operasi layanan internal.",
+      "stack": "Next.js 16.4.6; React 19.3.1; Node 22; PostgreSQL 17; Docker Compose; Zod",
+      "files": [
+        "README.md",
+        "package.json",
+        "scripts/bootstrap.mjs"
+      ],
+      "limits": "Bootstrap menjaga secret lama, membuat secret additive, memeriksa volume PostgreSQL, dan menghentikan proses bila credential pemulihan tidak lengkap."
+    },
+    {
+      "name": "aisyah-nexora-android",
+      "summary": "Android client dan Node.js backend untuk Project AISYAH; Aisyah persona assistant dan Nexora sistem AI; source Phase 5.",
+      "stack": "Flutter; Node.js 20+; Express; Firebase Admin; PostgreSQL/pgvector; Zod",
+      "files": [
+        "README.md",
+        "backend/package.json",
+        "backend/src/server.js"
+      ],
+      "limits": "README menyebut external configuration dan device validation pending; validasi Firebase, database, model endpoint dan perangkat tetap diperlukan."
+    },
+    {
+      "name": "whiskay-bot",
+      "summary": "WhatsApp automation runtime terpisah, plugin-driven, Baileys transport, RPG economy dan Smart Energy Middleware.",
+      "stack": "Node.js 20+; ESM; Baileys; node:test",
+      "files": [
+        "README.md"
+      ],
+      "limits": "README menegaskan local tests tidak membuktikan WhatsApp/Supabase live; beberapa transplant/parity masih dinyatakan belum selesai."
+    },
+    {
+      "name": "whiskay-rpg-companion",
+      "summary": "Aplikasi RPG web 3D independen: Aetheria, Dungeonia, inventory, guild, auction dan bot API integration.",
+      "stack": "Next.js; React Three Fiber; Supabase",
+      "files": [
+        "README.md"
+      ],
+      "limits": "README menandai storm attrition sebagai client-side prototype; ekonomi/reward harus server-authoritative."
+    },
+    {
+      "name": "indonesian-voice-studio",
+      "summary": "Web text-to-speech Indonesia/English dengan preview dan WAV. README masih mendeskripsikan starter Edge TTS; perubahan Gemini TTS terbaru perlu diselaraskan.",
+      "stack": "Node.js; Express; browser JavaScript; Gemini TTS per perubahan deployment terbaru",
+      "files": [
+        "README.md",
+        "riwayat implementasi percakapan: server.mjs/frontend selector"
+      ],
+      "limits": "README repository tertinggal dari perubahan Gemini TTS. Audit source aktual dan sinkronisasi dokumentasi masih diperlukan."
+    },
+    {
+      "name": "axiom-lm",
+      "summary": "Prototype decoder-only Transformer yang dilatih dari awal; tidak menggunakan hosted LLM provider.",
+      "stack": "Python 3.10+; PyTorch 2.3+; UTF-8 byte tokenizer",
+      "files": [
+        "README.md"
+      ],
+      "limits": "Tiny corpus hanya smoke test; belum ada distributed training, BPE, SFT, serving runtime atau safety training."
+    },
+    {
+      "name": "vyro-ai-content-engine",
+      "summary": "Brief tervalidasi menjadi hooks, narration, scene plan, visual prompts, caption, CTA dan optional image assets.",
+      "stack": "Python 3.11+; FastAPI",
+      "files": [
+        "README.md"
+      ],
+      "limits": "Human review wajib; image API opsional dan dapat menimbulkan biaya provider."
+    },
+    {
+      "name": "vyro-ai-voice-studio",
+      "summary": "Sintesis narasi WAV Indonesia dari server-configured voice profile; provenance manifest dan optional transcription QA.",
+      "stack": "Python 3.11+; VoxCPM2 optional; faster-whisper optional",
+      "files": [
+        "README.md"
+      ],
+      "limits": "Model weights tidak dibundel; validasi hardware, versi model, sample rate dan pelafalan diperlukan."
+    },
+    {
+      "name": "vyro-media-library-site",
+      "summary": "Website library dan Studio Demo VYRO; komponen AI terpisah dipanggil melalui API proxy server-side.",
+      "stack": "Vite; JavaScript; Vercel API proxies",
+      "files": [
+        "README.md",
+        "package.json",
+        "docs/PRIME_STUDIO_ARCHITECTURE.md"
+      ],
+      "limits": "Demo ID bukan autentikasi; draft lokal IndexedDB; publisher dan scheduler sengaja tidak terhubung ke website."
+    },
+    {
+      "name": "razzaq-ventures-platform",
+      "summary": "Fondasi Next.js modular untuk website Razzaq Ventures dan integrasi masa depan.",
+      "stack": "Next.js; React; TypeScript; Zod",
+      "files": [
+        "README.md"
+      ],
+      "limits": "Integration endpoint masih validation-only dan mengembalikan accepted:false; belum ada bot action, forwarding atau persistence."
+    },
+    {
+      "name": "nexora-whatsapp-bot",
+      "summary": "Bot NEXORA dengan AI multi-provider, RPG, persistent event memory, cache, owner controls dan command registry.",
+      "stack": "Node.js; WhatsApp/Baileys (README)",
+      "files": [
+        "README.md"
+      ],
+      "limits": "Audit README saja; provider integration, runtime configuration dan tests belum ditinjau pada batch ini."
+    },
+    {
+      "name": "github-repo-intelligence",
+      "summary": "Engine analisis repository: complexity, innovation, ambition, feasibility, novelty, engineering quality dan impact.",
+      "stack": "Node.js 20+",
+      "files": [
+        "README.md"
+      ],
+      "limits": "Deep scan default disabled; skor adalah alat analisis, bukan kebenaran objektif."
+    },
+    {
+      "name": "wa-bot-esm",
+      "summary": "Framework WhatsApp modular ESM/Baileys dengan plugin loader, serializer, multi-prefix dan reconnect.",
+      "stack": "Node.js 20+; ESM; @whiskeysockets/baileys",
+      "files": [
+        "README.md"
+      ],
+      "limits": "Session credentials dan .env tidak boleh di-commit."
+    },
+    {
+      "name": "razzaq-adzan-engine",
+      "summary": "Library offline-first untuk prayer schedule, Qibla, iCalendar, Hijri tabular, diagnostics, HTTP API dan JSON state.",
+      "stack": "Node.js 20+; ESM; no runtime dependencies",
+      "files": [
+        "README.md"
+      ],
+      "limits": "Bukan otoritas agama atau sertifikasi Kemenag/SIHAT; parameter Indonesia reference preset dan perlu validasi lokal."
+    },
+    {
+      "name": "metacognitive-nexus",
+      "summary": "Framework eksperimen modular: Nexus Core, DSO, Manifold Memory, Multimodal Synthesizer, Active Neural Plexus dan Credential Governor.",
+      "stack": "Stack belum terverifikasi dari README",
+      "files": [
+        "README.md"
+      ],
+      "limits": "Manifesto/demo bukan bukti kesadaran fenomenal; dependency dan runtime belum diperiksa."
+    },
+    {
+      "name": "HYDRA",
+      "summary": "Prometheus Project HYDRA V2: inti Rust modular/asinkron untuk monitoring aset multitarget via config.toml.",
+      "stack": "Rust; Cargo; Tokio (README)",
+      "files": [
+        "README.md"
+      ],
+      "limits": "README ringkas; belum cukup untuk menyimpulkan security posture, detail operasi atau status deploy."
+    },
+    {
+      "name": "prometheus-wa-bot",
+      "summary": "Cybernetic Genome Framework yang memisahkan core logic dari perilaku yang didefinisikan lewat Cognitive Markup Language (.cml).",
+      "stack": "Stack belum terverifikasi dari README",
+      "files": [
+        "README.md",
+        "DOCS/THEORY.md",
+        "DOCS/ARCHITECTURE.md",
+        "DOCS/CML_REFERENCE.md",
+        "DOCS/CLI_REFERENCE.md (dirujuk README)"
+      ],
+      "limits": "Klaim consciousness/genome merupakan framing arsitektur; bukan bukti sentience."
+    },
+    {
+      "name": "heru-bali-tour-website",
+      "summary": "Draft website tour/transport Bali; katalog kendaraan contoh dan booking form yang menyusun pesan WhatsApp.",
+      "stack": "HTML; CSS; JavaScript; no build framework",
+      "files": [
+        "README.md"
+      ],
+      "limits": "Belum ada backend, database, admin auth, kalender ketersediaan, pembayaran atau penyimpanan booking; kendaraan hanya contoh."
+    },
+    {
+      "name": "artificial-consciousness-component",
+      "summary": "AC-Kernel NADI 2.1.0: Python operational self-state simulation, heartbeat, homeostasis, memory consolidation dan SHA-256 ledger.",
+      "stack": "Python 3.10+; standard library core",
+      "files": [
+        "README.md"
+      ],
+      "limits": "README menegaskan model komputasional tidak membuktikan subjective experience atau phenomenal consciousness."
+    }
+  ]
+}
