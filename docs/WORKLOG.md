@@ -109,3 +109,18 @@ The original Library supported downloadable releases, detail pages, engagement a
 - Added a Stage 82 journal entry and a community discussion seed, each with its own original landscape SVG cover (`whiskay-stage82-reliability.svg` and `whiskay-stage82-community.svg`). The covers are hand-authored vector illustrations; AI image generation was unavailable in this session.
 
 **Local verification:** `npm run verify:stage82-all` passed 94/94 tests across Stage 82, Stage 81, Stage 80, Stage 79, and Stage 75. An additional Stage 75/78/79 run passed 32/32 tests. Changed-file syntax checks passed. Live production diagnostics, full `npm test`, dependency-backed build/lint, and public Library deployment were not performed in this workspace. Upstream research also recorded Baileys issue #2901 (rc13/rc14 forced session refresh report) and the closed PR #2372 review caveats; these were documented, not patched into the vendored dependency.
+
+
+## 2026-12-02 — v0.8.0 GitHub engineering archive
+
+**Scope:** Turn `/next` into the internal project-record destination and populate the Library with fetched GitHub repository evidence rather than relying on a manually maintained static repository list.
+
+- Refreshed the GitHub metadata manifest for all 100 repositories visible to the connected account, including visibility, default branch, repository size, URL and audit status.
+- Fetched and reviewed README files for 20 selected projects; created structured dossier records with source-derived summaries, stacks, inspected files and known limitations.
+- Fetched and preserved 20 README snapshots under `archive/github-source/<repository>/README.md`.
+- Fetched and preserved selected executable sources: Arifi Library startup/build/database/integration-check scripts, Nexora Cloud bootstrap, and VYRO Media catalog validator/API guard/content/voice proxy files.
+- Recorded original Git blob SHA-1 identifiers and source paths in `archive/github-source/PROVENANCE.md`; these are Git object IDs, not SHA-256 checksums.
+- Replaced the static /next repository grouping with a data-driven manifest and same-site `Link` navigation to `/next?repo=...`. No repository card opens GitHub View or a new browser tab.
+- Updated repository register and source audit documents. Metadata-only repositories are explicitly not presented as source-audited.
+
+**Verification boundary:** GitHub fetch and write operations succeeded for the files listed in the provenance manifest. A local dependency-backed lint/typecheck/build, browser QA, and live Library deployment were not run in this session. README-level review does not prove runtime or deployment status.
