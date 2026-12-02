@@ -225,3 +225,23 @@ After `npm start`, verify homepage sections, `/website-templates/index.html` and
 - Dossier review labels: 47 explicit README-reviewed, 39 unspecified, 5 empty/no-file, 7 source-reviewed/no-README, and 3 source-inventory-only.
 - Archive collector aggregate: 97 source-snapshotted repositories (75 README-reviewed and 22 without README), 4 empty repositories, 141 file entries across 12 bundles.
 - The three private repositories listed in provenance exclusions are not mirrored as source into this public repository.
+
+
+## v0.9.0 — Expanded GitHub source archive — 2026-12-02
+
+### Archive result
+- Repository inventory: 101 repositories.
+- Public source snapshots: 94 repositories (74 README snapshots, 20 no-README source snapshots).
+- Dossier register: 81 records.
+- Empty Git repositories: 4.
+- Private repositories excluded from source mirroring: 3 (axiom-lm, cuankita-market, rise-crystals).
+- Public source bundles: 9 files, 119 upstream file entries (batch-02 through batch-10).
+- /next now differentiates README/source snapshot, private exclusion, empty repository, and metadata-only status; it uses internal same-site routing only.
+
+### Verification and limits
+- GitHub tree scans were performed for the previously metadata-only repositories. Actual source paths were used; no filename guesses were archived.
+- Upstream Git blob object IDs are recorded as provenance. They are Git SHA-1 object IDs, not SHA-256 content checksums.
+- WhatsApp session/authentication material, pre-keys, runtime DBs, environment credentials, private source bodies and binary assets are excluded from the active public archive.
+- The initial versions of private-source exclusion batches 11–13 were committed before visibility reconciliation. Their active versions now contain only exclusion metadata; earlier commit history may still expose those bodies. No history rewrite was done because it would require a force-push and would alter commit history.
+- Dependency-backed lint, TypeScript typecheck, full production build, live integrations, browser/mobile QA and production deployment were not run in this GitHub connector workflow.
+- Vercel production/preview build remains blocked until the required pooled PostgreSQL DATABASE_URL is configured. Do not bypass this guard.
