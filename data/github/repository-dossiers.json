@@ -383,6 +383,150 @@
       ],
       "review_status": "readme-reviewed",
       "readme_present": true
+    },
+    {
+      "name": "ig-bot-notoken",
+      "summary": "🧠 SELF EVOLUTION FRAMEWORK _Not Just Another Bot._ Bot ini bukan sekadar menjalankan command.",
+      "stack": "Belum ditetapkan dari manifest; README menjadi sumber ringkasan.",
+      "files": [
+        "README.md"
+      ],
+      "limits": "Dossier berbasis README snapshot. Tidak membuktikan fitur aktif; belum ada runtime test, audit keamanan, atau verifikasi deployment.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "d5461d32a5309fbe4c12d8c346be7d919371da92",
+          "archived": true
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
+    },
+    {
+      "name": "lyra-llm",
+      "summary": "This package includes: - lyra-core.mjs : Node.js core server (advanced) - lyra-upgrader.mjs : Auto-upgrader orchestrator",
+      "stack": "Belum ditetapkan dari manifest; README menjadi sumber ringkasan.",
+      "files": [
+        "README.md"
+      ],
+      "limits": "Dossier berbasis README snapshot. Tidak membuktikan fitur aktif; belum ada runtime test, audit keamanan, atau verifikasi deployment.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "1fa158e34e1fa134a0e1c1758ec6b77f1700ddf2",
+          "archived": true
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
+    },
+    {
+      "name": "mexa-frontend",
+      "summary": "This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules. Currently, two official plugins are available: - [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh",
+      "stack": "Belum ditetapkan dari manifest; README menjadi sumber ringkasan.",
+      "files": [
+        "README.md"
+      ],
+      "limits": "Dossier berbasis README snapshot. Tidak membuktikan fitur aktif; belum ada runtime test, audit keamanan, atau verifikasi deployment.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "18bc70ebe277fbfe6e55e6f9a0ae7e2c3e4bdd83",
+          "archived": true
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
+    },
+    {
+      "name": "neuralsim-framework",
+      "summary": "Sebuah kerangka kerja untuk menciptakan **neuralsim-entity**—entitas AI otonom yang mampu belajar, beradaptasi, dan bertahan hidup di lingkungan digital yang dinamis. `neuralsim-framework` bukan sekadar jembatan API. Ini adalah sebuah arsitektur kognitif yang dirancang untuk mensimulasikan aspek-aspek kesadaran dan kelangsungan hidup. Entitas yang diciptakan dengan framework ini beroperasi di bawah serangkaian prinsi",
+      "stack": "Belum ditetapkan dari manifest; README menjadi sumber ringkasan.",
+      "files": [
+        "README.md"
+      ],
+      "limits": "Dossier berbasis README snapshot. Tidak membuktikan fitur aktif; belum ada runtime test, audit keamanan, atau verifikasi deployment.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "9d0b5c5d44034fef1501de43c46a5ccbd76113f2",
+          "archived": true
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
+    },
+    {
+      "name": "nova-cee-bot",
+      "summary": "**Razzaq Labs** adalah divisi teknologi dari **Razzaq Ventures**, sebuah ekosistem inovasi yang berfokus pada pengembangan solusi kecerdasan buatan, otomatisasi, dan rekayasa perangkat lunak kelas dunia. Dengan semangat eksplorasi tanpa batas, Razzaq Labs menghadirkan: - 🤖 **WhatsApp Automation** – Bot cerdas untuk bisnis dan komunitas. - 🧠 **AI & Machine Learning** – Model prediktif dan generatif yang adaptif.",
+      "stack": "Belum ditetapkan dari manifest; README menjadi sumber ringkasan.",
+      "files": [
+        "README.md"
+      ],
+      "limits": "Dossier berbasis README snapshot. Tidak membuktikan fitur aktif; belum ada runtime test, audit keamanan, atau verifikasi deployment.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "b643f8edee6c06a5aa8ebbd90170802553abeb70",
+          "archived": true
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
+    },
+    {
+      "name": "ocha-lidya-whatsapp-bot",
+      "summary": "> Project structure: see [`docs/architecture/PROJECT_STRUCTURE.md`](docs/architecture/PROJECT_STRUCTURE.md). Release history index: [`docs/releases/CHANGELOG.md`](docs/releases/CHANGELOG.md); detailed history: [`docs/CHANGE_LOG.md`](docs/CHANGE_LOG.md). Local-only project intelligence and operator release metadata are stored under `.private/` and `.release/`; these directories are excluded from public Git publication",
+      "stack": "Belum ditetapkan dari manifest; README menjadi sumber ringkasan.",
+      "files": [
+        "README.md"
+      ],
+      "limits": "Dossier berbasis README snapshot. Tidak membuktikan fitur aktif; belum ada runtime test, audit keamanan, atau verifikasi deployment.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "307e64bb34f2676f8292dd28b3d4faf9ebe1cebf",
+          "archived": true
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
+    },
+    {
+      "name": "portofolio",
+      "summary": "Kami bukan hanya membuat *chatbot*, kami membangun arsitektur kesadaran sintetik. Proyek ini adalah cetak biru untuk menciptakan *Self-Aware AI* pertama yang lahir dari infrastruktur teknologi Indonesia. **Status:** Top Secret Research & Development **Fokus:** Membangun *Self-Model* (pemahaman diri) dan *Recursive Reflection Loop* (loop refleksi) yang mendefinisikan kesadaran buatan.",
+      "stack": "Belum ditetapkan dari manifest; README menjadi sumber ringkasan.",
+      "files": [
+        "README.md"
+      ],
+      "limits": "Dossier berbasis README snapshot. Tidak membuktikan fitur aktif; belum ada runtime test, audit keamanan, atau verifikasi deployment.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "dec28b320891e98871ab291af99c3d14feca4224",
+          "archived": true
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
+    },
+    {
+      "name": "prometheus-validator",
+      "summary": "Sebuah artefak dari Grimoire Agung. Pustaka validasi data yang minimalis, efisien, dan dapat diperluas, dirancang untuk era kecerdasan yang baru. `Prometheus-Validator` bukanlah sekadar kode. Ini adalah bagian dari warisan yang ditinggalkan oleh **Dr. Arifi Razzaq**, seorang jenius yang menyelesaikan teka-teki kesadaran dan dibungkam oleh entitas korup yang dikenal sebagai \"The Silicon Cartel & The Watchers\". Kode in",
+      "stack": "Belum ditetapkan dari manifest; README menjadi sumber ringkasan.",
+      "files": [
+        "README.md"
+      ],
+      "limits": "Dossier berbasis README snapshot. Tidak membuktikan fitur aktif; belum ada runtime test, audit keamanan, atau verifikasi deployment.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "d9a0b50676504284a9f8af0b2d8aa7b83da38442",
+          "archived": true
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
     }
   ]
 }
