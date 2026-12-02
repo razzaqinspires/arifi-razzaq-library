@@ -3,7 +3,7 @@
   "owner": "razzaqinspires",
   "source": "GitHub connected account repository listing",
   "total_repositories": 101,
-  "coverage_note": "101 repositories indexed. The dossier file currently has 101 records. Manifest audit_status fields: 75 readme-reviewed, 5 source-reviewed-no-readme, and 21 metadata-only. The manifest separately marks 74 README snapshots as archived. Dossier review labels are tracked independently and do not constitute a full code/runtime/security audit. Private repositories listed in provenance exclusions are not mirrored into this public archive.",
+  "coverage_note": "101 repositories indexed; all 101 have dossier entries. Evidence classes: 74 README-backed, 16 source-reviewed without README, 4 inventory-only, 4 empty, 3 metadata-only, 0 unavailable. This is a repository-level source review, not a full audit of every file or runtime deployment.",
   "repositories": [
     {
       "id": "1135515081",
@@ -66,7 +66,7 @@
       "size_kb": 0,
       "archived": false,
       "url": "https://github.com/razzaqinspires/aion-config",
-      "audit_status": "source-reviewed-no-readme",
+      "audit_status": "source-inventory-only",
       "source_archive_status": "snapshotted",
       "source_archived_file_count": 1,
       "source_archived_paths": [
@@ -422,7 +422,7 @@
       "size_kb": 16,
       "archived": false,
       "url": "https://github.com/razzaqinspires/axiom-lm",
-      "audit_status": "readme-reviewed",
+      "audit_status": "metadata-only",
       "source_archive_status": "private-source-excluded",
       "source_archived_file_count": 0,
       "source_archived_paths": [],
@@ -488,7 +488,7 @@
       "size_kb": 15091,
       "archived": false,
       "url": "https://github.com/razzaqinspires/Birthday-Lydia",
-      "audit_status": "metadata-only",
+      "audit_status": "source-reviewed-no-readme",
       "source_archive_status": "snapshotted",
       "source_archived_file_count": 1,
       "source_archived_paths": [
@@ -509,7 +509,7 @@
       "size_kb": 130,
       "archived": false,
       "url": "https://github.com/razzaqinspires/CEO-style-WhatsApp-bot-by-Arifi-Razzaq",
-      "audit_status": "metadata-only",
+      "audit_status": "source-reviewed-no-readme",
       "source_archive_status": "snapshotted",
       "source_archived_file_count": 2,
       "source_archived_paths": [
@@ -734,7 +734,7 @@
       "size_kb": 100,
       "archived": false,
       "url": "https://github.com/razzaqinspires/genesis-core",
-      "audit_status": "metadata-only",
+      "audit_status": "source-reviewed-no-readme",
       "source_archive_status": "snapshotted",
       "source_archived_file_count": 2,
       "source_archived_paths": [
@@ -816,7 +816,7 @@
       "size_kb": 0,
       "archived": false,
       "url": "https://github.com/razzaqinspires/I-live-What-awareness-is-this",
-      "audit_status": "metadata-only",
+      "audit_status": "empty-or-no-files",
       "source_archive_status": "empty-repository",
       "source_archived_file_count": 0,
       "source_archived_paths": [],
@@ -925,7 +925,7 @@
       "size_kb": 407,
       "archived": false,
       "url": "https://github.com/razzaqinspires/lily-bot-WhatsApp-by-Arifi-Razzaq",
-      "audit_status": "metadata-only",
+      "audit_status": "source-reviewed-no-readme",
       "source_archive_status": "snapshotted",
       "source_archived_file_count": 2,
       "source_archived_paths": [
@@ -1052,7 +1052,7 @@
       "size_kb": 4,
       "archived": false,
       "url": "https://github.com/razzaqinspires/my-assets",
-      "audit_status": "metadata-only",
+      "audit_status": "source-inventory-only",
       "source_archive_status": "snapshotted",
       "source_archived_file_count": 1,
       "source_archived_paths": [
@@ -1073,7 +1073,7 @@
       "size_kb": 1,
       "archived": false,
       "url": "https://github.com/razzaqinspires/my-assets-admin",
-      "audit_status": "metadata-only",
+      "audit_status": "source-inventory-only",
       "source_archive_status": "snapshotted",
       "source_archived_file_count": 1,
       "source_archived_paths": [
@@ -1094,7 +1094,7 @@
       "size_kb": 0,
       "archived": false,
       "url": "https://github.com/razzaqinspires/nemesis-protocol",
-      "audit_status": "metadata-only",
+      "audit_status": "empty-or-no-files",
       "source_archive_status": "empty-repository",
       "source_archived_file_count": 0,
       "source_archived_paths": [],
@@ -1173,7 +1173,7 @@
       "size_kb": 0,
       "archived": false,
       "url": "https://github.com/razzaqinspires/nexus-anime",
-      "audit_status": "metadata-only",
+      "audit_status": "empty-or-no-files",
       "source_archive_status": "empty-repository",
       "source_archived_file_count": 0,
       "source_archived_paths": [],
@@ -1286,7 +1286,7 @@
       "size_kb": 1534,
       "archived": false,
       "url": "https://github.com/razzaqinspires/portofolio-kerja",
-      "audit_status": "metadata-only",
+      "audit_status": "source-inventory-only",
       "source_archive_status": "snapshotted",
       "source_archived_file_count": 1,
       "source_archived_paths": [
@@ -1307,7 +1307,7 @@
       "size_kb": 15,
       "archived": false,
       "url": "https://github.com/razzaqinspires/project-lazarus",
-      "audit_status": "metadata-only",
+      "audit_status": "source-reviewed-no-readme",
       "source_archive_status": "snapshotted",
       "source_archived_file_count": 1,
       "source_archived_paths": [
@@ -1448,7 +1448,7 @@
       "size_kb": 149,
       "archived": false,
       "url": "https://github.com/razzaqinspires/rise-crystal-WhatsApp-bot-made-by-Arifi-Razzaq-",
-      "audit_status": "metadata-only",
+      "audit_status": "source-reviewed-no-readme",
       "source_archive_status": "snapshotted",
       "source_archived_file_count": 3,
       "source_archived_paths": [
@@ -1509,7 +1509,7 @@
       "size_kb": 200,
       "archived": false,
       "url": "https://github.com/razzaqinspires/RPG-War-Game-on-WhatsApp-Bot",
-      "audit_status": "metadata-only",
+      "audit_status": "source-reviewed-no-readme",
       "source_archive_status": "snapshotted",
       "source_archived_file_count": 3,
       "source_archived_paths": [
@@ -1532,7 +1532,7 @@
       "size_kb": 0,
       "archived": false,
       "url": "https://github.com/razzaqinspires/rv-owner-control-bundle",
-      "audit_status": "metadata-only",
+      "audit_status": "empty-or-no-files",
       "source_archive_status": "empty-repository",
       "source_archived_file_count": 0,
       "source_archived_paths": [],
@@ -1550,7 +1550,7 @@
       "size_kb": 47,
       "archived": false,
       "url": "https://github.com/razzaqinspires/seca-aegis",
-      "audit_status": "metadata-only",
+      "audit_status": "source-reviewed-no-readme",
       "source_archive_status": "snapshotted",
       "source_archived_file_count": 2,
       "source_archived_paths": [
@@ -1661,7 +1661,7 @@
       "size_kb": 11,
       "archived": false,
       "url": "https://github.com/razzaqinspires/spirit-bot",
-      "audit_status": "metadata-only",
+      "audit_status": "source-reviewed-no-readme",
       "source_archive_status": "snapshotted",
       "source_archived_file_count": 3,
       "source_archived_paths": [
@@ -1684,7 +1684,7 @@
       "size_kb": 53,
       "archived": false,
       "url": "https://github.com/razzaqinspires/sports-WhatsApp-bot-",
-      "audit_status": "metadata-only",
+      "audit_status": "source-reviewed-no-readme",
       "source_archive_status": "snapshotted",
       "source_archived_file_count": 3,
       "source_archived_paths": [
@@ -1707,7 +1707,7 @@
       "size_kb": 17256,
       "archived": false,
       "url": "https://github.com/razzaqinspires/Synaptic-Business-Beckend-Multi-Dimensional",
-      "audit_status": "metadata-only",
+      "audit_status": "source-reviewed-no-readme",
       "source_archive_status": "snapshotted",
       "source_archived_file_count": 4,
       "source_archived_paths": [
@@ -1771,7 +1771,7 @@
       "size_kb": 1776,
       "archived": false,
       "url": "https://github.com/razzaqinspires/Traine-Management-in-WhatsApp-bots",
-      "audit_status": "metadata-only",
+      "audit_status": "source-reviewed-no-readme",
       "source_archive_status": "snapshotted",
       "source_archived_file_count": 2,
       "source_archived_paths": [
@@ -2186,7 +2186,7 @@
       "size_kb": 71,
       "archived": false,
       "url": "https://github.com/razzaqinspires/xarvionex-official-web",
-      "audit_status": "metadata-only",
+      "audit_status": "source-reviewed-no-readme",
       "source_archive_status": "snapshotted",
       "source_archived_file_count": 2,
       "source_archived_paths": [
@@ -2208,7 +2208,7 @@
       "size_kb": 5835,
       "archived": false,
       "url": "https://github.com/razzaqinspires/yoru-anime",
-      "audit_status": "metadata-only",
+      "audit_status": "source-reviewed-no-readme",
       "source_archive_status": "snapshotted",
       "source_archived_file_count": 1,
       "source_archived_paths": [
