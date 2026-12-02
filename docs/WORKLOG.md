@@ -187,3 +187,18 @@ The original Library supported downloadable releases, detail pages, engagement a
 - Private repository bodies are not included. `axiom-lm`, `cuankita-market`, and `rise-crystals` remain metadata-only/private-exclusion records; the stale Axiom provenance row was removed after verifying the archived path no longer exists.
 
 **Verification boundary:** GitHub source fetching, archiving and register updates were performed through the connected repository tools. No complete local lint/typecheck/Next.js build, browser test, external service test or production deployment was completed. The latest Vercel Production build still stops at the required missing `DATABASE_URL` check; no credential was added or exposed.
+
+
+## 2026-12-02 — v0.10.0 GitHub inventory refresh and reproducible export
+
+**Scope:** Continue the repository archive update, reconcile the live GitHub inventory, expose project dossiers as Markdown, and provide a repeatable export workflow.
+
+**Changes committed:**
+
+- Added `scripts/sync-github-repositories.mjs` and `npm run github:sync`. The script reads the authenticated GitHub repository inventory, preserves manual dossier/source-audit fields, marks missing upstream entries as historical, and generates a Markdown catalogue.
+- Added optional `--with-readmes` fetching for public repositories. It records upstream Git blob SHA and local SHA-256, skips oversized/non-text content and credential-like strings, and never fetches private source.
+- Refreshed `data/github/repositories.json`: 100 repositories in the current GitHub listing and one historical record retained from the previous inventory. Updated dossier coverage accordingly.
+- Updated `/next` to label historical entries separately and to display language/last-updated metadata when available. Dossiers remain on the internal `/next` route without opening GitHub View or a new tab.
+- Updated README, repository register and source audit notes to v0.10.0. Added a reproducible source-export workflow; generated ZIP excludes `.git`, dependency/build caches, old ZIPs, and private environment files.
+
+**Verification status:** GitHub listing and repository files were fetched through the connected GitHub integration. This commit does not claim that local `npm install`, lint, typecheck, full Next.js build, browser QA, production deployment, or live database checks were executed. The repository source archive continues to exclude private repository bodies and secrets.
