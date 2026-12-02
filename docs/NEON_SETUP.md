@@ -1,4 +1,6 @@
-# Neon infrastructure — Arifi Razzaq Library
+# Legacy Neon infrastructure notes — Arifi Razzaq Library
+
+> **Archived:** Supabase PostgreSQL became the active database provider on 2026-12-02. This file is retained only as historical project provenance. Do not run the Neon provisioning commands below for the current Library deployment.
 
 **Last recorded:** 2026-11-14  
 **State:** Project details recorded; CLI authentication, service provisioning, runtime wiring, and end-to-end validation remain pending.
