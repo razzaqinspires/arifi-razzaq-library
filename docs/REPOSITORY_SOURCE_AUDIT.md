@@ -510,14 +510,15 @@ The four latter repositories' complete README and package-manifest text are reta
 
 ## Consolidated coverage snapshot — v0.9.0 (2026-12-02)
 
-- Repository metadata inventory: **101** repositories.
-- Structured dossier records in `data/github/repository-dossiers.json`: **101**.
-- README snapshot status in `data/github/repositories.json`: **74 archived**.
-- Manifest `audit_status` distribution: **75 readme-reviewed**, **5 source-reviewed-no-readme**, and **21 metadata-only**.
-- Dossier review labels: **47** explicitly `readme-reviewed`, **39** unspecified, **5** `empty-or-no-files`, **7** `source-reviewed-no-readme`, and **3** `source-inventory-only`. Unspecified and inventory-only records are not full source audits.
-- The archive collector's separate `source_coverage` aggregate reports **97** source-snapshotted repositories (75 README-reviewed and 22 without README), **4** empty repositories, and **141** file entries across **12** source bundles. This aggregate is a separate collection-stage counter; per-file source paths and blob IDs in the provenance inventory remain the authoritative snapshot index.
-- Additional selected source snapshots cover the VYRO Instagram Publisher, Publishing Scheduler, Script Intake and Video Render Engine; Ocha Lidya WhatsApp Bot; Claude AI Connector Skill; AION; Lyra-LLM; and Sentience Engine.
-- The expanded archive includes selected Python/JavaScript/shell scripts, Node/Python APIs and CLIs, tests, sample manifests, timeline schemas, integration contracts, and release/security documentation. Exact paths and Git blob SHAs are listed in `archive/github-source/PROVENANCE.md` and dossier `source_refs` where available.
-- Private repositories (`axiom-lm`, `cuankita-market`, `rise-crystals`) are excluded from public source mirroring. Their metadata can remain indexed.
+- Repository inventory: **101** repositories.
+- Structured dossier records: **101**.
+- Public README snapshots marked archived: **74**.
+- Manifest evidence classes: **74** README-backed, **16** source-reviewed without README, **4** source-inventory-only, **4** empty repositories, and **3** metadata-only.
+- Dossier review/evidence labels: **74** `readme-reviewed`, **16** `source-reviewed-no-readme`, **4** `source-inventory-only`, **4** `empty-or-no-files`, and **3** `metadata-only`.
+- Public archive source coverage: **94** repositories snapshotted (**74** README-backed and **20** without README), **4** empty repositories, and **3** private repositories excluded from source mirroring. The provenance record also identifies one private README that was reviewed but deliberately not mirrored.
+- The archive collector reports **119** file entries across **9** source bundles. The bundles and consolidated provenance inventory list source repository, branch, path, blob SHA-1 and archive path.
+- Additional selected source snapshots cover VYRO's Publisher, Scheduler, Script Intake and Video Render Engine; Ocha Lidya WhatsApp Bot; Claude AI Connector Skill; AION; Lyra-LLM; and Sentience Engine.
+- Snapshot contents include selected Python/JavaScript/shell scripts, Node/Python APIs and CLIs, tests, examples, timeline schemas, integration contracts and release/security documentation.
+- Private repositories (`axiom-lm`, `cuankita-market`, `rise-crystals`) are not mirrored as source into this public Library. Axiom's earlier stale provenance inventory row was removed after confirming its README snapshot no longer exists.
 - README/source snapshots do not establish dependency resolution, correctness, production deployment, security posture, or actual operation of integrations.
 - The Library build remains gated by the required PostgreSQL environment. Do not bypass `DATABASE_URL` validation to produce a misleading deployment.
