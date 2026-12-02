@@ -2,16 +2,20 @@
 
 **Generated:** 2026-12-02  
 **Owner:** `razzaqinspires`  
-**Repositories indexed:** 101
+**Current repositories:** 100  
+**Historical records retained:** 1  
+**Total archive records:** 101
 
 ## Coverage
 
-- All 101 indexed repositories are indexed in `data/github/repositories.json`.
-- 20 repositories have README-level review in the current source audit; the remainder are marked metadata-only.
+- 100 repositories are present in the latest authenticated GitHub listing. One previously indexed repository (`indonesian-voice-studio`) is retained as a historical record because it is absent from the current listing.
+- 74 README snapshots and 94 public source snapshots are retained in the source archive; the detailed audit scope and exceptions are recorded in `docs/REPOSITORY_SOURCE_AUDIT.md`.
 - `/next` reads the local manifest and opens repository dossiers through same-site navigation. It does not send visitors to GitHub View or open a new tab.
 - README review and selected script review are not equivalent to a full code, security, runtime, license, or deployment audit.
 
 ## Repository inventory
+
+The inventory table below is the archived metadata snapshot. The `/next` page distinguishes active entries from historical records. Do not interpret a historical record as proof that the upstream repository remains available.
 
 | Repository | Visibility | Branch | Size (KB) | Audit |
 |---|---|---|---:|---|
