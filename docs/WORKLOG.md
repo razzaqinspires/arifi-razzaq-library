@@ -127,3 +127,11 @@ The original Library supported downloadable releases, detail pages, engagement a
 
 
 **Production deployment follow-up (2026-12-02):** GitHub push triggered Vercel Production build for commit `5d7a741`. The build reached the project build script and stopped because `DATABASE_URL` is absent from the Vercel project environment. The environment-variable listing returned no configured project variables. This is an infrastructure configuration blocker, not evidence of a source compilation error. The database guard was intentionally not bypassed. Configure the pooled Neon/PostgreSQL URL directly in Vercel Project Settings → Environment Variables for Production (and Preview if needed), then redeploy. Do not paste the credential into chat or commit it.
+
+
+## 2026-12-02 — Repository dossier reconciliation
+
+- Reconciled manifest and dossier records with README snapshots already present under `archive/github-source/`.
+- Current source-index state: 48 dossiers in the Library index, with 28 additions beyond the original 20 selected dossiers.
+- Manifest status was updated to reflect repositories with reviewed README evidence; metadata-only records remain explicitly marked for repositories without a dossier.
+- Audit register now includes the added source summaries, fetched-file lists, and verification boundaries.
