@@ -71,7 +71,7 @@ export function CommunityMediaUploader({ postSlug, existingCount, onUploaded }: 
           }}
         />
       </label>
-      <small>JPG, PNG, WebP, GIF, MP4, WebM, MOV · maksimal 3 MB per file · maksimal 6 media per post. File akan menjadi publik.</small>
+      <small>{existingCount} media sudah terlampir. JPG, PNG, WebP, GIF, MP4, WebM, MOV · maksimal 3 MB per file · maksimal 6 media per post. File akan menjadi publik.</small>
       {files.length > 0 && <small>{files.length} file dipilih: {files.map((file) => file.name).join(", ")}</small>}
       <div className="form-actions">
         <button className="button-secondary" type="button" disabled={!files.length || uploading} onClick={uploadFiles}>
