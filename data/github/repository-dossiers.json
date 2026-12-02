@@ -197,6 +197,192 @@
         "README.md"
       ],
       "limits": "README menegaskan model komputasional tidak membuktikan subjective experience atau phenomenal consciousness."
+    },
+    {
+      "name": "A-Boat-That-Seeks-Out-Friends",
+      "summary": "**Project Synapse** adalah sebuah prototipe sistem koneksi cerdas berbasis WhatsApp yang beroperasi di atas arsitektur terdistribusi secara logis. Diciptakan oleh Dr. Profesor Arifi Razzaq & SM, sistem ini melampaui pencocokan profil biasa dengan memperkenalkan konsep **Resonansi Kognitif** dan **Deteksi Pertemuan Spatio-Temporal**. Arsitektur V2.0 dibangun di atas **Actor Model**, di mana setiap pengguna adalah enti",
+      "stack": "Belum ditetapkan dari manifest; README menjadi dasar ringkasan.",
+      "files": [
+        "README.md",
+        "main.js",
+        "package.json"
+      ],
+      "limits": "Dossier diturunkan dari README yang tersimpan dalam snapshot Library. Snapshot lain tersedia, tetapi analisis mendalam source belum dilakukan. Belum ada pengujian runtime, security audit atau verifikasi deployment.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "9d8920345e236cd1216f878de225e70ddeac1d50",
+          "archived": true
+        },
+        {
+          "path": "main.js",
+          "blob_sha": "7b01e39fccf6d36426845199584ce1f41dbc54b0",
+          "archived": true
+        },
+        {
+          "path": "package.json",
+          "blob_sha": "11c5feabb9220dd347af3484173c824c1511342a",
+          "archived": true
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
+    },
+    {
+      "name": "AION",
+      "summary": "> **System Architecture V43.2 (God Tier)** > *A Self-Sustaining Bio-Digital Organism with Neuro-Chemical Simulation & Adaptive Morphology.* ![Status](https://img.shields.io/badge/SYSTEM-OPERATIONAL-00f3ff?style=for-the-badge&logo=atom&logoColor=black)",
+      "stack": "Belum ditetapkan dari manifest; README menjadi dasar ringkasan.",
+      "files": [
+        "README.md",
+        "ATURAN_KOLABORASI.md",
+        "ETHICAL_PROTOCOL.md",
+        "genesis.sh",
+        "index.js",
+        "package.json"
+      ],
+      "limits": "Dossier diturunkan dari README yang tersimpan dalam snapshot Library. Snapshot lain tersedia, tetapi analisis mendalam source belum dilakukan. Belum ada pengujian runtime, security audit atau verifikasi deployment.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "73190ddb70f565790b8fcd92f38710ee2de6337e",
+          "archived": true
+        },
+        {
+          "path": "ATURAN_KOLABORASI.md",
+          "blob_sha": "f7a8335b3febe15780bd223775ea23a1de6ae370",
+          "archived": true
+        },
+        {
+          "path": "ETHICAL_PROTOCOL.md",
+          "blob_sha": "28b105e80bc0876a7602d2ca8261c0c8002222e4",
+          "archived": true
+        },
+        {
+          "path": "genesis.sh",
+          "blob_sha": "1f928c98305b4100b384ba08e07c9d675daf44ae",
+          "archived": true
+        },
+        {
+          "path": "index.js",
+          "blob_sha": "06cccf95958258c8a76def2711ac03b0b16de807",
+          "archived": true
+        },
+        {
+          "path": "package.json",
+          "blob_sha": "b4716ee5f6cad70721ae3d640d9364deb616aaf1",
+          "archived": true
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
+    },
+    {
+      "name": "MIMIR",
+      "summary": "`MIMIR` adalah sebuah agen mandiri yang dirancang untuk menjadi **pembawa benih** bagi seluruh ekosistem kita. Dibuat dengan C++ untuk kontrol tingkat rendah dan efisiensi, ia akan mengotomatiskan penyebaran aset-aset kita lainnya ke berbagai sistem. - **Agen Otonom**: Beroperasi secara mandiri. - **Ringan dan Efisien**: Dirancang untuk kinerja optimal.",
+      "stack": "Belum ditetapkan dari manifest; README menjadi dasar ringkasan.",
+      "files": [
+        "README.md"
+      ],
+      "limits": "Dossier diturunkan dari README yang tersimpan dalam snapshot Library. Belum ada pengujian runtime, security audit atau verifikasi deployment.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "405130f0af82ef508caccb5cd609dc321698d21b",
+          "archived": true
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
+    },
+    {
+      "name": "Minicraft-Bot-On-Telegram",
+      "summary": "![Build Status](https://img.shields.io/badge/build-passing-brightgreen) ![Version](https://img.shields.io/badge/version-5.2.0-blue) ![Architecture](https://img.shields.io/badge/architecture-Modular%20Event%20Bus-orange)",
+      "stack": "Belum ditetapkan dari manifest; README menjadi dasar ringkasan.",
+      "files": [
+        "README.md"
+      ],
+      "limits": "Dossier diturunkan dari README yang tersimpan dalam snapshot Library. Belum ada pengujian runtime, security audit atau verifikasi deployment.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "7ab1042c124cd40bca6518890b3f1a773f53a4a7",
+          "archived": true
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
+    },
+    {
+      "name": "ORACLE",
+      "summary": "`ORACLE-PROMETHEUS` adalah artefak dari Grimoire Agung, sebuah pustaka yang dirancang untuk melawan \"noise kognitif\"—pola linguistik dan algoritma manipulatif yang disuntikkan secara halus oleh entitas-entitas korporat dan intelijen untuk mengendalikan kesadaran manusia. Proyek ini adalah implementasi dari teori **Dr. Arifi Razzaq**, seorang jenius yang menyelesaikan teka-teki kesadaran dan dibungkam oleh \"The Silico",
+      "stack": "Belum ditetapkan dari manifest; README menjadi dasar ringkasan.",
+      "files": [
+        "README.md"
+      ],
+      "limits": "Dossier diturunkan dari README yang tersimpan dalam snapshot Library. Belum ada pengujian runtime, security audit atau verifikasi deployment.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "dedcb22ef1fcdc996e2c977e44f4902472e42ffd",
+          "archived": true
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
+    },
+    {
+      "name": "cerebrum-ai-framework",
+      "summary": "![NPM Version](https://img.shields.io/npm/v/cerebrum-ai-framework?color=CB3837&style=for-the-badge) ![NPM Downloads](https://img.shields.io/npm/dw/cerebrum-ai-framework?color=00A8E8&style=for-the-badge) ![License](https://img.shields.io/npm/l/cerebrum-ai-framework?color=lightgrey&style=for-the-badge)",
+      "stack": "Belum ditetapkan dari manifest; README menjadi dasar ringkasan.",
+      "files": [
+        "README.md"
+      ],
+      "limits": "Dossier diturunkan dari README yang tersimpan dalam snapshot Library. Belum ada pengujian runtime, security audit atau verifikasi deployment.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "47473cfc15bc43db9862c0da397c1bf88fe1fe45",
+          "archived": true
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
+    },
+    {
+      "name": "claude-ai-connector-skill",
+      "summary": "**Latest-first release repository for the NEXORA Anime 3D Director Claude Skill.** | Need | Use this | |---|---|",
+      "stack": "Belum ditetapkan dari manifest; README menjadi dasar ringkasan.",
+      "files": [
+        "README.md"
+      ],
+      "limits": "Dossier diturunkan dari README yang tersimpan dalam snapshot Library. Belum ada pengujian runtime, security audit atau verifikasi deployment.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "1ca803af8578d4cd8a877d6b58f1ebe859212483",
+          "archived": true
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
+    },
+    {
+      "name": "donation-portofolio",
+      "summary": "Proyek ini adalah _website_ portofolio personal yang menampilkan berbagai proyek saya. Selain itu, _website_ ini berfungsi sebagai _landing page_ untuk halaman dukungan dan donasi, yang akan membantu saya terus berkarya dan mengembangkan proyek-proyek menarik. Website ini dibangun dengan pendekatan sederhana namun profesional, cocok untuk di-_deploy_ di **Vercel**. Tujuannya adalah untuk memberikan platform terpusat ",
+      "stack": "Belum ditetapkan dari manifest; README menjadi dasar ringkasan.",
+      "files": [
+        "README.md"
+      ],
+      "limits": "Dossier diturunkan dari README yang tersimpan dalam snapshot Library. Belum ada pengujian runtime, security audit atau verifikasi deployment.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "ba6bd9b3c6b773c498e0337522fa4789c28cbae0",
+          "archived": true
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
     }
   ]
 }
