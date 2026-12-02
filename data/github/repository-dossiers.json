@@ -764,6 +764,71 @@
       ],
       "review_status": "readme-reviewed",
       "readme_present": true
+    },
+    {
+      "name": "arifi-01-protocol-runner",
+      "summary": "Implementasi lokal dari PROTOKOL FONDASI: MATRIKS KETERIKATAN Arifi-01",
+      "stack": "Manifest belum diperiksa; ringkasan bersumber dari README.",
+      "files": [
+        "README.md"
+      ],
+      "limits": "README diambil langsung dari branch default. Belum dilakukan source-script review, runtime test, security audit, atau verifikasi deployment.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "cce524e91959e7c5d029d87ab97802cfc5970122",
+          "archived": false
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
+    },
+    {
+      "name": "baileys-consciousness-bot",
+      "summary": "Bot WhatsApp modular berbasis @whiskeysockets/baileys v7 (ESM). - Multi-prefix: ! . # / ? - Plugin loader + hot-reload (chokidar) — tulis plugin, langsung aktif.",
+      "stack": "Manifest belum diperiksa; ringkasan bersumber dari README.",
+      "files": [
+        "README.md"
+      ],
+      "limits": "README diambil langsung dari branch default. Belum dilakukan source-script review, runtime test, security audit, atau verifikasi deployment.",
+      "source_refs": [
+        {
+          "path": "README.md",
+          "blob_sha": "4da8c66c3a74ffcf27fcaf06035e75d97a1109cd",
+          "archived": false
+        }
+      ],
+      "review_status": "readme-reviewed",
+      "readme_present": true
+    },
+    {
+      "name": "aion-config",
+      "summary": "Repository tree kosong pada pemeriksaan recursive tree; tidak ditemukan file README atau source.",
+      "stack": "Tidak ada manifest atau source file pada tree yang diperiksa.",
+      "files": [],
+      "limits": "Tree kosong ketika diperiksa; status dapat berubah jika file ditambahkan kemudian.",
+      "source_refs": [],
+      "review_status": "empty-or-no-files",
+      "tree_truncated": false,
+      "readme_present": false
+    },
+    {
+      "name": "arcones-bot",
+      "summary": "Bot WhatsApp Arcones (ESM Version)",
+      "stack": "arcones-bot; ES modules; @hapi/boom; @whiskeysockets/baileys; pino; qrcode-terminal; pino-pretty",
+      "files": [
+        "package.json"
+      ],
+      "limits": "README.md tidak ditemukan di root. Source dan script belum diaudit; package.json hanya membuktikan metadata dan deklarasi dependency.",
+      "source_refs": [
+        {
+          "path": "package.json",
+          "blob_sha": "00b6e3128a72eecf2f295d484b5cca8423c3e49b",
+          "archived": false
+        }
+      ],
+      "review_status": "source-reviewed-no-readme",
+      "readme_present": false
     }
   ]
 }
