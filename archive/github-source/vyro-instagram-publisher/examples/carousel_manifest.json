@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "content_id": "vyro-demo-carousel-001",
+  "title": "VYRO carousel example",
+  "media_type": "CAROUSEL",
+  "caption": "Contoh carousel campuran gambar dan video.",
+  "items": [
+    {"kind": "IMAGE", "url": "https://cdn.example.com/slide-01.jpg", "alt_text": "Cover carousel VYRO"},
+    {"kind": "IMAGE", "url": "https://cdn.example.com/slide-02.jpg", "alt_text": "Detail layanan VYRO"},
+    {"kind": "VIDEO", "url": "https://cdn.example.com/slide-03.mp4"}
+  ],
+  "review": {"approved": false, "rights_confirmed": false, "disclosure_reviewed": false}
+}
