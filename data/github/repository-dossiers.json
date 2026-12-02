@@ -1,6 +1,6 @@
 {
   "generated_at": "2026-12-02",
-  "source_basis": "Fetched README.md and selected manifests, documentation, entrypoints and scripts from GitHub. Source bundle contents and upstream blob SHAs are retained under archive/github-source/. See docs/REPOSITORY_SOURCE_AUDIT.md for scope and caveats.",
+  "source_basis": "Dossiers are derived from fetched README files and selected manifests, documentation, entrypoints and scripts. Source bundle contents and upstream Git blob SHAs are retained under archive/github-source/. README review is not a full runtime, security, license or deployment audit.",
   "dossiers": [
     {
       "name": "arifi-razzaq-library",
@@ -1394,6 +1394,48 @@
       "review_status": "empty-or-no-files",
       "tree_truncated": false,
       "readme_present": false
+    },
+    {
+      "name": "seca-aegis-final",
+      "summary": "AEGIS v3.1: prototipe sistem kecerdasan grup digital dengan komponen Overmind, Gateway, Processor, dan Redis sebagai jalur koordinasi.",
+      "stack": "Node.js; WhatsApp/Baileys ecosystem; Redis (sesuai README dan package manifest)",
+      "files": [
+        "README.md",
+        "package.json"
+      ],
+      "limits": "Dokumentasi menjelaskan rancangan cluster/self-healing; status operasional, keamanan worker, dan ketahanan produksi belum dibuktikan oleh README atau snapshot terbatas."
+    },
+    {
+      "name": "sentience-engine",
+      "summary": "Framework arsitektur kognitif untuk membangun persona AI persisten dan emotionally-aware di aplikasi Node.js.",
+      "stack": "Node.js; JavaScript/ESM; package dependencies dicatat pada package.json",
+      "files": [
+        "README.md",
+        "package.json",
+        "src/index.js"
+      ],
+      "limits": "Istilah sentience dan emotional awareness adalah klaim/tujuan produk; snapshot kode tidak membuktikan pengalaman subjektif atau kesadaran fenomenal."
+    },
+    {
+      "name": "vrzaq-protocol-core",
+      "summary": "Core framework Project Chimera/Nemesis Protocol yang mendokumentasikan arsitektur modular AI dan ide kompilasi/obfuscation kognitif.",
+      "stack": "Node.js; TypeScript; modul protokol",
+      "files": [
+        "README.md",
+        "package.json",
+        "src/index.ts"
+      ],
+      "limits": "Klaim Quantum-Cognitive Compilation, obfuscation, dan keamanan tingkat lanjut belum diverifikasi melalui audit kriptografi, benchmark, atau pengujian ancaman."
+    },
+    {
+      "name": "zenith-anime",
+      "summary": "Platform katalog/streaming anime dengan pembatasan akses video berbasis kunci, XP gamification, dan multi-server failover.",
+      "stack": "Node.js; JavaScript; Firebase disebut dalam panduan instalasi README",
+      "files": [
+        "README.md",
+        "package.json"
+      ],
+      "limits": "README bukan bukti lisensi konten, integrasi Firebase aktif, atau failover produksi; hak distribusi konten dan pengamanan kredensial harus divalidasi sebelum publikasi."
     }
   ]
 }
