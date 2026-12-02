@@ -82,7 +82,8 @@ export function PostDetailView({ slug }: { slug: string }) {
         {post.mediaUrls?.length > 0 && (
           <section className="post-media-grid" aria-label="Media post">
             {post.mediaUrls.map((url, index) => {
-              const video = /\\.(mp4|webm|mov)(?:$|\\?)/i.test(url);
+              const cleanUrl = url.toLowerCase().split("?")[0];
+              const video = [".mp4", ".webm", ".mov"].some((extension) => cleanUrl.endsWith(extension));
               return video ? (
                 <video key={url} className="post-media-video" controls preload="metadata" playsInline>
                   <source src={url} />
