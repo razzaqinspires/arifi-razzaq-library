@@ -175,3 +175,15 @@ The original Library supported downloadable releases, detail pages, engagement a
 - Refined /next to show source snapshot state separately from README review, private-source exclusion, empty repository state, and metadata-only entries. Detail navigation remains the same-site /next?repo=... route; no GitHub View link or new tab was added.
 
 **Verification boundary:** repository trees and source files were fetched through the connected GitHub integration; archive writes and manifest updates returned commit IDs. No local dependency-backed lint/typecheck/build, live integration tests, browser QA, or production deployment was performed. Vercel still requires the pooled PostgreSQL DATABASE_URL. Batches 11–13 are public-source exclusion records; their original earlier versions may remain in Git commit history. No force-push/history rewrite was performed.
+
+
+## 2026-12-02 — v0.9.0 final source archive reconciliation
+
+- The current GitHub inventory contains 101 repositories and 101 dossier records.
+- Public archive evidence classes: 74 README-backed repositories, 16 source-reviewed repositories without README, 4 source-inventory-only, 4 empty, and 3 metadata-only.
+- Public source archive coverage: 94 repositories snapshotted (74 README-backed and 20 without README), 4 empty repositories, and 3 private repositories excluded from source mirroring.
+- The archive collector reports 119 file entries across 9 source bundles. Source bundles and the consolidated provenance inventory retain upstream blob SHA-1 identifiers and original repository paths.
+- The internal `/next` index uses same-site `/next?repo=...` navigation and displays per-repository archive status and paths. It does not link out to GitHub View or open dossier details in a new tab.
+- Private repository bodies are not included. `axiom-lm`, `cuankita-market`, and `rise-crystals` remain metadata-only/private-exclusion records; the stale Axiom provenance row was removed after verifying the archived path no longer exists.
+
+**Verification boundary:** GitHub source fetching, archiving and register updates were performed through the connected repository tools. No complete local lint/typecheck/Next.js build, browser test, external service test or production deployment was completed. The latest Vercel Production build still stops at the required missing `DATABASE_URL` check; no credential was added or exposed.
