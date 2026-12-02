@@ -3,7 +3,7 @@
   "owner": "razzaqinspires",
   "source": "GitHub connected account repository listing",
   "total_repositories": 101,
-  "coverage_note": "101 repository metadata records. 44 repositories have README-based dossiers and archived README snapshots. Selected project scripts/manifests exist for a smaller subset and are listed in the dossier/provenance. Remaining 57 are metadata-only or require separate source inspection.",
+  "coverage_note": "101 repository metadata records; 64 dossiers indexed, 37 README reviewed, 3 source-reviewed without README or empty, 61 metadata-only. Source review is not a full code/security/runtime audit.",
   "repositories": [
     {
       "id": "1135515081",
@@ -38,7 +38,7 @@
       "size_kb": 0,
       "archived": false,
       "url": "https://github.com/razzaqinspires/aion-config",
-      "audit_status": "metadata-only"
+      "audit_status": "empty-or-no-files"
     },
     {
       "id": "1127311514",
@@ -49,7 +49,7 @@
       "size_kb": 81,
       "archived": false,
       "url": "https://github.com/razzaqinspires/aion-landing",
-      "audit_status": "readme-reviewed",
+      "audit_status": "metadata-only",
       "source_files_reviewed": true
     },
     {
@@ -61,7 +61,7 @@
       "size_kb": 17,
       "archived": false,
       "url": "https://github.com/razzaqinspires/aion-native-core",
-      "audit_status": "readme-reviewed",
+      "audit_status": "metadata-only",
       "source_files_reviewed": true
     },
     {
@@ -73,7 +73,7 @@
       "size_kb": 101,
       "archived": false,
       "url": "https://github.com/razzaqinspires/aisyah-nexora-android",
-      "audit_status": "readme-reviewed"
+      "audit_status": "metadata-only"
     },
     {
       "id": "1085678938",
@@ -84,7 +84,7 @@
       "size_kb": 30,
       "archived": false,
       "url": "https://github.com/razzaqinspires/alma-ai",
-      "audit_status": "readme-reviewed",
+      "audit_status": "metadata-only",
       "source_files_reviewed": true
     },
     {
@@ -96,7 +96,7 @@
       "size_kb": 20,
       "archived": false,
       "url": "https://github.com/razzaqinspires/animaxp",
-      "audit_status": "readme-reviewed",
+      "audit_status": "metadata-only",
       "source_files_reviewed": true
     },
     {
@@ -108,7 +108,7 @@
       "size_kb": 161,
       "archived": false,
       "url": "https://github.com/razzaqinspires/aniverse-pro",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1090348121",
@@ -119,7 +119,7 @@
       "size_kb": 5780,
       "archived": false,
       "url": "https://github.com/razzaqinspires/arcones-bot",
-      "audit_status": "metadata-only"
+      "audit_status": "source-reviewed-no-readme"
     },
     {
       "id": "1045591271",
@@ -130,7 +130,7 @@
       "size_kb": 1,
       "archived": false,
       "url": "https://github.com/razzaqinspires/ARGUS",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1045642226",
@@ -141,7 +141,7 @@
       "size_kb": 3,
       "archived": false,
       "url": "https://github.com/razzaqinspires/ARGUS-v2",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1054066171",
@@ -152,7 +152,7 @@
       "size_kb": 13,
       "archived": false,
       "url": "https://github.com/razzaqinspires/arifi-01-protocol-runner",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1449931126",
@@ -163,7 +163,7 @@
       "size_kb": 5479,
       "archived": false,
       "url": "https://github.com/razzaqinspires/arifi-razzaq-library",
-      "audit_status": "readme-reviewed"
+      "audit_status": "metadata-only"
     },
     {
       "id": "1469522426",
@@ -174,7 +174,7 @@
       "size_kb": 49,
       "archived": false,
       "url": "https://github.com/razzaqinspires/artificial-consciousness-component",
-      "audit_status": "readme-reviewed"
+      "audit_status": "metadata-only"
     },
     {
       "id": "1331541671",
@@ -185,7 +185,7 @@
       "size_kb": 10,
       "archived": false,
       "url": "https://github.com/razzaqinspires/arzzq-picks",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1334203984",
@@ -196,7 +196,7 @@
       "size_kb": 5,
       "archived": false,
       "url": "https://github.com/razzaqinspires/arzzq-picks-admin",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1135601171",
@@ -207,7 +207,7 @@
       "size_kb": 53,
       "archived": false,
       "url": "https://github.com/razzaqinspires/Axiom-AI-in-the-Boat",
-      "audit_status": "metadata-only"
+      "audit_status": "source-reviewed-no-readme"
     },
     {
       "id": "1476378080",
@@ -218,7 +218,7 @@
       "size_kb": 16,
       "archived": false,
       "url": "https://github.com/razzaqinspires/axiom-lm",
-      "audit_status": "readme-reviewed"
+      "audit_status": "metadata-only"
     },
     {
       "id": "1439994083",
@@ -229,7 +229,7 @@
       "size_kb": 20,
       "archived": false,
       "url": "https://github.com/razzaqinspires/baileys-consciousness-bot",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1151929252",
@@ -240,7 +240,7 @@
       "size_kb": 78,
       "archived": false,
       "url": "https://github.com/razzaqinspires/bengkel-backend-api",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1300506035",
@@ -295,7 +295,7 @@
       "size_kb": 47,
       "archived": false,
       "url": "https://github.com/razzaqinspires/cobamulai-freelance-landing",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1344275716",
@@ -306,7 +306,7 @@
       "size_kb": 13,
       "archived": false,
       "url": "https://github.com/razzaqinspires/courier-route-memory",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1104528241",
@@ -339,7 +339,7 @@
       "size_kb": 1,
       "archived": false,
       "url": "https://github.com/razzaqinspires/ECHO",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1432864093",
@@ -350,7 +350,7 @@
       "size_kb": 17,
       "archived": false,
       "url": "https://github.com/razzaqinspires/egg-calculator",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1045606641",
@@ -361,7 +361,7 @@
       "size_kb": 1,
       "archived": false,
       "url": "https://github.com/razzaqinspires/EIDOLON",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed"
     },
     {
       "id": "1022945755",
@@ -383,7 +383,7 @@
       "size_kb": 7,
       "archived": false,
       "url": "https://github.com/razzaqinspires/github-repo-intelligence",
-      "audit_status": "readme-reviewed"
+      "audit_status": "metadata-only"
     },
     {
       "id": "1457689814",
@@ -394,7 +394,7 @@
       "size_kb": 11,
       "archived": false,
       "url": "https://github.com/razzaqinspires/heru-bali-tour-website",
-      "audit_status": "readme-reviewed"
+      "audit_status": "metadata-only"
     },
     {
       "id": "1045634772",
@@ -405,7 +405,7 @@
       "size_kb": 126512,
       "archived": false,
       "url": "https://github.com/razzaqinspires/HYDRA",
-      "audit_status": "readme-reviewed"
+      "audit_status": "metadata-only"
     },
     {
       "id": "1135588170",
@@ -449,7 +449,7 @@
       "size_kb": 0,
       "archived": false,
       "url": "https://github.com/razzaqinspires/indonesian-voice-studio",
-      "audit_status": "readme-reviewed",
+      "audit_status": "metadata-only",
       "inventory_source": "direct repository lookup"
     },
     {
@@ -494,7 +494,7 @@
       "size_kb": 38602,
       "archived": false,
       "url": "https://github.com/razzaqinspires/metacognitive-nexus",
-      "audit_status": "readme-reviewed"
+      "audit_status": "metadata-only"
     },
     {
       "id": "1152767307",
@@ -582,7 +582,7 @@
       "size_kb": 100,
       "archived": false,
       "url": "https://github.com/razzaqinspires/nexora-cloud",
-      "audit_status": "readme-reviewed"
+      "audit_status": "metadata-only"
     },
     {
       "id": "1352781650",
@@ -593,7 +593,7 @@
       "size_kb": 8469,
       "archived": false,
       "url": "https://github.com/razzaqinspires/nexora-whatsapp-bot",
-      "audit_status": "readme-reviewed"
+      "audit_status": "metadata-only"
     },
     {
       "id": "1135693560",
@@ -692,7 +692,7 @@
       "size_kb": 9307,
       "archived": false,
       "url": "https://github.com/razzaqinspires/prometheus-wa-bot",
-      "audit_status": "readme-reviewed"
+      "audit_status": "metadata-only"
     },
     {
       "id": "1052683462",
@@ -714,7 +714,7 @@
       "size_kb": 27,
       "archived": false,
       "url": "https://github.com/razzaqinspires/razzaq-adzan-engine",
-      "audit_status": "readme-reviewed"
+      "audit_status": "metadata-only"
     },
     {
       "id": "1065827917",
@@ -736,7 +736,7 @@
       "size_kb": 20,
       "archived": false,
       "url": "https://github.com/razzaqinspires/razzaq-ventures-platform",
-      "audit_status": "readme-reviewed"
+      "audit_status": "metadata-only"
     },
     {
       "id": "1135686478",
@@ -945,7 +945,7 @@
       "size_kb": 25,
       "archived": false,
       "url": "https://github.com/razzaqinspires/vyro-ai-content-engine",
-      "audit_status": "readme-reviewed"
+      "audit_status": "metadata-only"
     },
     {
       "id": "1468606817",
@@ -956,7 +956,7 @@
       "size_kb": 27,
       "archived": false,
       "url": "https://github.com/razzaqinspires/vyro-ai-voice-studio",
-      "audit_status": "readme-reviewed"
+      "audit_status": "metadata-only"
     },
     {
       "id": "1468614885",
@@ -978,7 +978,7 @@
       "size_kb": 9511,
       "archived": false,
       "url": "https://github.com/razzaqinspires/vyro-media-library-site",
-      "audit_status": "readme-reviewed"
+      "audit_status": "metadata-only"
     },
     {
       "id": "1468618237",
@@ -1022,7 +1022,7 @@
       "size_kb": 5,
       "archived": false,
       "url": "https://github.com/razzaqinspires/wa-bot-esm",
-      "audit_status": "readme-reviewed"
+      "audit_status": "metadata-only"
     },
     {
       "id": "1343905584",
@@ -1044,7 +1044,7 @@
       "size_kb": 2680,
       "archived": false,
       "url": "https://github.com/razzaqinspires/whiskay-bot",
-      "audit_status": "readme-reviewed"
+      "audit_status": "metadata-only"
     },
     {
       "id": "1449521938",
@@ -1066,7 +1066,7 @@
       "size_kb": 4792,
       "archived": false,
       "url": "https://github.com/razzaqinspires/whiskay-rpg-companion",
-      "audit_status": "readme-reviewed"
+      "audit_status": "metadata-only"
     },
     {
       "id": "1323645795",
