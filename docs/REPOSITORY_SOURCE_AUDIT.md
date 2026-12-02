@@ -508,11 +508,14 @@ The four latter repositories' complete README and package-manifest text are reta
 - Stack: Belum diperiksa dari manifest; ringkasan bersumber dari README.
 - Limits: README dibaca dari branch default. Belum ada audit script, runtime test, security review atau verifikasi deployment.
 
-## Consolidated coverage snapshot — 2026-12-02
+## Consolidated coverage snapshot — v0.9.0 (2026-12-02)
 
-- Repository inventory: 101.
-- Dossiers in `data/github/repository-dossiers.json`: 66.
-- README-backed dossiers: 63.
-- Source-reviewed without README or empty: 3.
-- Metadata-only: 35.
-- Selected scripts/manifests are present in a smaller subset; README-backed does not mean full code review.
+- Repository metadata inventory: **101** repositories.
+- Structured dossiers in `data/github/repository-dossiers.json`: **81**.
+- README snapshot status in `data/github/repositories.json`: **74 archived**.
+- Manifest states: **74 readme-reviewed**, **24 metadata-only**, **1 empty-or-no-files**, and **2 source-reviewed-no-readme**.
+- Dossier review labels: 47 explicitly `readme-reviewed`, 28 unspecified, 4 `empty-or-no-files`, and 2 `source-reviewed-no-readme`. An unspecified review label is not upgraded to a full source audit.
+- Additional selected source snapshots cover the VYRO Instagram Publisher, Publishing Scheduler, Script Intake and Video Render Engine; Ocha Lidya WhatsApp Bot; Claude AI Connector Skill; AION; Lyra-LLM; and Sentience Engine.
+- The expanded archive includes selected Python/JavaScript/shell scripts, Node/Python APIs and CLIs, tests, sample manifests, timeline schemas, integration contracts, and release/security documentation. Exact paths and Git blob SHAs are retained alongside each dossier's `source_refs` where present.
+- README/source snapshots do not establish dependency resolution, correctness, production deployment, security posture, or actual operation of integrations.
+- The Library build remains gated by the required PostgreSQL environment. Do not bypass `DATABASE_URL` validation to produce a misleading deployment.
