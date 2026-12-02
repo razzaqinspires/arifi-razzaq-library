@@ -31,7 +31,10 @@ The source code deliberately does not contain a GitHub token. The repository mus
 
 ## Upload behavior
 
-The admin uploader in Creator Studio posts to `POST /api/admin/media`.
+The two uploader entry points share one GitHub upload service:
+
+- Creator Studio post editor: `POST /api/admin/media`, protected by the admin session.
+- Member community feed (`/community`): `POST /api/community/media`, protected by the HttpOnly Nexora member session. The route verifies the session against the Library identity endpoint and rejects cross-origin requests.
 
 - Requires the existing authenticated Creator Studio session.
 - Uploads files sequentially to avoid conflicting commits to the same branch.
@@ -39,7 +42,8 @@ The admin uploader in Creator Studio posts to `POST /api/admin/media`.
 - Validates file signature as well as declared MIME type.
 - Maximum 3 MB per file and six media attachments per post.
 - Uses a timestamp and random suffix in each filename to avoid collisions.
-- Returns public URL and metadata; Creator Studio adds the returned URL to the post form.
+- Returns public URL and metadata. Creator Studio adds the returned URL to its `media_urls` post metadata.
+- The member social feed appends the public URL references to the social post text payload; the feed removes those URL-only lines from the displayed text and renders image/video previews. This does not add binary data or a separate media table to Nexora/Supabase.
 - A first uploaded image becomes the default post cover when no cover URL has been set.
 - Post create/update APIs validate that attachment URLs are HTTPS/HTTP and use the `raw.githubusercontent.com` host.
 
@@ -54,7 +58,7 @@ The 3 MB cap leaves margin below the standard 4.5 MB Vercel Functions request/re
 | `GITHUB_MEDIA_TOKEN` | Fine-grained token with Contents read/write on the media repo only | Secret |
 | `DATABASE_URL` | Supabase pooled PostgreSQL URL for text/metadata records | Secret |
 
-The repository and branch environment variables have been added to Vercel for Production, Preview, and Development. The token must be added separately by an owner and must never use the `NEXT_PUBLIC_` prefix.
+The repository and branch environment variables have been added to Vercel for Production, Preview, and Development. The token must be added separately by an owner and must never use the `NEXT_PUBLIC_` prefix. Member-feed uploads additionally require the existing `NEXORA_CLOUD_URL` and `NEXORA_LIBRARY_INTEGRATION_KEY` to validate the signed-in account session.
 
 ## Public data and retention
 
@@ -73,4 +77,4 @@ This implementation intentionally has no background image optimizer, CDN, or aut
 
 ## Current verification boundary
 
-The API, file validation, sequential uploader, post metadata persistence, and post detail rendering are committed to the application repository. Full upload verification requires the dedicated public repository and the `GITHUB_MEDIA_TOKEN` secret to be present, followed by an authenticated test upload and checking the resulting public URL.
+The API, file validation, sequential uploader, Creator Studio post metadata persistence, and both the Creator Studio and member-feed rendering flows are committed to the application repository. Full upload verification requires the dedicated public repository and the `GITHUB_MEDIA_TOKEN` secret to be present, followed by an authenticated test upload and checking the resulting public URL.
