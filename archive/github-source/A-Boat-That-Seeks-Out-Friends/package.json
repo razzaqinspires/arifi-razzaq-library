@@ -1,0 +1,32 @@
+{
+  "name": "project-synapse",
+  "version": "1.0.0",
+  "description": "A WhatsApp bot for cognitive resonance-based matching, developed by Dr. Arifi Razzaq & SM 1.0.",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "start": "node main.js",
+    "format": "prettier --write ."
+  },
+  "author": "Dr. Arifi Razzaq & SM 1.0",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@babel/parser": "^7.28.4",
+    "@babel/traverse": "^7.28.4",
+    "@google/generative-ai": "^0.24.1",
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "^6.7.20",
+    "axios": "^1.7.2",
+    "canvas": "^3.2.0",
+    "chokidar": "^3.6.0",
+    "ngeohash": "^0.6.3",
+    "pino": "^9.1.0",
+    "prettier-plugin-organize-imports": "^4.3.0",
+    "prettier-plugin-tailwindcss": "^0.6.14",
+    "qrcode-terminal": "^0.12.0",
+    "sharp": "^0.34.4"
+  },
+  "devDependencies": {
+    "prettier": "^3.3.2"
+  }
+}
