@@ -1,6 +1,6 @@
 # Arifi Razzaq Library — Projects, Products & Documentation
 
-**Versi: 0.9.0** · Next.js 16 · React 19 · TypeScript · PostgreSQL
+**Versi: 0.10.0** · Next.js 16 · React 19 · TypeScript · PostgreSQL
 
 Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, eksperimen, dan diskusi komunitas. Website ini mengembangkan Creator Library menjadi pusat proyek dan dokumentasi dengan area yang dipisahkan melalui navigasi khusus:
 
@@ -12,9 +12,18 @@ Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, 
 Konten publik tidak dimaksudkan sebagai salinan catatan internal bisnis. Jangan publikasikan modal, data pribadi, kredensial, token, password, konfigurasi privat, atau informasi pihak lain tanpa izin.
 
 
+## Yang berubah pada v0.10.0 — inventory refresh and reproducible sync
+
+- Menyelaraskan inventaris aktif menjadi 100 repository yang dikembalikan oleh koneksi GitHub; satu repository lama tetap disimpan sebagai record historis dan tidak dihitung sebagai repository aktif.
+- Menambahkan `scripts/sync-github-repositories.mjs` untuk mengambil inventaris pemilik melalui GitHub REST API, memperbarui metadata dan status historical, serta menghasilkan katalog Markdown.
+- Menambahkan opsi `--with-readmes` untuk fetch README repository publik, menyimpan Git blob SHA dan SHA-256, serta melewati konten yang tampak mengandung credential. Repository privat tetap metadata-only.
+- Memperjelas status aktif/historis pada halaman internal `/next`, yang tetap menggunakan navigasi satu halaman dan tidak membuka GitHub View atau tab baru.
+- Menambahkan `docs/GITHUB_REPOSITORY_CATALOG.md` sebagai katalog proyek berbasis data manifest dan dossier terverifikasi.
+- Menyediakan workflow export ZIP melalui GitHub Actions; arsip mengecualikan `.git`, dependency, build output, ZIP lama, dan file `.env` selain `.env.example`.
+
 ## Yang berubah pada v0.9.0 — GitHub source archive expansion
 
-- Memperluas register menjadi 101 repositori, dengan 101 dossier terstruktur dan 74 snapshot README yang terdaftar.
+- Memperluas register menjadi 101 record repository saat proses ekspansi awal, dengan 100 repository aktif pada refresh terbaru dan satu record historis; 101 dossier terstruktur dan 74 snapshot README tercatat.
 - Menambahkan snapshot terpilih dari source code, dokumentasi, contoh konfigurasi non-secret, CLI/API, dan tests untuk VYRO Media pipeline, Ocha Lidya WhatsApp Bot, Claude AI Connector Skill, AION, Lyra-LLM, dan Sentience Engine.
 - Menampilkan jumlah dossier, snapshot README, metadata-only, serta provenance file pada halaman internal `/next`. Detail repository tetap dibuka melalui navigasi satu situs; tidak ada tautan GitHub View atau tab baru di halaman dossier.
 - Menjaga source archive berbasis file yang benar-benar di-fetch, mencatat Git blob SHA-1, dan mengecualikan credential, private key, environment secret, sesi, serta data runtime.
@@ -90,6 +99,24 @@ Konten publik tidak dimaksudkan sebagai salinan catatan internal bisnis. Jangan 
 - Lainnya
 
 Kategori post memiliki cakupan yang serupa, dengan tambahan kategori Catatan Harian dan Diskusi Teknologi. Kategori lama tetap dapat diedit untuk menjaga kompatibilitas data existing.
+
+## Sinkronisasi inventaris GitHub
+
+Gunakan GitHub Personal Access Token dengan akses baca repository; simpan sebagai environment variable lokal dan jangan masukkan ke file yang di-commit. Perintah ini mengambil metadata semua repository milik owner yang terautentikasi dan menghasilkan katalog Markdown:
+
+```bash
+export GH_TOKEN="YOUR_GITHUB_TOKEN"
+export GITHUB_OWNER="razzaqinspires"
+npm run github:sync
+```
+
+Untuk fetch README repository publik yang aman menurut pemeriksaan credential sederhana:
+
+```bash
+npm run github:sync -- --with-readmes
+```
+
+Periksa `git diff` sebelum commit. Repository private hanya dicatat sebagai metadata dan source/README-nya tidak disalin.
 
 ## Jalankan lokal
 
