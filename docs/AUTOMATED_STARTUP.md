@@ -5,7 +5,7 @@
 
 ## One command on a local machine
 
-After dependencies are installed and `.env.local` contains a valid Neon pooled `DATABASE_URL` plus the application secrets, run:
+After dependencies are installed and `.env.local` contains a valid Supabase pooled `DATABASE_URL` plus the application secrets, run:
 
 ```bash
 npm install
@@ -46,18 +46,18 @@ If the database connection or schema verification fails, the Vercel build fails 
 
 Set these under Project → Settings → Environment Variables:
 
-- `DATABASE_URL`: Neon pooled PostgreSQL connection URI (host includes `-pooler` where the pooled endpoint is provided).
+- `DATABASE_URL`: Supabase pooled PostgreSQL connection URI (host includes `-pooler` where the pooled endpoint is provided).
 - `ADMIN_PASSWORD`: a long, unique password for Creator Studio.
 - `SESSION_SECRET`: a cryptographically random secret of at least 32 characters.
 - `NEXT_PUBLIC_SITE_URL`: the public Library URL.
 
-Set values separately for Production and Preview. Production must target the Neon production branch. Preview should target a separate Neon branch/database so preview builds cannot migrate production data. Do not copy a local `.env.local` file into Git. Never commit or display the real connection string or secret values.
+Set values separately for Production and Preview. Production must target the Supabase production database. Preview should target a separate separate Supabase project/database so preview builds cannot migrate production data. Do not copy a local `.env.local` file into Git. Never commit or display the real connection string or secret values.
 
 After these one-time settings are present, each Vercel build performs the schema bootstrap automatically before Next.js compilation. Database-backed route handlers then connect lazily at runtime through the Node.js `pg` pool, using one client per warm function instance and the pooled connection URI.
 
-## Important: Neon Console / CLI is not an application startup process
+## Important: Supabase Dashboard is not an application startup process
 
-The Neon Console is the provider's management interface; it is not a database process that should be launched by `npm start` or by each Vercel function. The Neon database is a managed service. `neon init` links the repository to the selected Neon project and can create the `neon.ts` configuration; `neon deploy` provisions the declared infrastructure. Those are owner-authorized infrastructure operations, not per-request or per-start hooks. Authenticate with `neon auth`, run them once from an authorized terminal, review the service plan, and keep the Neon API credentials out of the repository.
+The Supabase is a managed PostgreSQL service. Create and manage the project in the Supabase Dashboard; the application startup does not provision cloud infrastructure. Use the Dashboard Connect panel to obtain the pooled connection URI. Keep database credentials out of the repository.
 
 The Library's app startup only verifies/connects to the existing PostgreSQL service and applies its application schema. It does not provision Neon Auth, AI Gateway, Object Storage, Functions, or Realtime. Those services require separate feature implementation, environment configuration, and end-to-end validation before they can be marked active.
 
@@ -69,12 +69,12 @@ Vercel deploys Next.js using its build and function runtime. It does not keep a 
 - Current bootstrap is repeatable and serializes concurrent bootstrap calls with a PostgreSQL advisory lock.
 - This schema bootstrap is not a substitute for a versioned migration framework for future destructive/structural changes. Add explicit migrations and a tested backup/rollback plan before those changes.
 - A successful build proves build-time DB connection and schema preparation. It does not by itself prove every database-backed API workflow; test `/api/health` and the relevant CRUD flows after deployment.
-- The Neon Console project/branch is recorded in `NEON_SETUP.md`; provisioning remains pending until the owner runs the authenticated CLI workflow and verifies the result.
+- The active Supabase project and schema are recorded in `SUPABASE_SETUP.md`.
 
 ## Official documentation
 
 - Vercel system environment variables (`VERCEL`, `VERCEL_ENV`): <https://vercel.com/docs/environment-variables/system-environment-variables>
 - Vercel build configuration: <https://vercel.com/docs/builds/configure-a-build>
-- Neon and Next.js on Vercel, including pooled connection endpoints: <https://neon.com/docs/get-started-with-neon/vercel>
+- Supabase PostgreSQL connection methods and poolers: <https://supabase.com/docs/guides/database/connecting-to-postgres>
 - Neon CLI `init` lifecycle: <https://neon.com/docs/reference/cli-init>
 - Next.js Node.js deployment scripts: <https://nextjs.org/docs/app/getting-started/deploying>
