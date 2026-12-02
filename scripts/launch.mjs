@@ -9,7 +9,7 @@ const mode = process.argv[2] === 'dev' ? 'dev' : 'start';
 const nextBin = path.join(root, 'node_modules', 'next', 'dist', 'bin', 'next');
 
 if (!process.env.DATABASE_URL) {
-  console.error('[AR LIBRARY] DATABASE_URL belum diatur. Buat .env.local dari .env.example dan isi koneksi Neon/PostgreSQL.');
+  console.error('[AR LIBRARY] DATABASE_URL belum diatur. Buat .env.local dari .env.example dan isi koneksi PostgreSQL.');
   process.exit(1);
 }
 
@@ -40,7 +40,7 @@ function runNext(args, label) {
 }
 
 try {
-  console.log(`[AR LIBRARY] Menyiapkan database sebelum Next.js ${mode}...`);
+  console.log(`[AR LIBRARY] Menyiapkan PostgreSQL sebelum Next.js ${mode}...`);
   const migration = spawn(process.execPath, [path.join(root, 'scripts', 'setup-db.mjs')], {
     cwd: root,
     env: process.env,
