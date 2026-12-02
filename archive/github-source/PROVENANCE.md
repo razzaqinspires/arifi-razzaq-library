@@ -239,3 +239,12 @@ The destination Library repository is public. Repository metadata may be indexed
 | rise-crystals | Removed package.json and main.js from batch 05 |
 
 Do not add source files from these repositories to this public repository. Keep their metadata-only register entries unless a separate private archive destination is explicitly provisioned.
+
+
+## Public archive coverage reconciliation — 2026-12-02
+
+The current public source archive is limited to repositories whose source visibility permits mirroring. The connected account inventory contains 101 repositories. Current coverage is **94 public repositories with source snapshots**, including **74 README snapshots** and **20 source snapshots without a README**. Four repositories returned an empty Git tree. Three private repositories are kept metadata-only and are not mirrored: `axiom-lm`, `cuankita-market`, and `rise-crystals`. There are 119 source-file entries across the nine content bundles `batch-02` through `batch-10`.
+
+`batch-11`, `batch-12`, and `batch-13` are exclusion records only. Their current file contents do not contain source bodies from the private repositories; they retain only source path/blob identifiers and the reason those bodies are not mirrored. Sensitive WhatsApp session folders, pre-keys, credential files, runtime databases, environment values, and binary assets are excluded from public bundles.
+
+**History caveat:** the initial versions of batches 11–13 were committed before the private-source visibility check was reconciled. The active versions replace their source bodies with exclusion records, but prior Git commits may still contain those snapshots. The main branch has not been force-rewritten, to avoid destroying the repository's commit history without explicit authorization. A complete historical purge requires a deliberate Git history rewrite and coordinated force-push.
