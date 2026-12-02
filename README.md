@@ -14,7 +14,7 @@ Konten publik tidak dimaksudkan sebagai salinan catatan internal bisnis. Jangan 
 
 ## Yang berubah pada v0.9.0 — GitHub source archive expansion
 
-- Memperluas register menjadi 101 repositori, dengan 92 dossier terstruktur dan 74 snapshot README yang terdaftar.
+- Memperluas register menjadi 101 repositori, dengan 101 dossier terstruktur dan 74 snapshot README yang terdaftar.
 - Menambahkan snapshot terpilih dari source code, dokumentasi, contoh konfigurasi non-secret, CLI/API, dan tests untuk VYRO Media pipeline, Ocha Lidya WhatsApp Bot, Claude AI Connector Skill, AION, Lyra-LLM, dan Sentience Engine.
 - Menampilkan jumlah dossier, snapshot README, metadata-only, serta provenance file pada halaman internal `/next`. Detail repository tetap dibuka melalui navigasi satu situs; tidak ada tautan GitHub View atau tab baru di halaman dossier.
 - Menjaga source archive berbasis file yang benar-benar di-fetch, mencatat Git blob SHA-1, dan mengecualikan credential, private key, environment secret, sesi, serta data runtime.
