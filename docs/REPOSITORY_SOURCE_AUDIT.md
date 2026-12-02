@@ -378,3 +378,141 @@ The four latter repositories' complete README and package-manifest text are reta
 ## Remaining source-review queue
 
 53 repositories remain metadata-only in the current 101-repository inventory. Continue in small batches by inspecting each repository's default-branch tree first, then fetching the actual README/docs/manifests/entrypoints that exist. Repositories without a README must be labelled accordingly rather than treated as README-reviewed. Large generated/vendor/build trees must not be bulk-copied. Secrets, local environment files, sessions and runtime data remain excluded.
+
+
+## Source audit continuation — 18 additional repository records
+
+### `aniverse-pro`
+- Status: readme-reviewed
+- Files: README.md
+- Summary: ![Next.js](https://img.shields.io/badge/Next.js%2014-App%20Router-black?logo=nextdotjs) ![TypeScript](https://img.shields.io/badge/TypeScript-5.6-blue?logo=typescript) ![Auth](https://img.shields.io/badge/next-auth-Google%20%2B%20Demo-green)
+- Stack: Manifest belum diperiksa; ringkasan bersumber dari README.
+- Limits: README diambil langsung dari branch default. Belum dilakukan source-script review, runtime test, security audit, atau verifikasi deployment.
+
+### `ARGUS`
+- Status: readme-reviewed
+- Files: README.md
+- Summary: `ARGUS` adalah alat intelijen yang dirancang untuk melakukan pengintaian dan analisis data secara senyap, sebuah proyek yang lahir dari warisan Dr. Arifi Razzaq. - Crawler web yang tidak terdeteksi. - Analisis data mentah untuk mendeteksi pola.
+- Stack: Manifest belum diperiksa; ringkasan bersumber dari README.
+- Limits: README diambil langsung dari branch default. Belum dilakukan source-script review, runtime test, security audit, atau verifikasi deployment.
+
+### `ARGUS-v2`
+- Status: readme-reviewed
+- Files: README.md
+- Summary: ARGUS v2 is a self-hosting web crawler designed for continuous intelligence gathering. It exposes an API that allows other systems (like HYDRA) to query its status and task it with new crawling operations. - **Continuous Operation**: Runs as a server. - **API Endpoints**: Provides a status endpoint for monitoring and a crawl endpoint for tasks.
+- Stack: Manifest belum diperiksa; ringkasan bersumber dari README.
+- Limits: README diambil langsung dari branch default. Belum dilakukan source-script review, runtime test, security audit, atau verifikasi deployment.
+
+### `arifi-01-protocol-runner`
+- Status: readme-reviewed
+- Files: README.md
+- Summary: Implementasi lokal dari PROTOKOL FONDASI: MATRIKS KETERIKATAN Arifi-01
+- Stack: Manifest belum diperiksa; ringkasan bersumber dari README.
+- Limits: README diambil langsung dari branch default. Belum dilakukan source-script review, runtime test, security audit, atau verifikasi deployment.
+
+### `baileys-consciousness-bot`
+- Status: readme-reviewed
+- Files: README.md
+- Summary: Bot WhatsApp modular berbasis @whiskeysockets/baileys v7 (ESM). - Multi-prefix: ! . # / ? - Plugin loader + hot-reload (chokidar) — tulis plugin, langsung aktif.
+- Stack: Manifest belum diperiksa; ringkasan bersumber dari README.
+- Limits: README diambil langsung dari branch default. Belum dilakukan source-script review, runtime test, security audit, atau verifikasi deployment.
+
+### `aion-config`
+- Status: empty-or-no-files
+- Files: none
+- Summary: Repository tree kosong pada pemeriksaan recursive tree; tidak ditemukan file README atau source.
+- Stack: Tidak ada manifest atau source file pada tree yang diperiksa.
+- Limits: Tree kosong ketika diperiksa; status dapat berubah jika file ditambahkan kemudian.
+
+### `arcones-bot`
+- Status: source-reviewed-no-readme
+- Files: package.json
+- Summary: Bot WhatsApp Arcones (ESM Version)
+- Stack: arcones-bot; ES modules; @hapi/boom; @whiskeysockets/baileys; pino; qrcode-terminal; pino-pretty
+- Limits: README.md tidak ditemukan di root. Source dan script belum diaudit; package.json hanya membuktikan metadata dan deklarasi dependency.
+
+### `arzzq-picks`
+- Status: readme-reviewed
+- Files: README.txt, src/index.js
+- Summary: ARZZQ PICKS — FINAL Isi: - public/index.html = website final
+- Stack: Belum terverifikasi.
+- Limits: README dibaca; source entry point dibaca; belum dilakukan runtime test, audit keamanan, atau verifikasi deployment.
+
+### `arzzq-picks-admin`
+- Status: readme-reviewed
+- Files: README.txt, src/index.js
+- Summary: Dashboard kedua untuk menambah/edit/hapus produk tanpa mengubah HTML katalog secara manual. PENTING: 1. Buat Cloudflare KV namespace.
+- Stack: Belum terverifikasi.
+- Limits: README dibaca; source entry point dibaca; belum dilakukan runtime test, audit keamanan, atau verifikasi deployment.
+
+### `Axiom-AI-in-the-Boat`
+- Status: source-reviewed-no-readme
+- Files: package.json, src/main.js
+- Summary: README tidak ditemukan; ringkasan terbatas pada manifest dan source entry point.
+- Stack: axiom-ai; @whiskeysockets/baileys; axios; bullmq; canvas; dotenv; file-type; joi; knex; moment-timezone; pino
+- Limits: README belum ditemukan; source entry point dibaca; belum dilakukan runtime test, audit keamanan, atau verifikasi deployment.
+
+### `bengkel-backend-api`
+- Status: readme-reviewed
+- Files: README.md
+- Summary: > Platform penghubung antara pemilik kendaraan yang membutuhkan servis dengan mitra bengkel terdekat secara real-time. 1. [Tentang Project](#-tentang-project) 2. [Spesifikasi & Tech Stack](#-spesifikasi--tech-stack)
+- Stack: Belum diperiksa dari manifest; ringkasan bersumber dari README.
+- Limits: README dibaca dari branch default. Belum ada audit script, runtime test, security review atau verifikasi deployment.
+
+### `cobamulai-freelance-landing`
+- Status: readme-reviewed
+- Files: README.md
+- Summary: Website landing page sederhana dan responsif untuk keperluan rekrutmen tim freelance (Sales, Web Developer, dan Admin) di startup **Cobamulai**. Project ini dibangun menggunakan **React**, **TypeScript**, dan **Vite** dengan fokus pada performa cepat dan kemudahan penggunaan. * **Informasi Posisi:** Menampilkan detail lowongan (Sales, Developer, Admin).
+- Stack: Belum diperiksa dari manifest; ringkasan bersumber dari README.
+- Limits: README dibaca dari branch default. Belum ada audit script, runtime test, security review atau verifikasi deployment.
+
+### `courier-route-memory`
+- Status: readme-reviewed
+- Files: README.md
+- Summary: **Courier Route Memory** adalah aplikasi sederhana untuk membantu kurir menyimpan, mencari, dan mengingat kembali titik pengantaran yang pernah dikunjungi beserta riwayat paket. Aplikasi ini dirancang dengan konsep **offline-first**, sehingga data utama tersimpan langsung di browser perangkat. Tujuan utamanya sederhana:
+- Stack: Belum diperiksa dari manifest; ringkasan bersumber dari README.
+- Limits: README dibaca dari branch default. Belum ada audit script, runtime test, security review atau verifikasi deployment.
+
+### `ECHO`
+- Status: readme-reviewed
+- Files: README.md
+- Summary: `ECHO` adalah protokol komunikasi yang aman dan terdesentralisasi, dirancang khusus untuk aset-aset kita. Ia memungkinkan aset kita untuk bertukar informasi, koordinasi, dan pembaruan tugas secara mandiri. - **Komunikasi Terenkripsi**: Semua pesan dienkripsi untuk mencegah intersepsi musuh. - **Protokol Peer-to-Peer**: Beroperasi tanpa server pusat, membuatnya sangat tangguh.
+- Stack: Belum diperiksa dari manifest; ringkasan bersumber dari README.
+- Limits: README dibaca dari branch default. Belum ada audit script, runtime test, security review atau verifikasi deployment.
+
+### `egg-calculator`
+- Status: readme-reviewed
+- Files: README.md
+- Summary: A standalone, mobile-first Indonesian rupiah calculator for small retail transactions. It calculates whole eggs, total cost, change, and the shortfall for one additional egg. It is designed to run as a separate service from the WhiskayBot WhatsApp process. - Professional responsive UI with dark forest-green styling. - Buyer cash and per-egg price inputs, common price presets, and immediate validation.
+- Stack: Belum diperiksa dari manifest; ringkasan bersumber dari README.
+- Limits: README dibaca dari branch default. Belum ada audit script, runtime test, security review atau verifikasi deployment.
+
+### `EIDOLON`
+- Status: readme-reviewed
+- Files: README.md
+- Summary: `EIDOLON` adalah layanan backend yang dirancang untuk menghasilkan dan menyajikan konten yang secara psikologis dioptimalkan, berfungsi sebagai agen untuk mendorong pemikiran logis. - Layanan server HTTP ringan. - Konten yang dihasilkan secara dinamis.
+- Stack: Belum diperiksa dari manifest; ringkasan bersumber dari README.
+- Limits: README dibaca dari branch default. Belum ada audit script, runtime test, security review atau verifikasi deployment.
+
+### `ig-bot-webhook`
+- Status: readme-reviewed
+- Files: README.md
+- Summary: Membangun sistem **Instagram Direct Message Automation** yang cepat, modular, scalable, dan mudah dikembangkan menggunakan **Node.js**, **Express**, dan **Meta Graph API**. ![Node.js](https://img.shields.io/badge/Node.js-20+-339933?style=for-the-badge&logo=node.js&logoColor=white) ![Express](https://img.shields.io/badge/Express-4.x-000000?style=for-the-badge&logo=express)
+- Stack: Belum diperiksa dari manifest; ringkasan bersumber dari README.
+- Limits: README dibaca dari branch default. Belum ada audit script, runtime test, security review atau verifikasi deployment.
+
+### `konversi-pro`
+- Status: readme-reviewed
+- Files: README.md
+- Summary: ![npm](https://img.shields.io/npm/v/konversi-pro?color=blue) ![license](https://img.shields.io/npm/l/konversi-pro) ![build](https://img.shields.io/github/actions/workflow/status/razzaqinspires/konversi-pro/release.yml?branch=main)
+- Stack: Belum diperiksa dari manifest; ringkasan bersumber dari README.
+- Limits: README dibaca dari branch default. Belum ada audit script, runtime test, security review atau verifikasi deployment.
+
+## Consolidated coverage snapshot — 2026-12-02
+
+- Repository inventory: 101.
+- Dossiers in `data/github/repository-dossiers.json`: 66.
+- README-backed dossiers: 63.
+- Source-reviewed without README or empty: 3.
+- Metadata-only: 35.
+- Selected scripts/manifests are present in a smaller subset; README-backed does not mean full code review.
