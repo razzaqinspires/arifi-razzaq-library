@@ -3,7 +3,7 @@
   "owner": "razzaqinspires",
   "source": "GitHub connected account repository listing",
   "total_repositories": 101,
-  "coverage_note": "100 repositories returned by connected account listing plus indonesian-voice-studio confirmed by direct repository lookup. README/source review status is explicit per repository.",
+  "coverage_note": "101 repositories indexed. Source review status is explicit. Reviewed projects have README/source snapshots or are included in source bundles under archive/github-source; metadata-only means content has not yet been reviewed.",
   "repositories": [
     {
       "id": "1135515081",
@@ -14,7 +14,8 @@
       "size_kb": 12805,
       "archived": false,
       "url": "https://github.com/razzaqinspires/A-Boat-That-Seeks-Out-Friends",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed",
+      "source_files_reviewed": true
     },
     {
       "id": "1126592038",
@@ -25,7 +26,8 @@
       "size_kb": 97013,
       "archived": false,
       "url": "https://github.com/razzaqinspires/AION",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed",
+      "source_files_reviewed": true
     },
     {
       "id": "1126299888",
@@ -47,7 +49,8 @@
       "size_kb": 81,
       "archived": false,
       "url": "https://github.com/razzaqinspires/aion-landing",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed",
+      "source_files_reviewed": true
     },
     {
       "id": "1135631604",
@@ -58,7 +61,8 @@
       "size_kb": 17,
       "archived": false,
       "url": "https://github.com/razzaqinspires/aion-native-core",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed",
+      "source_files_reviewed": true
     },
     {
       "id": "1443631491",
@@ -80,7 +84,8 @@
       "size_kb": 30,
       "archived": false,
       "url": "https://github.com/razzaqinspires/alma-ai",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed",
+      "source_files_reviewed": true
     },
     {
       "id": "1449509851",
@@ -91,7 +96,8 @@
       "size_kb": 20,
       "archived": false,
       "url": "https://github.com/razzaqinspires/animaxp",
-      "audit_status": "metadata-only"
+      "audit_status": "readme-reviewed",
+      "source_files_reviewed": true
     },
     {
       "id": "1448514543",
