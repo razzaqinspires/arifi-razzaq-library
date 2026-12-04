@@ -915,3 +915,15 @@ html[data-theme="dark"] .dossier-back-link{background:#1f2a22;color:#bfd2c3}
 html[data-theme="dark"] .dossier-empty-state{background:var(--surface)}
 @media(max-width:850px){.dossier-content-grid{grid-template-columns:1fr}.dossier-side-column{grid-template-columns:repeat(2,minmax(0,1fr))}.dossier-side-column .dossier-card:last-child{grid-column:1/-1}}
 @media(max-width:640px){.dossier-page{padding-top:17px;padding-bottom:48px}.dossier-breadcrumb{font-size:8px;gap:7px}.dossier-breadcrumb a{font-size:10px}.dossier-hero{padding:21px 18px;border-radius:18px}.dossier-hero-top{align-items:flex-start;flex-direction:column;gap:9px}.dossier-category{margin-top:21px}.dossier-hero h1{font-size:30px}.dossier-summary{font-size:12px;margin-top:15px}.dossier-hero-tags{gap:6px}.dossier-hero-tags span{font-size:7px}.dossier-metrics{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.dossier-fact{padding:11px}.dossier-content-grid{gap:10px}.dossier-main-column,.dossier-side-column{gap:10px}.dossier-side-column{grid-template-columns:1fr}.dossier-side-column .dossier-card:last-child{grid-column:auto}.dossier-card{padding:16px;border-radius:14px}.dossier-card-heading h2{font-size:16px}.dossier-review-grid{grid-template-columns:1fr 1fr}.dossier-file-item{align-items:flex-start}.dossier-file-state{font-size:6px}.dossier-navigation{grid-template-columns:1fr;padding:11px}.dossier-back-link{justify-content:flex-start}.dossier-neighbor-links{grid-template-columns:1fr 1fr}.dossier-neighbor strong{font-size:9px}.dossier-position{grid-column:auto}.dossier-empty-state{margin:25px auto;padding:25px 19px}.dossier-empty-state h1{font-size:26px}}
+
+/* Lumóra updated campaign asset and official Razzaq Ventures references */
+.brand-product-parent{text-decoration:none;transition:opacity .18s ease}
+.brand-product-parent:hover{opacity:.82}
+.brand-product-parent>span{display:grid;gap:4px}
+.brand-product-parent small{color:var(--sage-dark);font-size:8px;font-weight:750;letter-spacing:.06em}
+.brand-product-actions{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:4px}
+.brand-product-actions .brand-product-link{margin-top:0}
+.brand-ventures-link,.brand-docs-link{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 13px;border:1px solid var(--line-strong);border-radius:10px;background:var(--surface-soft);color:var(--ink);font-size:10px;font-weight:800;transition:border-color .18s ease,background .18s ease}
+.brand-ventures-link:hover,.brand-docs-link:hover{border-color:var(--sage);background:var(--surface-sage)}
+.brand-docs-link{color:var(--muted)}
+@media(max-width:640px){.brand-product-actions{align-items:stretch;flex-direction:column}.brand-product-actions>a{width:100%;min-height:42px}.brand-product-parent small{font-size:8px}}
