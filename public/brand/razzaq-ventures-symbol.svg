@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="title desc">
+<title id="title">Razzaq Ventures monogram</title>
+<desc id="desc">RV serif monogram in charcoal and gold with the original four-point star motif.</desc>
+<g transform="scale(.62)" fill="#17191b">
+  <path d="M25 118V27h28c30 0 45 14 45 38 0 17-9 29-25 34l28 19H72L43 95v23zm18-39h10c18 0 27-5 27-15 0-11-8-16-26-16H43z"/>
+</g>
+<path d="m51.46 16.74 22.32 56.42H62L40.3 16.74z" fill="#b99754"/>
+<path d="m84.94 9.3 2.05 5.39 5.39 2.05-5.39 2.05-2.05 5.39-2.05-5.39-5.39-2.05 5.39-2.05z" fill="#b99754"/>
+<path d="M11.16 81.84h89.28" stroke="#b99754" strokeWidth=".9"/>
+</svg>
