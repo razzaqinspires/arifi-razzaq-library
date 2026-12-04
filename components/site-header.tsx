@@ -17,6 +17,7 @@ const navItems = [
 ];
 
 const quickLinks = [
+  { href: "/search", label: "Pencarian terpadu", description: "Cari repository, jurnal, komunitas, dan rilis publik" },
   ...navItems,
   { href: "/roadmap", label: "Roadmap", description: "Arah pengembangan dan status kemampuan platform" },
 ];
@@ -82,7 +83,7 @@ export function SiteHeader() {
 
   const runLibrarySearch = () => {
     const value = query.trim();
-    router.push(value ? "/library?q=" + encodeURIComponent(value) : "/library");
+    router.push(value ? "/search?q=" + encodeURIComponent(value) : "/search");
     setSearchOpen(false);
     setQuery("");
   };
@@ -171,7 +172,7 @@ export function SiteHeader() {
               {query.trim() && (
                 <button className="command-library-search" type="button" onClick={runLibrarySearch}>
                   <span className="command-library-icon">⌕</span>
-                  <span><strong>Cari “{query.trim()}” di Library</strong><small>Nama repository, bahasa, teknologi, file, dan ringkasan dossier</small></span>
+                  <span><strong>Cari “{query.trim()}” di seluruh konten</strong><small>Repository, jurnal, komunitas, dan rilis publik</small></span>
                   <span className="command-route-arrow" aria-hidden="true">↗</span>
                 </button>
               )}
