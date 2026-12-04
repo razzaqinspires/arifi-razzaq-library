@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://arifi-razzaq-library.vercel.app/sitemap.xml
