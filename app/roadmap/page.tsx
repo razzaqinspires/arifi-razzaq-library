@@ -1,0 +1,28 @@
+import Link from "next/link";
+
+const available = [
+  ["Workspace Navigator", "Homepage dengan akses cepat ke proyek, arsip engineering, library, dan jurnal.", "Tersedia"],
+  ["Engineering Archive", "Katalog repository, dossier, source snapshot, dan provenance yang dibuka pada rute internal /next.", "Tersedia"],
+  ["Library & Work Journal", "Area publik untuk rilis, dokumentasi, catatan proses, dan diskusi.", "Tersedia"],
+  ["Responsive navigation", "Navigasi internal dan layout yang menyesuaikan layar desktop maupun mobile.", "Tersedia"],
+];
+
+const planned = [
+  ["Media publishing pipeline", "Aktivasi upload gambar/video ke repository GitHub media setelah repository publik dan token fine-grained tersedia."],
+  ["Quality and accessibility pass", "Audit keyboard navigation, kontras, metadata, empty states, dan pengalaman mobile lintas halaman."],
+  ["Content operations", "Alur editorial untuk draft, review, publikasi, dan catatan perubahan yang lebih terstruktur."],
+];
+
+export default function RoadmapPage() {
+  return <main className="inner-page"><div className="shell">
+    <header className="page-intro"><span className="eyebrow">PLATFORM EVOLUTION · 2026</span><h1>Roadmap platform.</h1><p>Catatan arah pengembangan Arifi Razzaq Library. Status di bawah membedakan kemampuan yang telah tersedia dari pekerjaan yang masih memiliki prasyarat atau belum diimplementasikan.</p></header>
+    <section className="roadmap-section"><div className="section-heading"><div><span className="eyebrow">CURRENT CAPABILITIES</span><h2>Sudah tersedia</h2></div></div>
+      <div className="roadmap-list">{available.map(([title,description,status])=><article className="roadmap-item" key={title}><div><h3>{title}</h3><p>{description}</p></div><span className="roadmap-status">{status}</span></article>)}</div>
+    </section>
+    <section className="roadmap-section"><div className="section-heading"><div><span className="eyebrow">NEXT ITERATIONS</span><h2>Pengembangan berikutnya</h2></div></div>
+      <div className="roadmap-list">{planned.map(([title,description])=><article className="roadmap-item" key={title}><div><h3>{title}</h3><p>{description}</p></div><span className="roadmap-status roadmap-planned">Direncanakan</span></article>)}</div>
+    </section>
+    <div className="roadmap-note"><strong>Catatan operasional</strong><p>Roadmap bukan klaim bahwa semua item telah selesai. Upload media publik, misalnya, tetap membutuhkan repository media terpisah dan token GitHub dengan izin Contents yang terbatas.</p><Link href="/next">Buka engineering archive →</Link></div>
+    <div className="hero-actions"><Link href="/projects" className="button-primary">Lihat proyek <span>↗</span></Link><Link href="/" className="button-secondary">Kembali ke beranda</Link></div>
+  </div></main>;
+}
