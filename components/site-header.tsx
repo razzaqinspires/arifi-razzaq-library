@@ -80,12 +80,16 @@ export function SiteHeader() {
     window.requestAnimationFrame(() => searchButtonRef.current?.focus());
   };
 
-  const submitSearch = (event: FormEvent<HTMLFormElement>) => {
-    event.preventDefault();
+  const runLibrarySearch = () => {
     const value = query.trim();
     router.push(value ? "/library?q=" + encodeURIComponent(value) : "/library");
     setSearchOpen(false);
     setQuery("");
+  };
+
+  const submitSearch = (event: FormEvent<HTMLFormElement>) => {
+    event.preventDefault();
+    runLibrarySearch();
   };
 
   const isActive = (href: string) => pathname === href || (href !== "/" && pathname.startsWith(href + "/"));
@@ -165,7 +169,7 @@ export function SiteHeader() {
                 </Link>
               )) : <p className="command-empty">Tidak ada halaman yang cocok. Coba istilah lain atau lanjutkan ke pencarian Library.</p>}
               {query.trim() && (
-                <button className="command-library-search" type="button" onClick={submitSearch}>
+                <button className="command-library-search" type="button" onClick={runLibrarySearch}>
                   <span className="command-library-icon">⌕</span>
                   <span><strong>Cari “{query.trim()}” di Library</strong><small>Nama repository, bahasa, teknologi, file, dan ringkasan dossier</small></span>
                   <span className="command-route-arrow" aria-hidden="true">↗</span>
