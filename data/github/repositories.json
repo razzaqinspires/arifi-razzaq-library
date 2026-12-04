@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-02",
+  "generated_at": "2026-12-04",
   "owner": "razzaqinspires",
   "source": "GitHub connected account repository listing",
-  "total_repositories": 100,
+  "total_repositories": 106,
   "coverage_note": "101 repositories indexed; all 101 have dossier records. Manifest audit/evidence classes: 74 README-backed, 16 source-reviewed without README, 4 source-inventory-only, 4 empty repositories, and 3 metadata-only. Archive source coverage: 94 public repositories snapshotted (74 README-backed and 20 without README), 4 empty repositories, and 3 private repositories excluded. One private README was reviewed but its body is not mirrored. Source snapshots and dossiers are not a full runtime/security/deployment audit.",
   "repositories": [
     {
@@ -28,8 +28,9 @@
       "readme_snapshot_path": "archive/github-source/A-Boat-That-Seeks-Out-Friends/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1126592038",
@@ -60,8 +61,9 @@
       "readme_snapshot_path": "archive/github-source/AION/README.md",
       "source_snapshot_count": 4,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1126299888",
@@ -84,8 +86,9 @@
       "readme_snapshot_status": "not-confirmed",
       "source_snapshot_count": 0,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1127311514",
@@ -111,8 +114,9 @@
       "readme_snapshot_path": "archive/github-source/aion-landing/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1135631604",
@@ -138,8 +142,9 @@
       "readme_snapshot_path": "archive/github-source/aion-native-core/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1443631491",
@@ -161,8 +166,9 @@
       "readme_snapshot_path": "archive/github-source/aisyah-nexora-android/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1085678938",
@@ -188,8 +194,9 @@
       "readme_snapshot_path": "archive/github-source/alma-ai/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1449509851",
@@ -214,8 +221,9 @@
       "readme_snapshot_path": "archive/github-source/animaxp/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1448514543",
@@ -237,8 +245,9 @@
       "readme_snapshot_path": "archive/github-source/aniverse-pro/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1090348121",
@@ -262,8 +271,9 @@
       "readme_snapshot_status": "not-confirmed",
       "source_snapshot_count": 0,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1045591271",
@@ -285,8 +295,9 @@
       "readme_snapshot_path": "archive/github-source/ARGUS/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1045642226",
@@ -308,8 +319,9 @@
       "readme_snapshot_path": "archive/github-source/ARGUS-v2/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1054066171",
@@ -335,8 +347,9 @@
       "readme_snapshot_path": "archive/github-source/arifi-01-protocol-runner/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1449931126",
@@ -344,7 +357,7 @@
       "name": "arifi-razzaq-library",
       "visibility": "public",
       "default_branch": "main",
-      "size_kb": 6805,
+      "size_kb": 6692,
       "archived": false,
       "url": "https://github.com/razzaqinspires/arifi-razzaq-library",
       "audit_status": "readme-reviewed",
@@ -362,8 +375,37 @@
       "readme_snapshot_path": "archive/github-source/arifi-razzaq-library/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
+    },
+    {
+      "id": "1480784727",
+      "full_name": "razzaqinspires/arl",
+      "name": "arl",
+      "visibility": "public",
+      "default_branch": "main",
+      "size_kb": 197,
+      "archived": false,
+      "url": "https://github.com/razzaqinspires/arl",
+      "description": null,
+      "inventory_status": "active",
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04"
+    },
+    {
+      "id": "1480798072",
+      "full_name": "razzaqinspires/arl-database",
+      "name": "arl-database",
+      "visibility": "public",
+      "default_branch": "main",
+      "size_kb": 4,
+      "archived": false,
+      "url": "https://github.com/razzaqinspires/arl-database",
+      "description": null,
+      "inventory_status": "active",
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04"
     },
     {
       "id": "1469522426",
@@ -385,8 +427,9 @@
       "readme_snapshot_path": "archive/github-source/artificial-consciousness-component/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1331541671",
@@ -411,8 +454,9 @@
       "readme_snapshot_path": "archive/github-source/arzzq-picks/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1334203984",
@@ -437,8 +481,9 @@
       "readme_snapshot_path": "archive/github-source/arzzq-picks-admin/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1135601171",
@@ -464,8 +509,9 @@
       "readme_snapshot_status": "not-confirmed",
       "source_snapshot_count": 0,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1476378080",
@@ -485,8 +531,23 @@
       "source_snapshot_count": 0,
       "source_archive_note": "Repository visibility is private; source bodies are not mirrored in this public Library. Metadata remains indexed.",
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
+    },
+    {
+      "id": "1478808823",
+      "full_name": "razzaqinspires/baileys-combinatorial-runtime",
+      "name": "baileys-combinatorial-runtime",
+      "visibility": "public",
+      "default_branch": "main",
+      "size_kb": 72,
+      "archived": false,
+      "url": "https://github.com/razzaqinspires/baileys-combinatorial-runtime",
+      "description": null,
+      "inventory_status": "active",
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04"
     },
     {
       "id": "1439994083",
@@ -512,8 +573,9 @@
       "readme_snapshot_path": "archive/github-source/baileys-consciousness-bot/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1151929252",
@@ -539,8 +601,9 @@
       "readme_snapshot_path": "archive/github-source/bengkel-backend-api/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1300506035",
@@ -563,8 +626,9 @@
       "readme_snapshot_status": "not-confirmed",
       "source_snapshot_count": 0,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1135642745",
@@ -588,8 +652,9 @@
       "readme_snapshot_status": "not-confirmed",
       "source_snapshot_count": 0,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1011949851",
@@ -611,8 +676,9 @@
       "readme_snapshot_path": "archive/github-source/cerebrum-ai-framework/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1476315272",
@@ -639,8 +705,9 @@
       "readme_snapshot_path": "archive/github-source/claude-ai-connector-skill/README.md",
       "source_snapshot_count": 6,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1150452710",
@@ -665,8 +732,9 @@
       "readme_snapshot_path": "archive/github-source/cobamulai-freelance-landing/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1344275716",
@@ -692,8 +760,9 @@
       "readme_snapshot_path": "archive/github-source/courier-route-memory/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1104528241",
@@ -713,8 +782,9 @@
       "source_snapshot_count": 0,
       "source_archive_note": "Repository visibility is private; source bodies are not mirrored in this public Library. Metadata remains indexed.",
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1052715768",
@@ -736,8 +806,9 @@
       "readme_snapshot_path": "archive/github-source/donation-portofolio/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1045939662",
@@ -763,8 +834,9 @@
       "readme_snapshot_path": "archive/github-source/ECHO/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1432864093",
@@ -791,8 +863,9 @@
       "readme_snapshot_path": "archive/github-source/egg-calculator/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1045606641",
@@ -818,8 +891,9 @@
       "readme_snapshot_path": "archive/github-source/EIDOLON/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1022945755",
@@ -843,8 +917,9 @@
       "readme_snapshot_status": "not-confirmed",
       "source_snapshot_count": 0,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1343710171",
@@ -866,8 +941,9 @@
       "readme_snapshot_path": "archive/github-source/github-repo-intelligence/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1457689814",
@@ -889,8 +965,9 @@
       "readme_snapshot_path": "archive/github-source/heru-bali-tour-website/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1045634772",
@@ -912,8 +989,9 @@
       "readme_snapshot_path": "archive/github-source/HYDRA/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1135588170",
@@ -933,8 +1011,9 @@
       "readme_snapshot_status": "not-confirmed",
       "source_snapshot_count": 0,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1312937637",
@@ -956,8 +1035,9 @@
       "readme_snapshot_path": "archive/github-source/ig-bot-notoken/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1312915109",
@@ -983,8 +1063,33 @@
       "readme_snapshot_path": "archive/github-source/ig-bot-webhook/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
+    },
+    {
+      "id": "1480164273",
+      "full_name": "razzaqinspires/indonesian-voice-studio",
+      "name": "indonesian-voice-studio",
+      "visibility": "public",
+      "default_branch": "main",
+      "size_kb": 22,
+      "archived": false,
+      "url": "https://github.com/razzaqinspires/indonesian-voice-studio",
+      "audit_status": "readme-reviewed",
+      "inventory_source": "GitHub connected account search",
+      "source_archive_status": "snapshotted",
+      "source_archived_file_count": 1,
+      "source_archived_paths": [
+        "README.md"
+      ],
+      "source_archive_batches": [],
+      "readme_snapshot_status": "archived",
+      "readme_snapshot_path": "archive/github-source/indonesian-voice-studio/README.md",
+      "source_snapshot_count": 1,
+      "inventory_status": "active",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1052533094",
@@ -1012,8 +1117,9 @@
       "readme_snapshot_path": "archive/github-source/konversi-pro/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1135639252",
@@ -1037,8 +1143,9 @@
       "readme_snapshot_status": "not-confirmed",
       "source_snapshot_count": 0,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1070708001",
@@ -1065,8 +1172,9 @@
       "readme_snapshot_path": "archive/github-source/lyra-llm/README.md",
       "source_snapshot_count": 6,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1022839614",
@@ -1088,8 +1196,9 @@
       "readme_snapshot_path": "archive/github-source/metacognitive-nexus/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1152767307",
@@ -1111,8 +1220,9 @@
       "readme_snapshot_path": "archive/github-source/mexa-frontend/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1045697253",
@@ -1134,8 +1244,9 @@
       "readme_snapshot_path": "archive/github-source/MIMIR/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1134577595",
@@ -1157,8 +1268,9 @@
       "readme_snapshot_path": "archive/github-source/Minicraft-Bot-On-Telegram/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1230670726",
@@ -1181,8 +1293,9 @@
       "readme_snapshot_status": "not-confirmed",
       "source_snapshot_count": 0,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1230674800",
@@ -1205,8 +1318,9 @@
       "readme_snapshot_status": "not-confirmed",
       "source_snapshot_count": 0,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1025890321",
@@ -1226,8 +1340,9 @@
       "readme_snapshot_status": "not-confirmed",
       "source_snapshot_count": 0,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1016116422",
@@ -1249,8 +1364,9 @@
       "readme_snapshot_path": "archive/github-source/neuralsim-framework/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1457740588",
@@ -1273,8 +1389,9 @@
       "readme_snapshot_path": "archive/github-source/nexora-cloud/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1352781650",
@@ -1296,8 +1413,9 @@
       "readme_snapshot_path": "archive/github-source/nexora-whatsapp-bot/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1135693560",
@@ -1317,8 +1435,9 @@
       "readme_snapshot_status": "not-confirmed",
       "source_snapshot_count": 0,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1326430068",
@@ -1340,8 +1459,9 @@
       "readme_snapshot_path": "archive/github-source/nova-cee-bot/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1463787278",
@@ -1378,8 +1498,9 @@
       "readme_snapshot_path": "archive/github-source/ocha-lidya-whatsapp-bot/README.md",
       "source_snapshot_count": 13,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1045580317",
@@ -1401,8 +1522,9 @@
       "readme_snapshot_path": "archive/github-source/ORACLE/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1100207251",
@@ -1424,8 +1546,9 @@
       "readme_snapshot_path": "archive/github-source/portofolio/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1226166687",
@@ -1448,8 +1571,9 @@
       "readme_snapshot_status": "not-confirmed",
       "source_snapshot_count": 0,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1071264555",
@@ -1472,8 +1596,9 @@
       "readme_snapshot_status": "not-confirmed",
       "source_snapshot_count": 0,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1045567657",
@@ -1495,8 +1620,9 @@
       "readme_snapshot_path": "archive/github-source/prometheus-validator/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1047321938",
@@ -1518,8 +1644,9 @@
       "readme_snapshot_path": "archive/github-source/prometheus-wa-bot/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1052683462",
@@ -1541,8 +1668,9 @@
       "readme_snapshot_path": "archive/github-source/pushup-counter/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1441004072",
@@ -1564,8 +1692,9 @@
       "readme_snapshot_path": "archive/github-source/razzaq-adzan-engine/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1065827917",
@@ -1587,8 +1716,23 @@
       "readme_snapshot_path": "archive/github-source/razzaq-pretty/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
+    },
+    {
+      "id": "1480723787",
+      "full_name": "razzaqinspires/razzaq-studios",
+      "name": "razzaq-studios",
+      "visibility": "public",
+      "default_branch": "main",
+      "size_kb": 32,
+      "archived": false,
+      "url": "https://github.com/razzaqinspires/razzaq-studios",
+      "description": null,
+      "inventory_status": "active",
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04"
     },
     {
       "id": "1414010161",
@@ -1610,8 +1754,9 @@
       "readme_snapshot_path": "archive/github-source/razzaq-ventures-platform/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1135686478",
@@ -1636,8 +1781,9 @@
       "readme_snapshot_status": "not-confirmed",
       "source_snapshot_count": 0,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1057236140",
@@ -1657,8 +1803,9 @@
       "source_snapshot_count": 0,
       "source_archive_note": "Repository visibility is private; source bodies are not mirrored in this public Library. Metadata remains indexed.",
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1130916782",
@@ -1680,8 +1827,9 @@
       "readme_snapshot_path": "archive/github-source/roco-ai/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1135637989",
@@ -1706,8 +1854,9 @@
       "readme_snapshot_status": "not-confirmed",
       "source_snapshot_count": 0,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1414036133",
@@ -1727,8 +1876,9 @@
       "readme_snapshot_status": "not-confirmed",
       "source_snapshot_count": 0,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1070445263",
@@ -1752,8 +1902,9 @@
       "readme_snapshot_status": "not-confirmed",
       "source_snapshot_count": 0,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1072747483",
@@ -1778,8 +1929,9 @@
       "readme_snapshot_path": "archive/github-source/seca-aegis-final/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1074507439",
@@ -1807,8 +1959,9 @@
       "readme_snapshot_path": "archive/github-source/sentience-engine/README.md",
       "source_snapshot_count": 5,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1345017719",
@@ -1830,8 +1983,9 @@
       "readme_snapshot_path": "archive/github-source/share-text-tracker/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1033147662",
@@ -1853,8 +2007,9 @@
       "readme_snapshot_path": "archive/github-source/signal-framework/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1064410535",
@@ -1879,8 +2034,9 @@
       "readme_snapshot_status": "not-confirmed",
       "source_snapshot_count": 0,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1135685023",
@@ -1905,8 +2061,9 @@
       "readme_snapshot_status": "not-confirmed",
       "source_snapshot_count": 0,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1135524061",
@@ -1932,8 +2089,9 @@
       "readme_snapshot_status": "not-confirmed",
       "source_snapshot_count": 0,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1439937539",
@@ -1955,8 +2113,9 @@
       "readme_snapshot_path": "archive/github-source/teamdrop-portal/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1130918880",
@@ -1978,8 +2137,9 @@
       "readme_snapshot_path": "archive/github-source/tesla-radix/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1135676736",
@@ -2003,8 +2163,9 @@
       "readme_snapshot_status": "not-confirmed",
       "source_snapshot_count": 0,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1063016386",
@@ -2026,8 +2187,9 @@
       "readme_snapshot_path": "archive/github-source/vrzaq/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1025943134",
@@ -2053,8 +2215,23 @@
       "readme_snapshot_path": "archive/github-source/vrzaq-protocol-core/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
+    },
+    {
+      "id": "1480289187",
+      "full_name": "razzaqinspires/vyro-affiliate-engine",
+      "name": "vyro-affiliate-engine",
+      "visibility": "public",
+      "default_branch": "main",
+      "size_kb": 90,
+      "archived": false,
+      "url": "https://github.com/razzaqinspires/vyro-affiliate-engine",
+      "description": null,
+      "inventory_status": "active",
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04"
     },
     {
       "id": "1468601297",
@@ -2076,8 +2253,9 @@
       "readme_snapshot_path": "archive/github-source/vyro-ai-content-engine/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1468606817",
@@ -2099,8 +2277,9 @@
       "readme_snapshot_path": "archive/github-source/vyro-ai-voice-studio/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1468614885",
@@ -2135,8 +2314,9 @@
       "readme_snapshot_path": "archive/github-source/vyro-instagram-publisher/README.md",
       "source_snapshot_count": 10,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1468761453",
@@ -2162,8 +2342,9 @@
       "readme_snapshot_path": "archive/github-source/vyro-media-library-site/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1468618237",
@@ -2192,8 +2373,9 @@
       "readme_snapshot_path": "archive/github-source/vyro-publishing-scheduler/README.md",
       "source_snapshot_count": 5,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1468609107",
@@ -2223,8 +2405,9 @@
       "readme_snapshot_path": "archive/github-source/vyro-script-intake/README.md",
       "source_snapshot_count": 6,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1468611505",
@@ -2260,8 +2443,9 @@
       "readme_snapshot_path": "archive/github-source/vyro-video-render-engine/README.md",
       "source_snapshot_count": 11,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1343900651",
@@ -2283,8 +2467,9 @@
       "readme_snapshot_path": "archive/github-source/wa-bot-esm/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1343905584",
@@ -2310,8 +2495,9 @@
       "readme_snapshot_path": "archive/github-source/wa-bot-panel/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1427260182",
@@ -2319,7 +2505,7 @@
       "name": "whiskay-bot",
       "visibility": "public",
       "default_branch": "main",
-      "size_kb": 2680,
+      "size_kb": 1880,
       "archived": false,
       "url": "https://github.com/razzaqinspires/whiskay-bot",
       "audit_status": "readme-reviewed",
@@ -2333,8 +2519,9 @@
       "readme_snapshot_path": "archive/github-source/whiskay-bot/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1449521938",
@@ -2362,8 +2549,9 @@
       "readme_snapshot_path": "archive/github-source/whiskay-instagram-growth/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1427422026",
@@ -2385,8 +2573,9 @@
       "readme_snapshot_path": "archive/github-source/whiskay-rpg-companion/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1323645795",
@@ -2413,8 +2602,9 @@
       "readme_snapshot_path": "archive/github-source/xara-ai/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1141173327",
@@ -2444,8 +2634,9 @@
       "readme_snapshot_path": "archive/github-source/xarvionex/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1284672397",
@@ -2469,8 +2660,9 @@
       "readme_snapshot_status": "not-confirmed",
       "source_snapshot_count": 0,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1448508663",
@@ -2493,8 +2685,9 @@
       "readme_snapshot_status": "not-confirmed",
       "source_snapshot_count": 0,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     },
     {
       "id": "1448517646",
@@ -2519,35 +2712,13 @@
       "readme_snapshot_path": "archive/github-source/zenith-anime/README.md",
       "source_snapshot_count": 1,
       "inventory_status": "active",
-      "inventory_source": "GitHub authenticated repository listing",
-      "last_seen_at": "2026-12-02"
-    },
-    {
-      "id": "1480164273",
-      "full_name": "razzaqinspires/indonesian-voice-studio",
-      "name": "indonesian-voice-studio",
-      "visibility": "public",
-      "default_branch": "main",
-      "size_kb": 0,
-      "archived": false,
-      "url": "https://github.com/razzaqinspires/indonesian-voice-studio",
-      "audit_status": "readme-reviewed",
-      "inventory_source": "Prior verified GitHub inventory; absent from current list",
-      "source_archive_status": "snapshotted",
-      "source_archived_file_count": 1,
-      "source_archived_paths": [
-        "README.md"
-      ],
-      "source_archive_batches": [],
-      "readme_snapshot_status": "archived",
-      "readme_snapshot_path": "archive/github-source/indonesian-voice-studio/README.md",
-      "source_snapshot_count": 1,
-      "inventory_status": "historical",
-      "last_seen_at": "2026-12-02"
+      "inventory_source": "GitHub connected account search",
+      "last_seen_at": "2026-12-04",
+      "description": null
     }
   ],
   "source_coverage": {
-    "total_repositories": 100,
+    "total_repositories": 106,
     "source_snapshotted": 94,
     "readme_reviewed": 74,
     "source_snapshotted_without_readme": 20,
@@ -2557,9 +2728,10 @@
     "bundle_file_entries": 119,
     "bundle_count": 9,
     "snapshot_policy": "Public repositories only: UTF-8 source snapshots with upstream Git blob SHA and local SHA-256. Private source, secrets, sessions, runtime state and binary assets excluded.",
-    "current_inventory_count": 100,
-    "historical_repository_count": 1,
-    "archive_repository_records": 101
+    "current_inventory_count": 106,
+    "historical_repository_count": 0,
+    "archive_repository_records": 106,
+    "inventory_source": "GitHub connected account repository search; metadata refresh only, source snapshots retained from prior review"
   },
   "readme_snapshots_archived": 74,
   "dossier_reviewed": 74,
