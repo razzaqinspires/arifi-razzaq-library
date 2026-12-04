@@ -75,7 +75,7 @@ export function LibraryBrowser({ initialCategory = "Semua" }: { initialCategory?
       </div>
       <div className="library-controls">
         <label className="search-box"><span className="search-icon">⌕</span><input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Cari nama, bahasa, teknologi, file, atau ringkasan dossier..." aria-label="Cari repository" /></label>
-        <label className="sort-control"><span>Urutkan</span><select value={sort} onChange={(event) => setSort(event.target.value)} aria-label="Urutkan repository"><option value="name">Nama A–Z</option><option value="updated">Terbaru diperbarui</option><option value="size">Ukuran source terbesar</option></select></label>
+        <label className="sort-control"><span>Urutkan</span><select value={sort} onChange={(event) => setSort(event.target.value)} aria-label="Urutkan repository"><option value="name">Nama A–Z</option><option value="updated">Aktivitas terbaru</option><option value="stars">Stars terbanyak</option><option value="forks">Fork terbanyak</option><option value="size">Ukuran repository terbesar</option></select></label>
       </div>
       <div className="category-row" aria-label="Filter kategori">
         {["Semua", ...categories].map((item) => <button key={item} onClick={() => setCategory(item)} className={`category-chip ${category === item ? "active" : ""}`} type="button" aria-pressed={category === item}>{item} <small>{item === "Semua" ? total : (categoryCounts[item] || 0)}</small></button>)}
