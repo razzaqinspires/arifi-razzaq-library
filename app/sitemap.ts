@@ -5,6 +5,7 @@ const routes = [
   "/projects",
   "/services",
   "/library",
+  "/search",
   "/journal",
   "/community",
   "/templates",
