@@ -21,6 +21,14 @@ Konten publik tidak dimaksudkan sebagai salinan catatan internal bisnis. Jangan 
 - Placeholder pencarian diperjelas agar pengguna tahu bahwa nama file dan isi ringkasan dossier juga dapat dicari.
 - Tidak mengubah skema database atau menambah dependency.
 
+## Yang berubah pada v0.16.0 — dossier-aware Library search
+
+- Memperluas pencarian Library agar mencakup ringkasan dossier, stack teknologi, catatan batas audit, dan nama file yang tercatat pada snapshot, bukan hanya nama/deskripsi/language/topics repository.
+- Memperbaiki pengurutan aktivitas terbaru agar memprioritaskan waktu push terakhir, dengan fallback ke waktu update metadata.
+- Menambahkan opsi pengurutan Stars terbanyak dan Fork terbanyak di katalog Library.
+- Memperjelas teks jumlah hasil agar sesuai dengan hasil pencarian yang sedang difilter.
+- Tidak mengubah skema PostgreSQL atau menambahkan dependency.
+
 ## Yang berubah pada v0.15.0 — professional repository dossier canvas
 
 - Merombak halaman `/next?repo=` menjadi dossier satu repository, bukan halaman detail yang diikuti daftar seluruh repository.
