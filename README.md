@@ -1,6 +1,6 @@
 # Arifi Razzaq Library — Projects, Products & Documentation
 
-**Versi: 0.15.1** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
+**Versi: 0.16.1** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
 
 Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, eksperimen, dan diskusi komunitas. Website ini mengembangkan Creator Library menjadi pusat proyek dan dokumentasi dengan area yang dipisahkan melalui navigasi khusus:
 
@@ -11,6 +11,16 @@ Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, 
 
 Konten publik tidak dimaksudkan sebagai salinan catatan internal bisnis. Jangan publikasikan modal, data pribadi, kredensial, token, password, konfigurasi privat, atau informasi pihak lain tanpa izin.
 
+
+## Yang berubah pada v0.16.1 — Lumóra product campaign and official brand link
+
+- Menambahkan foto produk Lumóra Lavender yang diperbarui pada `public/images/projects/lumora-lavender-razzaq-ventures.webp`.
+- Mengganti foto produk lama pada homepage dengan aset baru berformat WebP untuk pemuatan lebih ringan.
+- Menautkan monogram dan label induk Razzaq Ventures ke domain Vercel resmi `https://razzaq-ventures-platform.vercel.app/`, yang ditemukan pada daftar domain production Vercel dan berstatus verified.
+- Memisahkan CTA pembelian Lumóra di Shopee dari CTA situs resmi Razzaq Ventures.
+- Menambahkan tautan dokumentasi teknis platform yang benar-benar ada, yaitu `docs/ARCHITECTURE.md` pada repository `razzaq-ventures-platform`; tidak membuat URL halaman `/docs` yang belum terbukti tersedia.
+- Dokumentasi platform menjelaskan webhook integrasi sebagai scaffold validasi saja; situs showcase tidak mengklaim integrasi WhatsApp production sudah aktif.
+- Tidak mengubah skema database atau menambahkan dependency.
 
 ## Yang berubah pada v0.15.1 — consistent Library search and category counts
 
