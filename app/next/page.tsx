@@ -145,7 +145,7 @@ export default async function NextArchivePage({ searchParams }: { searchParams: 
           <Link href={backHref} className="dossier-back-link"><span>←</span><span><small>KEMBALI KE</small><strong>Library Repository</strong></span></Link>
           <div className="dossier-neighbor-links">
             {previousRepo ? <Link href={`/next?repo=${encodeURIComponent(previousRepo.name)}&from=library&category=${encodeURIComponent(category)}`} className="dossier-neighbor dossier-previous"><small>SEBELUMNYA · {category.toUpperCase()}</small><strong>← {previousRepo.name}</strong></Link> : <span className="dossier-neighbor is-disabled"><small>SEBELUMNYA</small><strong>Awal kategori</strong></span>}
-            {nextRepo ? <Link href={`/next?repo=${encodeURIComponent(nextRepo.name)}&from=library`} className="dossier-neighbor dossier-next"><small>BERIKUTNYA · {category.toUpperCase()}</small><strong>{nextRepo.name} →</strong></Link> : <span className="dossier-neighbor is-disabled"><small>BERIKUTNYA</small><strong>Akhir kategori</strong></span>}
+            {nextRepo ? <Link href={`/next?repo=${encodeURIComponent(nextRepo.name)}&from=library&category=${encodeURIComponent(category)}`} className="dossier-neighbor dossier-next"><small>BERIKUTNYA · {category.toUpperCase()}</small><strong>{nextRepo.name} →</strong></Link> : <span className="dossier-neighbor is-disabled"><small>BERIKUTNYA</small><strong>Akhir kategori</strong></span>}
           </div>
           <span className="dossier-position">{currentIndex + 1} / {categoryPeers.length} dalam kategori</span>
         </nav>
