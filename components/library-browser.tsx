@@ -19,8 +19,8 @@ type Repository = {
   updated_at?: string | null;
 };
 
-export function LibraryBrowser({ initialCategory = "Semua" }: { initialCategory?: string }) {
-  const [query, setQuery] = useState("");
+export function LibraryBrowser({ initialCategory = "Semua", initialQuery = "" }: { initialCategory?: string; initialQuery?: string }) {
+  const [query, setQuery] = useState(initialQuery);
   const [category, setCategory] = useState(initialCategory);
   const [sort, setSort] = useState("name");
   const [repositories, setRepositories] = useState<Repository[]>([]);
