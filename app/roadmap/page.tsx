@@ -6,13 +6,14 @@ const available = [
   ["Library & Work Journal", "Area publik untuk rilis, dokumentasi, catatan proses, dan diskusi.", "Tersedia"],
   ["Responsive navigation", "Navigasi internal dengan menu mobile yang dapat diakses pada berbagai ukuran layar.", "Tersedia"],
   ["Command Search", "Pencarian dan navigasi cepat melalui tombol header, Ctrl/⌘ + K, atau tombol slash. Pencarian dapat diteruskan ke katalog repository Library.", "Tersedia"],
-  ["SearchAction metadata", "Structured data WebSite dan SearchAction untuk jalur pencarian Library.", "Tersedia"],
+  ["SearchAction metadata", "Structured data WebSite dan SearchAction untuk halaman pencarian publik.", "Tersedia"],
+  ["Unified Search", "Pencarian terpadu untuk repository publik, jurnal dan komunitas yang dipublikasikan, serta rilis Library.", "Tersedia"],
 ];
 
 const planned = [
   ["Media publishing pipeline", "Aktivasi upload gambar/video ke repository GitHub media setelah repository publik dan token fine-grained tersedia."],
   ["Quality and accessibility pass", "Audit keyboard navigation, kontras, metadata, empty states, dan pengalaman mobile lintas halaman."],
-  ["Library search expansion", "Perluasan pencarian ke jurnal, template, dan konten publik lain setelah indeks konten tersedia."],
+  ["Library search expansion", "Perluasan pencarian ke isi file sumber, template, dan dokumentasi teknis setelah indeks konten terkurasi tersedia."],
   ["Content operations", "Alur editorial untuk draft, review, publikasi, dan catatan perubahan yang lebih terstruktur."],
 ];
 
