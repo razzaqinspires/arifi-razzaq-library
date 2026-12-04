@@ -1,6 +1,6 @@
 # Arifi Razzaq Library — Projects, Products & Documentation
 
-**Versi: 0.12.0** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
+**Versi: 0.13.0** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
 
 Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, eksperimen, dan diskusi komunitas. Website ini mengembangkan Creator Library menjadi pusat proyek dan dokumentasi dengan area yang dipisahkan melalui navigasi khusus:
 
@@ -11,6 +11,16 @@ Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, 
 
 Konten publik tidak dimaksudkan sebagai salinan catatan internal bisnis. Jangan publikasikan modal, data pribadi, kredensial, token, password, konfigurasi privat, atau informasi pihak lain tanpa izin.
 
+
+## Yang berubah pada v0.13.0 — brand asset completion and adaptive theme
+
+- Mengganti placeholder huruf "RV" pada hero dengan aset monogram Razzaq Ventures berbasis vector yang diturunkan dari artwork monogram brand yang sudah tersedia.
+- Menambahkan ikon SVG konsisten pada kartu Workspace Navigator untuk proyek, engineering archive, library, dan jurnal.
+- Menambahkan kontrol tema di navigation bar dengan tiga preferensi: Otomatis, Terang, dan Gelap.
+- Mode Otomatis menggunakan jam lokal dan zona waktu browser/perangkat pengunjung: terang pukul 06.00–17.59 dan gelap pukul 18.00–05.59. Preferensi manual disimpan di localStorage; mode otomatis diperiksa ulang setiap menit dan saat tab aktif kembali.
+- Menambahkan bootstrap tema sebelum interaksi untuk mengurangi kilatan tema yang salah saat halaman dimuat, serta memperbarui warna browser status bar.
+- Memperluas token warna dan komponen dark mode pada navigasi, hero, kartu, formulir, library, jurnal, dan footer.
+- Tidak menggunakan layanan geolokasi atau mengirim zona waktu pengguna ke server; penghitungan dilakukan di browser berdasarkan waktu lokal perangkat.
 
 ## Yang berubah pada v0.12.0 — workspace navigator and platform roadmap
 
