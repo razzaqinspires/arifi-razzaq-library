@@ -1,6 +1,6 @@
 # Arifi Razzaq Library — Projects, Products & Documentation
 
-**Versi: 0.14.1** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
+**Versi: 0.15.0** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
 
 Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, eksperimen, dan diskusi komunitas. Website ini mengembangkan Creator Library menjadi pusat proyek dan dokumentasi dengan area yang dipisahkan melalui navigasi khusus:
 
@@ -11,6 +11,18 @@ Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, 
 
 Konten publik tidak dimaksudkan sebagai salinan catatan internal bisnis. Jangan publikasikan modal, data pribadi, kredensial, token, password, konfigurasi privat, atau informasi pihak lain tanpa izin.
 
+
+## Yang berubah pada v0.15.0 — professional repository dossier canvas
+
+- Merombak halaman `/next?repo=` menjadi dossier satu repository, bukan halaman detail yang diikuti daftar seluruh repository.
+- Memecah identitas repository, metrik, ringkasan teknis, profil, klasifikasi, source snapshot, status peninjauan, provenance, dan batas audit ke dalam kartu terpisah yang responsif.
+- Menampilkan metadata yang tersedia dari manifest: repository ID, kategori, visibility, branch, ukuran, bahasa, license, stars, forks, tanggal dibuat/diubah/push terakhir, topics, dan status archive.
+- Menghubungkan file snapshot dengan Git blob SHA dari dossier jika referensi tersedia; daftar file yang ditinjau dibedakan dari file yang benar-benar tersimpan.
+- Menambahkan navigasi kembali ke Library dan tombol sebelumnya/berikutnya yang hanya menelusuri repository publik dalam kategori yang sama.
+- Menghapus daftar penuh repository di bagian bawah dossier agar pengguna tidak perlu scroll melewati katalog berulang.
+- Menyamakan klasifikasi kategori antara katalog Library, filter kategori, dan navigasi dossier menggunakan satu helper bersama yang juga mempertimbangkan ringkasan dossier.
+- Menegaskan batas verifikasi: README atau source snapshot tidak berarti runtime, keamanan, lisensi, dan deployment sudah diaudit.
+- Tidak menambahkan dependency atau mengubah skema database.
 
 ## Yang berubah pada v0.14.0 — service-first homepage and brand storefront
 
