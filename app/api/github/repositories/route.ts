@@ -11,6 +11,7 @@ type RepositoryRecord = {
   size_kb: number; archived: boolean; url: string; description?: string | null;
   language?: string | null; topics?: string[]; audit_status?: string;
   source_archive_status?: string; inventory_status?: string; updated_at?: string | null;
+  pushed_at?: string | null; stargazers_count?: number; forks_count?: number;
 };
 type DossierRecord = { name: string; summary?: string; stack?: string; files?: string[]; limits?: string };
 const dossierByName = new Map((dossierIndex.dossiers as DossierRecord[]).map((dossier) => [dossier.name.toLowerCase(), dossier]));
