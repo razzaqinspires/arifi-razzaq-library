@@ -67,12 +67,12 @@ function savePreference(preference: ThemePreference) {
 }
 
 export function ThemeToggle() {
-  const preference = useSyncExternalStore(
+  const preference = useSyncExternalStore<ThemePreference>(
     subscribePreference,
     getPreferenceSnapshot,
     () => "auto"
   );
-  const resolvedTheme = useSyncExternalStore(
+  const resolvedTheme = useSyncExternalStore<ResolvedTheme>(
     subscribeTheme,
     getThemeSnapshot,
     () => "light"
