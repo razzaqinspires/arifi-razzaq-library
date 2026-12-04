@@ -1,6 +1,6 @@
 # Arifi Razzaq Library — Projects, Products & Documentation
 
-**Versi: 0.16.2** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
+**Versi: 0.17.0** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
 
 Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, eksperimen, dan diskusi komunitas. Website ini mengembangkan Creator Library menjadi pusat proyek dan dokumentasi dengan area yang dipisahkan melalui navigasi khusus:
 
@@ -11,6 +11,17 @@ Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, 
 
 Konten publik tidak dimaksudkan sebagai salinan catatan internal bisnis. Jangan publikasikan modal, data pribadi, kredensial, token, password, konfigurasi privat, atau informasi pihak lain tanpa izin.
 
+
+## Yang berubah pada v0.17.0 — Command Search, responsive navigation, dan SEO signals
+
+- Mengganti navigasi mobile yang sebelumnya menyisakan tautan terpotong dengan menu responsif, deskripsi tautan, penanda halaman aktif, dan akses akun.
+- Menambahkan Command Search global dari header, dengan pintasan `Ctrl/⌘ + K` atau tombol `/` ketika fokus tidak berada di kolom teks.
+- Menambahkan pencarian halaman dan jalur langsung untuk mencari repository melalui Library.
+- Menghubungkan parameter `/library?q=...` ke input pencarian katalog agar pencarian dari Command Search langsung dijalankan.
+- Menambahkan structured data Schema.org untuk Organization dan WebSite, termasuk SearchAction ke katalog Library.
+- Memperbarui roadmap untuk memisahkan kemampuan yang sudah tersedia dari pencarian lintas-jurnal yang masih memerlukan indeks.
+- Menyempurnakan permukaan hero, state fokus keyboard, menu mobile, dialog pencarian, dan kompatibilitas dark/light theme.
+- Tidak menambahkan dependency runtime atau mengubah skema database.
 
 ## Yang berubah pada v0.16.2 — category restore without cascading state
 
