@@ -1,11 +1,14 @@
-import type { Metadata, Viewport } from "next";
+import type { Metadata } from "next";
 import type { ReactNode } from "react";
+import Script from "next/script";
 import "./globals.css";
 import { SiteHeader } from "@/components/site-header";
 import { SiteFooter } from "@/components/site-footer";
 
 const siteTitle = "Arifi Razzaq Library — Projects, Products & Documentation";
 const siteDescription = "Pusat proyek, produk digital, dokumentasi teknis, layanan, dan rekam jejak pengembangan Arifi Razzaq bersama Razzaq Ventures.";
+
+const themeBootstrap = `(function(){try{var p=localStorage.getItem("arifi-library-theme")||"auto";var h=new Date().getHours();var t=(p==="light"||p==="dark")?p:((h>=18||h<6)?"dark":"light");document.documentElement.dataset.theme=t;document.documentElement.dataset.themePreference=p;}catch(e){var h=new Date().getHours();document.documentElement.dataset.theme=(h>=18||h<6)?"dark":"light";}})();`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://arifi-razzaq-library.vercel.app"),
@@ -35,8 +38,9 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true }
 };
 
-export const viewport: Viewport = { themeColor: "#101216", colorScheme: "light" };
-
 export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
-  return <html lang="id"><body><SiteHeader />{children}<SiteFooter /></body></html>;
+  return <html lang="id"><head><meta name="theme-color" content="#f5f6f3"/></head><body>
+    <Script id="theme-bootstrap" strategy="beforeInteractive">{themeBootstrap}</Script>
+    <SiteHeader />{children}<SiteFooter />
+  </body></html>;
 }
