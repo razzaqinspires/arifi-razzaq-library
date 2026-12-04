@@ -1,0 +1,15 @@
+{
+  "id": "/",
+  "name": "Arifi Razzaq Library",
+  "short_name": "AR Library",
+  "description": "Projects, products, documentation, and digital work archive.",
+  "lang": "id",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#101216",
+  "theme_color": "#101216",
+  "icons": [
+    { "src": "/brand/arifi-razzaq-monogram.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
