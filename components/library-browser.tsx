@@ -19,9 +19,9 @@ type Repository = {
   updated_at?: string | null;
 };
 
-export function LibraryBrowser() {
+export function LibraryBrowser({ initialCategory = "Semua" }: { initialCategory?: string }) {
   const [query, setQuery] = useState("");
-  const [category, setCategory] = useState("Semua");
+  const [category, setCategory] = useState(initialCategory);
   const [sort, setSort] = useState("name");
   const [repositories, setRepositories] = useState<Repository[]>([]);
   const [categories, setCategories] = useState<string[]>([]);
@@ -88,7 +88,7 @@ export function LibraryBrowser() {
               <div className="project-card-meta"><span className="project-type">{repo.category} · {repo.language || "Bahasa belum terdeteksi"}</span><span className="project-status">{auditLabel(repo)}</span></div>
               <h3>{repo.name}</h3>
               <p>{repo.description || repo.full_name} · {repo.default_branch} · {Number(repo.size_kb || 0).toLocaleString("id-ID")} KB{repo.archived ? " · Archived" : ""}</p>
-              <Link className="project-link" href={`/next?repo=${encodeURIComponent(repo.name)}`}>Buka dossier dan source archive <span>→</span></Link>
+              <Link className="project-link" href={`/next?repo=${encodeURIComponent(repo.name)}&from=library&category=${encodeURIComponent(category)}`}>Buka dossier dan source archive <span>→</span></Link>
             </div>
           </article>)}
         </div>
