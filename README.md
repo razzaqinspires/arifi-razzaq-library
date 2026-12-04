@@ -1,6 +1,6 @@
 # Arifi Razzaq Library — Projects, Products & Documentation
 
-**Versi: 0.11.0** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
+**Versi: 0.12.0** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
 
 Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, eksperimen, dan diskusi komunitas. Website ini mengembangkan Creator Library menjadi pusat proyek dan dokumentasi dengan area yang dipisahkan melalui navigasi khusus:
 
@@ -11,6 +11,15 @@ Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, 
 
 Konten publik tidak dimaksudkan sebagai salinan catatan internal bisnis. Jangan publikasikan modal, data pribadi, kredensial, token, password, konfigurasi privat, atau informasi pihak lain tanpa izin.
 
+
+## Yang berubah pada v0.12.0 — workspace navigator and platform roadmap
+
+- Menambahkan Workspace Navigator pada homepage sebagai titik masuk terstruktur menuju proyek, engineering archive internal `/next`, Library publik, dan Jurnal Kerja.
+- Menambahkan halaman `/roadmap` untuk menjelaskan area peningkatan platform, membedakan fitur yang sudah tersedia, pekerjaan lanjutan, dan prasyarat operasional yang belum terpenuhi.
+- Memperjelas hierarki visual homepage dengan kartu navigasi responsif, status hover/focus, dan tautan internal same-tab berbasis Next.js Link.
+- Tidak menambahkan dependency runtime atau mengubah skema database/API pada rilis ini.
+- Upload media GitHub tetap berstatus menunggu repository media publik dan token scoped; halaman roadmap tidak menyatakan fitur tersebut aktif.
+- Status build dan deployment harus diverifikasi melalui hasil Vercel setelah commit ini.
 
 ## Penyempurnaan identitas visual dan kesiapan web
 
