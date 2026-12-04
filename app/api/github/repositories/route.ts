@@ -12,7 +12,7 @@ type RepositoryRecord = {
   language?: string | null; topics?: string[]; audit_status?: string;
   source_archive_status?: string; inventory_status?: string; updated_at?: string | null;
 };
-type DossierRecord = { name: string; summary?: string; stack?: string; files?: string[] };
+type DossierRecord = { name: string; summary?: string; stack?: string; files?: string[]; limits?: string };
 const dossierByName = new Map((dossierIndex.dossiers as DossierRecord[]).map((dossier) => [dossier.name.toLowerCase(), dossier]));
 
 export async function GET(request: Request) {
@@ -33,7 +33,7 @@ export async function GET(request: Request) {
     return !q || haystack.includes(q);
   });
   const filtered = searchable.filter((repo) => category === "Semua" || repo.category === category);
-  filtered.sort((a, b) => sort === "size" ? (b.size_kb || 0) - (a.size_kb || 0) : sort === "updated" ? String(b.updated_at || "").localeCompare(String(a.updated_at || "")) : a.name.localeCompare(b.name));
+  filtered.sort((a, b) => sort === "size" ? (b.size_kb || 0) - (a.size_kb || 0) : sort === "updated" ? String(b.pushed_at || b.updated_at || "").localeCompare(String(a.pushed_at || a.updated_at || "")) : sort === "stars" ? (b.stargazers_count || 0) - (a.stargazers_count || 0) : sort === "forks" ? (b.forks_count || 0) - (a.forks_count || 0) : a.name.localeCompare(b.name));
   const categories = Array.from(new Set(all.map((repo) => repo.category))).sort();
   const categoryCounts = Object.fromEntries(categories.map((name) => [name, searchable.filter((repo) => repo.category === name).length]));
   return Response.json({
