@@ -31,8 +31,6 @@ export function LibraryBrowser({ initialCategory = "Semua" }: { initialCategory?
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
 
-  useEffect(() => { setCategory(initialCategory); }, [initialCategory]);
-
   useEffect(() => {
     const controller = new AbortController();
     const timer = window.setTimeout(async () => {
