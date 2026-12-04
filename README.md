@@ -1,6 +1,6 @@
 # Arifi Razzaq Library — Projects, Products & Documentation
 
-**Versi: 0.13.0** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
+**Versi: 0.14.0** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
 
 Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, eksperimen, dan diskusi komunitas. Website ini mengembangkan Creator Library menjadi pusat proyek dan dokumentasi dengan area yang dipisahkan melalui navigasi khusus:
 
@@ -11,6 +11,16 @@ Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, 
 
 Konten publik tidak dimaksudkan sebagai salinan catatan internal bisnis. Jangan publikasikan modal, data pribadi, kredensial, token, password, konfigurasi privat, atau informasi pihak lain tanpa izin.
 
+
+## Yang berubah pada v0.14.0 — service-first homepage and brand storefront
+
+- Menghapus showcase homepage yang mencampur daftar proyek internal, prototype, bot, dan aplikasi dengan penawaran jasa kepada calon klien.
+- Menggantinya dengan kategori layanan interaktif: Website Development, AI & Automation, Digital Product & Commerce, dan Maintenance & Support.
+- Kategori Website menampilkan portofolio yang sudah live. Saat ini hanya HERU BALI TOUR yang ditampilkan sebagai satu-satunya contoh website publik; seluruh kartu pratinjau mengarah langsung ke website, bukan ke halaman daftar proyek.
+- Kategori layanan lain menampilkan ruang lingkup dan tautan konsultasi WhatsApp; tidak menampilkan contoh proyek yang belum dipublikasikan.
+- Menambahkan feature brand LUMÓRA dari Razzaq Ventures dengan visual candle, keterangan Lavender, soy wax, 85 g, dan tautan menuju listing produk Shopee.
+- Register proyek teknis tetap tersedia pada halaman /projects; homepage kini lebih berorientasi pada penawaran layanan dan brand produk.
+- Tidak ada dependency baru atau perubahan skema PostgreSQL.
 
 ## Yang berubah pada v0.13.0 — brand asset completion and adaptive theme
 
