@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
+<title id="title">Arifi Razzaq monogram</title><desc id="desc">Elegant AR monogram in charcoal with a gold accent.</desc>
+<rect x="2" y="2" width="116" height="116" rx="22" fill="#101216"/>
+<path d="M26 88 49 30h12l23 58H71l-5-14H44l-5 14zm22-25h14L55 43z" fill="#f4f1e9"/>
+<path d="M67 30h12c15 0 23 8 23 21 0 10-5 17-14 20l15 17H87L67 64h13c7 0 11-4 11-12s-4-11-12-11H67z" fill="#d8b66f"/>
+<path d="M18 101h84" stroke="#d8b66f" stroke-width="1.5"/>
+<path d="m101 14 2.2 5.8 5.8 2.2-5.8 2.2-2.2 5.8-2.2-5.8-5.8-2.2 5.8-2.2z" fill="#d8b66f"/>
+</svg>
