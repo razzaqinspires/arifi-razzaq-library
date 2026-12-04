@@ -1079,7 +1079,7 @@ html[data-theme="dark"] .command-library-search{background:var(--surface-soft);b
 .unified-result-type{font-size:9px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
 .unified-result-card strong{font-size:19px;letter-spacing:-.025em}
 .unified-result-card p{margin:0;color:var(--muted);font-size:13px;line-height:1.65}
-.unified-result-open{margin-top:6px;color:var(--sage-strong);font-size:12px;font-weight:800}
+.unified-result-open{margin-top:6px;color:var(--sage-dark);font-size:12px;font-weight:800}
 .unified-search-loading{display:grid;gap:10px}
 .unified-search-loading i{display:block;height:90px;border-radius:15px;background:var(--surface-soft);border:1px solid var(--line);animation:unified-pulse 1.2s ease-in-out infinite alternate}
 @keyframes unified-pulse{from{opacity:.55}to{opacity:1}}
