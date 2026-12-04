@@ -31,3 +31,12 @@ WhatsApp: +62 831-9390-5842
 ## Public display policy
 
 Do not publish third-party service consoles as portfolio work. Do not list hosting providers or database vendors as Razzaq Ventures-owned systems. Operational credentials, private project configuration, and internal console URLs remain in private technical documentation only.
+
+
+## Razzaq Ventures official platform
+
+- Production website: https://razzaq-ventures-platform.vercel.app/
+- Platform source: https://github.com/razzaqinspires/razzaq-ventures-platform
+- Technical architecture notes: https://github.com/razzaqinspires/razzaq-ventures-platform/blob/main/docs/ARCHITECTURE.md
+- LUMÓRA is listed in the platform venture catalogue as an active brand under Aroma & lifestyle; its product list includes the Lavender aromatherapy candle.
+- The domain is attached to the Vercel project `razzaq-ventures-platform` and was returned as verified by the Vercel project-domain inventory. A later deployment record is in error state, so the domain reference is verified but the latest source deployment should not be described as a successful build.
