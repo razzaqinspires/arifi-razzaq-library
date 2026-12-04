@@ -74,7 +74,6 @@ export function ThemeToggle() {
   }, [preference, ready]);
 
   const cyclePreference = () => setPreference((current) => nextPreference[current]);
-  const timezone = Intl.DateTimeFormat().resolvedOptions().timeZone || "waktu lokal perangkat";
   const currentMode = resolvedTheme === "dark" ? "gelap" : "terang";
 
   return (
@@ -83,7 +82,7 @@ export function ThemeToggle() {
       type="button"
       onClick={cyclePreference}
       aria-label={`Tema ${preferenceLabel[preference]}, tampilan saat ini ${currentMode}. Ganti ke ${preferenceLabel[nextPreference[preference]]}.`}
-      title={`Mode ${preferenceLabel[preference]} · ${timezone} · klik untuk mengganti mode`}
+      title={`Mode ${preferenceLabel[preference]} mengikuti waktu lokal perangkat · klik untuk mengganti mode`}
     >
       <span className="theme-toggle-icon" aria-hidden="true">
         {resolvedTheme === "dark" ? (
