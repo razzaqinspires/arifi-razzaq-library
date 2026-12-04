@@ -26,6 +26,7 @@ export function LibraryBrowser() {
   const [repositories, setRepositories] = useState<Repository[]>([]);
   const [categories, setCategories] = useState<string[]>([]);
   const [total, setTotal] = useState(0);
+  const [categoryCounts, setCategoryCounts] = useState<Record<string, number>>({});
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
 
@@ -44,6 +45,7 @@ export function LibraryBrowser() {
         setRepositories(data.repositories || []);
         setCategories(data.categories || []);
         setTotal(data.total || 0);
+        setCategoryCounts(data.categoryCounts || {});
       } catch (err) {
         if (err instanceof Error && err.name !== "AbortError") setError(err.message);
       } finally {
@@ -65,16 +67,16 @@ export function LibraryBrowser() {
     <section className="library-section" id="library">
       <div className="section-heading">
         <div><span className="eyebrow">GITHUB REPOSITORY ARCHIVE</span><h2>Jelajahi library<span className="accent-dot">.</span></h2><p>Inventaris repository GitHub publik milik Razzaq Ventures dan Arifi Razzaq. Cari berdasarkan nama, bahasa, kategori, atau status arsip.</p></div>
-        <div className="library-count"><strong>{loading ? "—" : total.toString().padStart(3, "0")}</strong><span>REPOSITORY PUBLIK</span></div>
+        <div className="library-count"><strong>{loading ? "—" : (category === "Semua" ? total : (categoryCounts[category] || 0)).toString().padStart(3, "0")}</strong><span>{category === "Semua" ? "REPOSITORY PUBLIK" : category.toUpperCase()}</span></div>
       </div>
       <div className="library-controls">
         <label className="search-box"><span className="search-icon">⌕</span><input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Cari nama repository, bahasa, atau kata kunci..." aria-label="Cari repository" /></label>
         <label className="sort-control"><span>Urutkan</span><select value={sort} onChange={(event) => setSort(event.target.value)} aria-label="Urutkan repository"><option value="name">Nama A–Z</option><option value="updated">Terbaru diperbarui</option><option value="size">Ukuran source terbesar</option></select></label>
       </div>
       <div className="category-row" aria-label="Filter kategori">
-        {["Semua", ...categories].map((item) => <button key={item} onClick={() => setCategory(item)} className={`category-chip ${category === item ? "active" : ""}`} type="button" aria-pressed={category === item}>{item}</button>)}
+        {["Semua", ...categories].map((item) => <button key={item} onClick={() => setCategory(item)} className={`category-chip ${category === item ? "active" : ""}`} type="button" aria-pressed={category === item}>{item} <small>{item === "Semua" ? total : (categoryCounts[item] || 0)}</small></button>)}
       </div>
-      <div className="library-result-line"><span>{loading ? "Memuat inventaris GitHub..." : `${repositories.length} dari ${total} repository publik`}</span><span>INVENTARIS SINKRON · GITHUB</span></div>
+      <div className="library-result-line"><span>{loading ? "Memuat inventaris GitHub..." : `${repositories.length} repository dalam kategori ${category}`}</span><span>INVENTARIS SINKRON · GITHUB</span></div>
       {error ? <div className="state-panel error-panel"><strong>Inventaris belum tersedia</strong><p>{error}</p></div> : loading ? (
         <div className="release-grid">{[1,2,3].map((n)=><div className="release-skeleton" key={n}><div/><i/><i/></div>)}</div>
       ) : repositories.length === 0 ? (
