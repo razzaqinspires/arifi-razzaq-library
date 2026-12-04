@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
+import type { FormEvent } from "react";
 import { ThemeToggle } from "@/components/theme-toggle";
 
 const navItems = [
@@ -79,7 +80,7 @@ export function SiteHeader() {
     window.requestAnimationFrame(() => searchButtonRef.current?.focus());
   };
 
-  const submitSearch = (event: React.FormEvent<HTMLFormElement>) => {
+  const submitSearch = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     const value = query.trim();
     router.push(value ? "/library?q=" + encodeURIComponent(value) : "/library");
