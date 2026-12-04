@@ -39,7 +39,7 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
-  return <html lang="id"><head><meta name="theme-color" content="#f5f6f3"/></head><body>
+  return <html lang="id" suppressHydrationWarning><head><meta name="theme-color" content="#f5f6f3"/></head><body>
     <Script id="theme-bootstrap" strategy="beforeInteractive">{themeBootstrap}</Script>
     <SiteHeader />{children}<SiteFooter />
   </body></html>;
