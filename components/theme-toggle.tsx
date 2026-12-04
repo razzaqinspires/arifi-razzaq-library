@@ -1,16 +1,13 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useSyncExternalStore } from "react";
 
 type ThemePreference = "auto" | "light" | "dark";
 type ResolvedTheme = "light" | "dark";
 
 const THEME_STORAGE_KEY = "arifi-library-theme";
-
-function automaticTheme(): ResolvedTheme {
-  const localHour = new Date().getHours();
-  return localHour >= 18 || localHour < 6 ? "dark" : "light";
-}
+const PREFERENCE_EVENT = "arifi-library-preference-change";
+const THEME_EVENT = "arifi-library-theme-change";
 
 const nextPreference: Record<ThemePreference, ThemePreference> = {
   auto: "light",
@@ -24,56 +21,83 @@ const preferenceLabel: Record<ThemePreference, string> = {
   dark: "Gelap"
 };
 
+function automaticTheme(): ResolvedTheme {
+  const localHour = new Date().getHours();
+  return localHour >= 18 || localHour < 6 ? "dark" : "light";
+}
+
+function getPreferenceSnapshot(): ThemePreference {
+  const value = document.documentElement.dataset.themePreference;
+  return value === "light" || value === "dark" ? value : "auto";
+}
+
+function getThemeSnapshot(): ResolvedTheme {
+  return document.documentElement.dataset.theme === "dark" ? "dark" : "light";
+}
+
+function subscribePreference(onChange: () => void) {
+  window.addEventListener(PREFERENCE_EVENT, onChange);
+  return () => window.removeEventListener(PREFERENCE_EVENT, onChange);
+}
+
+function subscribeTheme(onChange: () => void) {
+  window.addEventListener(THEME_EVENT, onChange);
+  return () => window.removeEventListener(THEME_EVENT, onChange);
+}
+
+function applyPreference(preference: ThemePreference) {
+  const resolvedTheme = preference === "auto" ? automaticTheme() : preference;
+  document.documentElement.dataset.theme = resolvedTheme;
+  document.documentElement.dataset.themePreference = preference;
+  document.querySelector('meta[name="theme-color"]')?.setAttribute(
+    "content",
+    resolvedTheme === "dark" ? "#101512" : "#f5f6f3"
+  );
+  window.dispatchEvent(new Event(PREFERENCE_EVENT));
+  window.dispatchEvent(new Event(THEME_EVENT));
+}
+
+function savePreference(preference: ThemePreference) {
+  try {
+    window.localStorage.setItem(THEME_STORAGE_KEY, preference);
+  } catch {
+    // Theme selection remains active for the current page session.
+  }
+  applyPreference(preference);
+}
+
 export function ThemeToggle() {
-  const [preference, setPreference] = useState<ThemePreference>("auto");
-  const [resolvedTheme, setResolvedTheme] = useState<ResolvedTheme>("light");
-  const [ready, setReady] = useState(false);
+  const preference = useSyncExternalStore(
+    subscribePreference,
+    getPreferenceSnapshot,
+    () => "auto"
+  );
+  const resolvedTheme = useSyncExternalStore(
+    subscribeTheme,
+    getThemeSnapshot,
+    () => "light"
+  );
 
   useEffect(() => {
-    try {
-      const stored = window.localStorage.getItem(THEME_STORAGE_KEY);
-      if (stored === "light" || stored === "dark" || stored === "auto") {
-        setPreference(stored);
-      }
-    } catch {
-      // The automatic time-based mode remains available when storage is blocked.
-    }
-    setReady(true);
-  }, []);
-
-  useEffect(() => {
-    if (!ready) return;
-
-    const applyTheme = () => {
-      const resolved = preference === "auto" ? automaticTheme() : preference;
-      document.documentElement.dataset.theme = resolved;
-      document.documentElement.dataset.themePreference = preference;
-      document.querySelector('meta[name="theme-color"]')?.setAttribute(
-        "content",
-        resolved === "dark" ? "#101512" : "#f5f6f3"
-      );
-      setResolvedTheme(resolved);
+    const refreshAutomaticTheme = () => {
+      if (getPreferenceSnapshot() === "auto") applyPreference("auto");
     };
 
-    applyTheme();
-    const interval = window.setInterval(applyTheme, 60_000);
-    window.addEventListener("focus", applyTheme);
-    document.addEventListener("visibilitychange", applyTheme);
-
-    try {
-      window.localStorage.setItem(THEME_STORAGE_KEY, preference);
-    } catch {
-      // Theme still works for this page session without persistent storage.
-    }
+    const interval = window.setInterval(refreshAutomaticTheme, 60_000);
+    window.addEventListener("focus", refreshAutomaticTheme);
+    document.addEventListener("visibilitychange", refreshAutomaticTheme);
 
     return () => {
       window.clearInterval(interval);
-      window.removeEventListener("focus", applyTheme);
-      document.removeEventListener("visibilitychange", applyTheme);
+      window.removeEventListener("focus", refreshAutomaticTheme);
+      document.removeEventListener("visibilitychange", refreshAutomaticTheme);
     };
-  }, [preference, ready]);
+  }, []);
 
-  const cyclePreference = () => setPreference((current) => nextPreference[current]);
+  const cyclePreference = () => {
+    savePreference(nextPreference[preference]);
+  };
+
   const currentMode = resolvedTheme === "dark" ? "gelap" : "terang";
 
   return (
