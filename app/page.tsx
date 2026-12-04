@@ -2,6 +2,13 @@ import Link from "next/link";
 import { LibraryBrowser } from "@/components/library-browser";
 import { BusinessShowcase } from "@/components/business-showcase";
 
+const workspaceLinks = [
+  { number: "01", title: "Project portfolio", description: "Lihat produk, eksperimen, dan sistem yang sedang dikembangkan.", href: "/projects", label: "Jelajahi proyek" },
+  { number: "02", title: "Engineering archive", description: "Telusuri repository, source snapshot, dan dossier teknis internal.", href: "/next", label: "Buka engineering archive" },
+  { number: "03", title: "Knowledge library", description: "Akses dokumentasi, panduan, script, dan rilis yang siap dibagikan.", href: "/library", label: "Telusuri library" },
+  { number: "04", title: "Work journal", description: "Ikuti catatan proses, keputusan teknis, dan perkembangan proyek.", href: "/journal", label: "Baca jurnal" },
+];
+
 export default function HomePage() {
   return <main>
     <section className="hero-section library-hero"><div className="shell hero-content"><div className="hero-copy">
@@ -13,6 +20,10 @@ export default function HomePage() {
       <div className="hero-note"><span className="hero-note-mark">RV</span><span><strong>Digital solutions, products & innovation</strong><small>PROJECTS · PRODUCTS · DOCUMENTATION</small></span></div>
     </div><div className="hero-visual hero-library-image"><img src="/images/library-workspace.jpg" alt="Visual ruang kerja digital Arifi Razzaq Library"/></div></div><div className="hero-footer shell"><span>PROJECT ARCHIVE · OPEN TEMPLATES · TECHNICAL NOTES</span><span>RAZZAQ VENTURES <b>•</b> INDONESIA</span></div></section>
     <div className="shell"><div className="home-tabs"><Link href="/projects">Proyek & Portofolio</Link><Link href="/services">Layanan Profesional</Link><Link href="/library">File & Dokumentasi</Link><Link href="/journal">Rekam Jejak</Link><Link href="/community">Komunitas</Link><Link href="/templates">Template Terbuka</Link></div></div>
+    <section className="workspace-hub shell" aria-labelledby="workspace-heading">
+      <div className="workspace-heading"><div><span className="eyebrow">WORKSPACE NAVIGATOR · 2026</span><h2 id="workspace-heading">Satu ruang untuk seluruh alur kerja.</h2><p>Masuk langsung ke area kerja berdasarkan hal yang ingin ditelusuri.</p></div><Link className="workspace-index-link" href="/roadmap">Lihat pengembangan platform ↗</Link></div>
+      <div className="workspace-grid">{workspaceLinks.map((item)=><article className="workspace-card" key={item.number}><span className="workspace-number">{item.number}</span><h3>{item.title}</h3><p>{item.description}</p><Link href={item.href}>{item.label} <span>→</span></Link></article>)}</div>
+    </section>
     <BusinessShowcase />
     <section className="library-home shell"><div className="section-heading"><div><span className="eyebrow">PUBLIC FILE ARCHIVE</span><h2>Library & dokumentasi terbuka.</h2><p>Source code, panduan, skrip, dan rilis yang memang disiapkan untuk dibagikan.</p></div><Link className="text-button" href="/library">Buka seluruh library ↗</Link></div><LibraryBrowser /></section>
     <section className="home-service-strip"><div className="shell home-service-inner"><div><span className="eyebrow">RAZZAQ VENTURES · DIGITAL SERVICES</span><h2>Butuh website atau solusi digital?</h2><p>Konsultasikan kebutuhan bisnis, ruang lingkup, dan target proyek sebelum penawaran dibuat.</p></div><Link href="/services" className="button-primary">Lihat layanan <span>↗</span></Link></div></section>
