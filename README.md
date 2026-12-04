@@ -1,6 +1,6 @@
 # Arifi Razzaq Library — Projects, Products & Documentation
 
-**Versi: 0.16.1** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
+**Versi: 0.16.2** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
 
 Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, eksperimen, dan diskusi komunitas. Website ini mengembangkan Creator Library menjadi pusat proyek dan dokumentasi dengan area yang dipisahkan melalui navigasi khusus:
 
@@ -11,6 +11,13 @@ Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, 
 
 Konten publik tidak dimaksudkan sebagai salinan catatan internal bisnis. Jangan publikasikan modal, data pribadi, kredensial, token, password, konfigurasi privat, atau informasi pihak lain tanpa izin.
 
+
+## Yang berubah pada v0.16.2 — category restore without cascading state
+
+- Menghapus sinkronisasi kategori via `useEffect` yang memicu aturan ESLint `react-hooks/set-state-in-effect`.
+- Memakai `key` berbasis query kategori pada halaman Library agar komponen browser diinisialisasi ulang secara deterministik saat kembali dari dossier.
+- Mempertahankan kategori aktif pada URL dan hasil navigasi sebelumnya/berikutnya.
+- Tidak mengubah inventaris repository, aset Lumóra, atau skema database.
 
 ## Yang berubah pada v0.16.1 — Lumóra product campaign and official brand link
 
