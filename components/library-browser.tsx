@@ -2,20 +2,30 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import type { ReleaseCard } from "@/lib/types";
-import { LIBRARY_CATEGORIES } from "@/lib/content";
 
-function dateLabel(value: string) {
-  const date = new Date(value);
-  return Number.isNaN(date.getTime()) ? "Tanggal tidak tersedia" : new Intl.DateTimeFormat("id-ID", { day: "numeric", month: "short", year: "numeric" }).format(date);
-}
+type Repository = {
+  id: string;
+  full_name: string;
+  name: string;
+  description?: string | null;
+  language?: string | null;
+  visibility: string;
+  default_branch: string;
+  size_kb: number;
+  archived: boolean;
+  category: string;
+  audit_status?: string;
+  source_archive_status?: string;
+  updated_at?: string | null;
+};
 
 export function LibraryBrowser() {
   const [query, setQuery] = useState("");
   const [category, setCategory] = useState("Semua");
-  const [sort, setSort] = useState("newest");
-  const [releases, setReleases] = useState<ReleaseCard[]>([]);
+  const [sort, setSort] = useState("name");
+  const [repositories, setRepositories] = useState<Repository[]>([]);
   const [categories, setCategories] = useState<string[]>([]);
+  const [total, setTotal] = useState(0);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
 
@@ -25,63 +35,63 @@ export function LibraryBrowser() {
       setLoading(true);
       setError("");
       try {
-        const params = new URLSearchParams();
+        const params = new URLSearchParams({ sort });
         if (query.trim()) params.set("q", query.trim());
         if (category !== "Semua") params.set("category", category);
-        params.set("sort", sort);
-        const response = await fetch(`/api/releases?${params.toString()}`, { signal: controller.signal, cache: "no-store" });
+        const response = await fetch(`/api/github/repositories?${params.toString()}`, { signal: controller.signal, cache: "no-store" });
         const data = await response.json();
-        if (!response.ok) throw new Error(data.error || "Library gagal dimuat.");
-        setReleases(data.releases ?? []);
-        setCategories(data.categories ?? []);
+        if (!response.ok) throw new Error(data.error || "Inventaris repository gagal dimuat.");
+        setRepositories(data.repositories || []);
+        setCategories(data.categories || []);
+        setTotal(data.total || 0);
       } catch (err) {
         if (err instanceof Error && err.name !== "AbortError") setError(err.message);
       } finally {
         if (!controller.signal.aborted) setLoading(false);
       }
-    }, query ? 240 : 0);
+    }, query ? 220 : 0);
     return () => { window.clearTimeout(timer); controller.abort(); };
   }, [query, category, sort]);
 
-  const reset = () => { setQuery(""); setCategory("Semua"); setSort("newest"); };
-  const visibleCategories = Array.from(new Set([...LIBRARY_CATEGORIES, ...categories]));
+  const reset = () => { setQuery(""); setCategory("Semua"); setSort("name"); };
+  const auditLabel = (repo: Repository) => {
+    if (repo.source_archive_status === "snapshotted") return "Source tersimpan";
+    if (repo.source_archive_status === "empty-repository") return "Repository kosong";
+    if (repo.audit_status === "readme-reviewed") return "README ditinjau";
+    return "Metadata repository";
+  };
 
   return (
     <section className="library-section" id="library">
       <div className="section-heading">
-        <div><span className="eyebrow">BROWSE COLLECTION</span><h2>Jelajahi library<span className="accent-dot">.</span></h2><p>Source code, script, aplikasi, tools, dan file rilis yang siap dibagikan.</p></div>
-        <div className="library-count"><strong>{loading ? "—" : releases.length.toString().padStart(2, "0")}</strong><span>KONTEN DITEMUKAN</span></div>
+        <div><span className="eyebrow">GITHUB REPOSITORY ARCHIVE</span><h2>Jelajahi library<span className="accent-dot">.</span></h2><p>Inventaris repository GitHub publik milik Razzaq Ventures dan Arifi Razzaq. Cari berdasarkan nama, bahasa, kategori, atau status arsip.</p></div>
+        <div className="library-count"><strong>{loading ? "—" : total.toString().padStart(3, "0")}</strong><span>REPOSITORY PUBLIK</span></div>
       </div>
       <div className="library-controls">
-        <label className="search-box"><span className="search-icon">⌕</span><input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Cari project, versi, atau kata kunci..." aria-label="Cari library" /></label>
-        <label className="sort-control"><span>Urutkan</span><select value={sort} onChange={(event) => setSort(event.target.value)} aria-label="Urutkan konten"><option value="newest">Terbaru</option><option value="downloads">Paling banyak diunduh</option><option value="rating">Rating tertinggi</option><option value="likes">Paling disukai</option></select></label>
+        <label className="search-box"><span className="search-icon">⌕</span><input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Cari nama repository, bahasa, atau kata kunci..." aria-label="Cari repository" /></label>
+        <label className="sort-control"><span>Urutkan</span><select value={sort} onChange={(event) => setSort(event.target.value)} aria-label="Urutkan repository"><option value="name">Nama A–Z</option><option value="updated">Terbaru diperbarui</option><option value="size">Ukuran source terbesar</option></select></label>
       </div>
       <div className="category-row" aria-label="Filter kategori">
-        {["Semua", ...visibleCategories].map((item) => <button key={item} onClick={() => setCategory(item)} className={`category-chip ${category === item ? "active" : ""}`} type="button" aria-pressed={category === item}>{item === "Semua" ? <span className="chip-icon">◫</span> : null}{item}</button>)}
+        {["Semua", ...categories].map((item) => <button key={item} onClick={() => setCategory(item)} className={`category-chip ${category === item ? "active" : ""}`} type="button" aria-pressed={category === item}>{item}</button>)}
       </div>
-      <div className="library-result-line"><span>{loading ? "Memuat koleksi..." : `${releases.length} konten tersedia`}</span><span>ARIFI RAZZAQ · LIBRARY</span></div>
-      {error ? <div className="state-panel error-panel"><strong>Library belum tersedia</strong><p>{error}</p><span>Periksa koneksi database dan konfigurasi server.</span></div> : loading ? (
-        <div className="release-grid">{[1, 2, 3].map((n) => <div className="release-skeleton" key={n}><div /><i /><i /></div>)}</div>
-      ) : releases.length === 0 ? (
-        <div className="empty-library"><span className="empty-symbol">AR<span>.</span></span><h3>{query || category !== "Semua" ? "Belum ada hasil yang cocok." : "Library sedang disiapkan."}</h3><p>{query || category !== "Semua" ? "Coba kata kunci atau kategori lain." : "Konten baru akan ditampilkan di sini setelah dipublikasikan melalui Creator Studio."}</p>{query || category !== "Semua" ? <button type="button" className="text-button" onClick={reset}>Hapus filter ↗</button> : <Link href="/admin" className="text-button">Buka Creator Studio ↗</Link>}</div>
+      <div className="library-result-line"><span>{loading ? "Memuat inventaris GitHub..." : `${repositories.length} dari ${total} repository publik`}</span><span>INVENTARIS SINKRON · GITHUB</span></div>
+      {error ? <div className="state-panel error-panel"><strong>Inventaris belum tersedia</strong><p>{error}</p></div> : loading ? (
+        <div className="release-grid">{[1,2,3].map((n)=><div className="release-skeleton" key={n}><div/><i/><i/></div>)}</div>
+      ) : repositories.length === 0 ? (
+        <div className="empty-library"><span className="empty-symbol">AR<span>.</span></span><h3>{query || category !== "Semua" ? "Tidak ada repository yang cocok." : "Inventaris belum tersedia."}</h3><p>{query || category !== "Semua" ? "Ubah kata kunci atau pilih kategori lain." : "Belum ada repository publik pada inventaris."}</p><button type="button" className="text-button" onClick={reset}>Hapus filter ↗</button></div>
       ) : (
-        <div className="release-grid">
-          {releases.map((release, index) => (
-            <Link href={`/library/${release.slug}`} className="release-card" key={release.id}>
-              <div className={`release-cover ${release.thumbnailUrl ? "has-thumbnail" : ""}`} style={release.thumbnailUrl ? { backgroundImage: `linear-gradient(180deg, rgba(26,35,30,.02), rgba(26,35,30,.12)), url("${release.thumbnailUrl}")` } : undefined}>
-                {!release.thumbnailUrl && <><div className="cover-shape cover-shape-one" /><div className="cover-shape cover-shape-two" /><span className="cover-monogram">AR<span>.</span></span><span className="cover-index">COLLECTION / {String(index + 1).padStart(2, "0")}</span></>}
-                {release.featured && <span className="featured-label">PILIHAN CREATOR</span>}
-                <span className="cover-category">{release.category}</span>
-              </div>
-              <div className="release-card-body">
-                <div className="release-meta"><span>V{release.version}</span><span>{dateLabel(release.createdAt)}</span></div>
-                <h3>{release.title}</h3><p>{release.shortDescription}</p>
-                <div className="card-foot"><span className="file-size">{release.fileSize || "Digital release"}</span><span className="card-stats"><span>↓ {release.downloads.toLocaleString("id-ID")}</span><span>♡ {release.likes}</span><span>★ {release.rating ?? "—"}</span></span><span className="card-arrow">↗</span></div>
-              </div>
-            </Link>
-          ))}
+        <div className="project-detail-list">
+          {repositories.map((repo) => <article className="project-detail-card" key={repo.full_name}>
+            <div className="project-detail-copy">
+              <div className="project-card-meta"><span className="project-type">{repo.category} · {repo.language || "Bahasa belum terdeteksi"}</span><span className="project-status">{auditLabel(repo)}</span></div>
+              <h3>{repo.name}</h3>
+              <p>{repo.description || repo.full_name} · {repo.default_branch} · {Number(repo.size_kb || 0).toLocaleString("id-ID")} KB{repo.archived ? " · Archived" : ""}</p>
+              <Link className="project-link" href={`/next?repo=${encodeURIComponent(repo.name)}`}>Buka dossier dan source archive <span>→</span></Link>
+            </div>
+          </article>)}
         </div>
       )}
+      <p className="library-privacy-note">Repository private tidak ditampilkan pada katalog publik. Metadata inventaris bukan berarti seluruh source sudah diarsipkan atau diaudit; status setiap repository ditampilkan secara terpisah.</p>
     </section>
   );
 }
