@@ -50,7 +50,7 @@ function Fact({ label, value, note }: { label: string; value: string; note?: str
   return <div className="dossier-fact"><span>{label}</span><strong>{value}</strong>{note ? <small>{note}</small> : null}</div>;
 }
 
-export default async function NextArchivePage({ searchParams }: { searchParams: Promise<{ repo?: string; from?: string }> }) {
+export default async function NextArchivePage({ searchParams }: { searchParams: Promise<{ repo?: string; from?: string; category?: string }> }) {
   const params = await searchParams;
   const selected = params.repo || "";
   const allPublic = repositories.filter((item) => item.visibility === "public" && item.inventory_status !== "historical");
@@ -71,7 +71,7 @@ export default async function NextArchivePage({ searchParams }: { searchParams: 
   const currentIndex = selectedRepo ? categoryPeers.findIndex((item) => item.name === selectedRepo.name) : -1;
   const previousRepo = currentIndex > 0 ? categoryPeers[currentIndex - 1] : undefined;
   const nextRepo = currentIndex >= 0 && currentIndex < categoryPeers.length - 1 ? categoryPeers[currentIndex + 1] : undefined;
-  const backHref = "/library";
+  const backHref = params.category ? `/library?category=${encodeURIComponent(params.category)}` : "/library";
 
   if (!selectedRepo) {
     return <main className="inner-page dossier-page"><div className="shell dossier-shell">
@@ -144,7 +144,7 @@ export default async function NextArchivePage({ searchParams }: { searchParams: 
         <nav className="dossier-navigation" aria-label="Navigasi dossier">
           <Link href={backHref} className="dossier-back-link"><span>←</span><span><small>KEMBALI KE</small><strong>Library Repository</strong></span></Link>
           <div className="dossier-neighbor-links">
-            {previousRepo ? <Link href={`/next?repo=${encodeURIComponent(previousRepo.name)}&from=library`} className="dossier-neighbor dossier-previous"><small>SEBELUMNYA · {category.toUpperCase()}</small><strong>← {previousRepo.name}</strong></Link> : <span className="dossier-neighbor is-disabled"><small>SEBELUMNYA</small><strong>Awal kategori</strong></span>}
+            {previousRepo ? <Link href={`/next?repo=${encodeURIComponent(previousRepo.name)}&from=library&category=${encodeURIComponent(category)}`} className="dossier-neighbor dossier-previous"><small>SEBELUMNYA · {category.toUpperCase()}</small><strong>← {previousRepo.name}</strong></Link> : <span className="dossier-neighbor is-disabled"><small>SEBELUMNYA</small><strong>Awal kategori</strong></span>}
             {nextRepo ? <Link href={`/next?repo=${encodeURIComponent(nextRepo.name)}&from=library`} className="dossier-neighbor dossier-next"><small>BERIKUTNYA · {category.toUpperCase()}</small><strong>{nextRepo.name} →</strong></Link> : <span className="dossier-neighbor is-disabled"><small>BERIKUTNYA</small><strong>Akhir kategori</strong></span>}
           </div>
           <span className="dossier-position">{currentIndex + 1} / {categoryPeers.length} dalam kategori</span>
