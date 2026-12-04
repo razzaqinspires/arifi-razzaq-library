@@ -50,6 +50,8 @@ const serviceDetails: Record<ServiceKey, { eyebrow: string; title: string; descr
 const whatsapp = (message: string) => `https://wa.me/6283193905842?text=${encodeURIComponent(message)}`;
 const heruUrl = "https://heru-bali-tour-website.vercel.app/";
 const lumoraUrl = "https://shopee.co.id/Kado-Unik-Berkesan-%E2%80%93-LUMORA-Aromatherapy-Candle-Lilin-Soy-Wax-Handmade-85g-i.1003147266.56615863881?extraParams=%7B%22display_model_id%22%3A356355495087%2C%22model_selection_logic%22%3A3%7D";
+const razzaqVenturesUrl = "https://razzaq-ventures-platform.vercel.app/";
+const razzaqVenturesDocsUrl = "https://github.com/razzaqinspires/razzaq-ventures-platform/blob/main/docs/ARCHITECTURE.md";
 
 function CategoryIcon({ name }: { name: string }) {
   const common = { fill: "none", stroke: "currentColor", strokeWidth: 1.65, strokeLinecap: "round" as const, strokeLinejoin: "round" as const };
@@ -116,15 +118,15 @@ export function BusinessShowcase() {
         </div>
 
         <section className="brand-product-feature" id="produk-razzaq-ventures">
-          <div className="brand-product-image"><img src="/images/projects/lumora.jpg" alt="Lumóra Aromatherapy Candle Lavender" loading="lazy"/><span className="brand-product-tag">RAZZAQ VENTURES · PRODUCT BRAND</span></div>
+          <div className="brand-product-image"><img src="/images/projects/lumora-lavender-razzaq-ventures.webp" alt="Lumóra Aromatherapy Candle Lavender dalam jar amber dengan bunga lavender" loading="lazy"/><span className="brand-product-tag">RAZZAQ VENTURES · PRODUCT BRAND</span></div>
           <div className="brand-product-copy">
-            <div className="brand-product-parent"><img src="/brand/razzaq-ventures-symbol.svg" alt="" width="34" height="34"/><span>PRODUCTS BY RAZZAQ VENTURES</span></div>
+            <a className="brand-product-parent" href={razzaqVenturesUrl} target="_blank" rel="noopener noreferrer" aria-label="Kunjungi situs resmi Razzaq Ventures"><img src="/brand/razzaq-ventures-symbol.svg" alt="" width="34" height="34"/><span>PRODUCTS BY RAZZAQ VENTURES <small>Situs resmi Razzaq Ventures ↗</small></span></a>
             <span className="eyebrow">AROMATHERAPY · HOME & LIFESTYLE</span>
             <h3>LUMÓRA</h3>
             <h4>Aromatherapy Candle — Lavender</h4>
             <p>Brand produk lifestyle dari Razzaq Ventures. Lumóra menghadirkan lilin aromaterapi beraroma Lavender dengan identitas kemasan yang dirancang untuk menemani suasana tenang di rumah.</p>
             <div className="brand-product-specs"><span>SOY WAX</span><span>85 G</span><span>LAVENDER</span></div>
-            <a className="brand-product-link" href={lumoraUrl} target="_blank" rel="noopener noreferrer">Lihat produk Lumóra di Shopee <span>↗</span></a>
+            <div className="brand-product-actions"><a className="brand-product-link" href={lumoraUrl} target="_blank" rel="noopener noreferrer">Lihat produk Lumóra di Shopee <span>↗</span></a><a className="brand-ventures-link" href={razzaqVenturesUrl} target="_blank" rel="noopener noreferrer">Website resmi Razzaq Ventures <span>↗</span></a><a className="brand-docs-link" href={razzaqVenturesDocsUrl} target="_blank" rel="noopener noreferrer">Dokumentasi teknis platform <span>↗</span></a></div>
           </div>
         </section>
       </div>
