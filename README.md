@@ -1,6 +1,6 @@
 # Arifi Razzaq Library — Projects, Products & Documentation
 
-**Versi: 0.17.0** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
+**Versi: 0.18.0** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
 
 Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, eksperimen, dan diskusi komunitas. Website ini mengembangkan Creator Library menjadi pusat proyek dan dokumentasi dengan area yang dipisahkan melalui navigasi khusus:
 
@@ -11,6 +11,17 @@ Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, 
 
 Konten publik tidak dimaksudkan sebagai salinan catatan internal bisnis. Jangan publikasikan modal, data pribadi, kredensial, token, password, konfigurasi privat, atau informasi pihak lain tanpa izin.
 
+
+## Yang berubah pada v0.18.0 — Unified Search untuk konten publik
+
+- Menambahkan halaman `/search` sebagai satu pintu pencarian untuk tiga sumber publik: inventaris repository GitHub, post/jurnal/komunitas yang berstatus published, dan rilis Library.
+- Menggunakan endpoint yang sudah ada (`/api/github/repositories`, `/api/posts`, dan `/api/releases`) sehingga tidak membuat salinan data atau mengubah skema PostgreSQL.
+- Hasil ditampilkan per kelompok sumber dengan tautan langsung ke dossier repository, halaman post, dan detail rilis.
+- Pencarian melakukan debounce, membatalkan request lama, menampilkan loading/empty/error parsial, dan tetap memperlihatkan hasil dari sumber lain jika salah satu endpoint gagal.
+- Command Search global sekarang meneruskan kata kunci ke `/search?q=...`, bukan hanya katalog repository.
+- Konten privat dan post yang belum dipublikasikan tidak dimasukkan karena endpoint post hanya mengembalikan `published = TRUE`, sementara endpoint repository hanya menampilkan visibility public.
+- Menambahkan desain responsif untuk hasil pencarian, kategori sumber, loading state, dan empty state.
+- Tidak menambahkan dependency runtime dan tidak mengubah skema database.
 
 ## Yang berubah pada v0.17.0 — Command Search, responsive navigation, dan SEO signals
 
