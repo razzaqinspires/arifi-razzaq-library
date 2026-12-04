@@ -695,3 +695,31 @@ button:disabled { opacity: .62; cursor: not-allowed; }
 .post-media-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; margin:25px 0; }
 .post-media-image,.post-media-video { display:block; width:100%; max-height:620px; object-fit:contain; border:1px solid var(--line); border-radius:14px; background:#edf0ed; }
 @media(max-width:640px){.post-media-grid{grid-template-columns:1fr;gap:10px}.community-media-uploader{padding:11px}}
+
+/* Workspace navigator — clearer entry points and responsive editorial cards. */
+.workspace-hub{padding:58px 0 66px}
+.workspace-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:22px}
+.workspace-heading h2{margin:8px 0 5px;font-size:clamp(25px,3.4vw,36px);letter-spacing:-.045em;line-height:1.15}
+.workspace-heading p{margin:0;color:var(--muted);font-size:13px}
+.workspace-index-link{flex-shrink:0;color:var(--sage-dark);font-size:11px;font-weight:800}
+.workspace-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px}
+.workspace-card{position:relative;display:flex;min-height:220px;flex-direction:column;padding:22px;border:1px solid var(--line);border-radius:17px;background:linear-gradient(155deg,#fff 0%,#f8faf7 100%);box-shadow:var(--shadow);transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
+.workspace-card:hover{transform:translateY(-3px);border-color:#c6d3c8;box-shadow:var(--shadow-hover)}
+.workspace-number{color:#8b9a8e;font-size:10px;font-weight:850;letter-spacing:.12em}
+.workspace-card h3{margin:22px 0 8px;font-size:17px;letter-spacing:-.025em}
+.workspace-card p{margin:0 0 20px;color:var(--muted);font-size:11px;line-height:1.8}
+.workspace-card>a{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:12px;border-top:1px solid var(--line);color:var(--sage-dark);font-size:10px;font-weight:800}
+@media(max-width:900px){.workspace-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.workspace-hub{padding:38px 0 45px}.workspace-heading{align-items:flex-start;flex-direction:column;gap:9px}.workspace-grid{gap:9px}.workspace-card{min-height:205px;padding:16px}.workspace-card h3{margin-top:17px;font-size:15px}.workspace-card p{font-size:10px}}
+
+/* Platform roadmap page */
+.roadmap-section{margin:34px 0}
+.roadmap-list{display:grid;gap:10px}
+.roadmap-item{display:flex;justify-content:space-between;align-items:center;gap:20px;padding:19px 21px;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
+.roadmap-item h3{margin:0 0 5px;font-size:15px}
+.roadmap-item p{max-width:760px;margin:0;color:var(--muted);font-size:12px;line-height:1.8}
+.roadmap-status{flex-shrink:0;padding:5px 9px;border-radius:999px;background:#e7efe8;color:#48604f;font-size:10px;font-weight:800}
+.roadmap-planned{background:#f1f0e9;color:#756b48}
+.roadmap-note{margin:30px 0;padding:21px;border:1px solid var(--line);border-radius:15px;background:var(--surface-soft)}
+.roadmap-note strong{font-size:13px}.roadmap-note p{margin:7px 0 10px;color:var(--muted);font-size:12px;line-height:1.8}.roadmap-note a{color:var(--sage-dark);font-size:11px;font-weight:800}
+@media(max-width:640px){.roadmap-item{align-items:flex-start;flex-direction:column;gap:10px;padding:16px}}
