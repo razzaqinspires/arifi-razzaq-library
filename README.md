@@ -1,6 +1,6 @@
 # Arifi Razzaq Library — Projects, Products & Documentation
 
-**Versi: 0.15.0** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
+**Versi: 0.15.1** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
 
 Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, eksperimen, dan diskusi komunitas. Website ini mengembangkan Creator Library menjadi pusat proyek dan dokumentasi dengan area yang dipisahkan melalui navigasi khusus:
 
@@ -11,6 +11,15 @@ Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, 
 
 Konten publik tidak dimaksudkan sebagai salinan catatan internal bisnis. Jangan publikasikan modal, data pribadi, kredensial, token, password, konfigurasi privat, atau informasi pihak lain tanpa izin.
 
+
+## Yang berubah pada v0.15.1 — consistent Library search and category counts
+
+- Pencarian Library kini mencakup nama, metadata GitHub, topics, ringkasan dossier, stack, dan daftar file yang ditinjau.
+- Hitungan kategori mengikuti kata kunci pencarian aktif; jumlah hasil pencarian dan jumlah inventaris total dibedakan.
+- Filter kategori disinkronkan kembali ketika parameter URL berubah, termasuk navigasi kembali browser.
+- Label hasil pencarian menampilkan kata kunci aktif dan jumlah repository yang benar-benar ditemukan.
+- Placeholder pencarian diperjelas agar pengguna tahu bahwa nama file dan isi ringkasan dossier juga dapat dicari.
+- Tidak mengubah skema database atau menambah dependency.
 
 ## Yang berubah pada v0.15.0 — professional repository dossier canvas
 
