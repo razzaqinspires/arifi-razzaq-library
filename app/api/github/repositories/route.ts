@@ -27,16 +27,17 @@ export async function GET(request: Request) {
       const context = [dossier?.summary, dossier?.stack, ...(dossier?.files || [])].filter(Boolean).join(" ");
       return { ...repo, category: getRepositoryCategory(repo, context) };
     });
-  const filtered = all.filter((repo) => {
-    const matchesCategory = category === "Semua" || repo.category === category;
-    const haystack = [repo.name, repo.full_name, repo.description, repo.language, repo.default_branch, repo.audit_status, repo.source_archive_status, ...(repo.topics || [])].join(" ").toLowerCase();
-    return matchesCategory && (!q || haystack.includes(q));
+  const searchable = all.filter((repo) => {
+    const dossier = dossierByName.get(repo.name.toLowerCase());
+    const haystack = [repo.name, repo.full_name, repo.description, repo.language, repo.default_branch, repo.audit_status, repo.source_archive_status, ...(repo.topics || []), dossier?.summary, dossier?.stack, ...(dossier?.files || [])].filter(Boolean).join(" ").toLowerCase();
+    return !q || haystack.includes(q);
   });
+  const filtered = searchable.filter((repo) => category === "Semua" || repo.category === category);
   filtered.sort((a, b) => sort === "size" ? (b.size_kb || 0) - (a.size_kb || 0) : sort === "updated" ? String(b.updated_at || "").localeCompare(String(a.updated_at || "")) : a.name.localeCompare(b.name));
   const categories = Array.from(new Set(all.map((repo) => repo.category))).sort();
-  const categoryCounts = Object.fromEntries(categories.map((name) => [name, all.filter((repo) => repo.category === name).length]));
+  const categoryCounts = Object.fromEntries(categories.map((name) => [name, searchable.filter((repo) => repo.category === name).length]));
   return Response.json({
-    repositories: filtered, categories, categoryCounts, filteredTotal: filtered.length, total: all.length,
+    repositories: filtered, categories, categoryCounts, filteredTotal: filtered.length, matchedTotal: searchable.length, total: all.length,
     publicCount: all.length,
     privateExcluded: (repositoryIndex.repositories as RepositoryRecord[]).filter((repo) => repo.visibility === "private").length,
     generatedAt: repositoryIndex.generated_at,
