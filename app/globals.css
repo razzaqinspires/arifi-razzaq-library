@@ -723,3 +723,65 @@ button:disabled { opacity: .62; cursor: not-allowed; }
 .roadmap-note{margin:30px 0;padding:21px;border:1px solid var(--line);border-radius:15px;background:var(--surface-soft)}
 .roadmap-note strong{font-size:13px}.roadmap-note p{margin:7px 0 10px;color:var(--muted);font-size:12px;line-height:1.8}.roadmap-note a{color:var(--sage-dark);font-size:11px;font-weight:800}
 @media(max-width:640px){.roadmap-item{align-items:flex-start;flex-direction:column;gap:10px;padding:16px}}
+
+/* Workspace cards use complete, consistent vector iconography. */
+.workspace-card-top{display:flex;align-items:center;justify-content:space-between}
+.workspace-icon{width:44px;height:44px;display:grid;place-items:center;border:1px solid var(--line);border-radius:13px;background:var(--surface-soft);color:var(--sage-dark)}
+.workspace-icon svg{width:22px;height:22px}
+.workspace-card h3{margin-top:18px}
+.hero-note-mark{width:58px;height:58px;flex:0 0 58px;display:grid;place-items:center;overflow:hidden;border:1px solid var(--line-strong);border-radius:14px;background:#fff;color:var(--ink)}
+.hero-note-mark img{display:block;width:54px;height:54px;object-fit:contain}
+.theme-toggle{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:5px 10px;border:1px solid var(--line-strong);border-radius:12px;background:var(--surface);color:var(--ink-soft);cursor:pointer;transition:border-color .18s ease,background .18s ease,transform .18s ease}
+.theme-toggle:hover{border-color:var(--sage);transform:translateY(-1px)}
+.theme-toggle:focus-visible{outline:3px solid color-mix(in srgb,var(--sage) 38%,transparent);outline-offset:2px}
+.theme-toggle-icon{width:25px;height:25px;display:grid;place-items:center;border-radius:8px;background:var(--surface-soft);color:var(--sage-dark)}
+.theme-toggle-icon svg{width:17px;height:17px}
+.theme-toggle-copy{display:flex;flex-direction:column;align-items:flex-start;line-height:1.15}
+.theme-toggle-copy strong{font-size:8px;letter-spacing:.09em}
+.theme-toggle-copy small{margin-top:4px;color:var(--muted);font-size:7px;white-space:nowrap}
+.nav-account{gap:8px}
+@media(max-width:900px){.main-nav{gap:15px}.nav-wrap{gap:13px}.brand{gap:8px}.brand-mark{width:36px;height:36px}}
+@media(max-width:680px){.nav-wrap{gap:8px}.brand-copy strong{font-size:9px;letter-spacing:.08em}.brand-copy small{font-size:7px;letter-spacing:.1em}.brand-mark{width:34px;height:34px}.main-nav{max-width:42vw;gap:11px}.main-nav a{font-size:9px}.theme-toggle{min-height:36px;padding:4px 7px;gap:0}.theme-toggle-icon{width:25px;height:25px}.theme-toggle-copy{display:none}.nav-account{flex:0 0 auto;gap:0}.nav-admin{display:none}}
+@media(max-width:390px){.brand-copy strong{font-size:8px}.brand-copy small{font-size:6px}.main-nav{max-width:36vw;gap:9px}.main-nav a{font-size:8px}.theme-toggle{padding:3px 5px}}
+
+/* Dark appearance. The automatic preference follows the visitor's local clock. */
+html[data-theme="dark"]{color-scheme:dark;--page:#101512;--surface:#171e19;--surface-soft:#1e2922;--surface-sage:#243129;--ink:#edf3ee;--ink-soft:#c5d1c8;--muted:#9aa99f;--muted-light:#77867c;--line:#2c3931;--line-strong:#405045;--sage:#9bb4a1;--sage-dark:#b2c9b8;--sage-pale:#2a3b30;--danger:#e09a91;--shadow:0 12px 36px rgba(0,0,0,.2);--shadow-hover:0 18px 42px rgba(0,0,0,.32)}
+html[data-theme="dark"] body{background:var(--page);color:var(--ink)}
+html[data-theme="dark"] .site-header{background:rgba(16,21,18,.94);border-bottom-color:var(--line)}
+html[data-theme="dark"] .main-nav{color:var(--muted)}
+html[data-theme="dark"] .brand-copy strong,html[data-theme="dark"] .hero-copy h1,html[data-theme="dark"] .project-detail-copy h2,html[data-theme="dark"] .section-heading h2{color:var(--ink)}
+html[data-theme="dark"] .brand-copy small,html[data-theme="dark"] .footer-links{color:var(--muted)}
+html[data-theme="dark"] .hero-section,html[data-theme="dark"] .library-hero{background:linear-gradient(135deg,#19231c 0%,#101512 100%);border-color:var(--line)}
+html[data-theme="dark"] .hero-copy .eyebrow{background:rgba(255,255,255,.04);border-color:var(--line-strong);color:var(--sage-dark)}
+html[data-theme="dark"] .hero-copy h1 span{color:#a7c0ad}
+html[data-theme="dark"] .hero-description,html[data-theme="dark"] .hero-note strong{color:#c2cec5}
+html[data-theme="dark"] .hero-note small,html[data-theme="dark"] .hero-footer{color:var(--muted)}
+html[data-theme="dark"] .hero-note-mark{background:#f8f8f4;border-color:#526356}
+html[data-theme="dark"] .home-tabs a,html[data-theme="dark"] .nav-admin,html[data-theme="dark"] .button-secondary,html[data-theme="dark"] .theme-toggle{background:var(--surface);border-color:var(--line-strong);color:var(--ink)}
+html[data-theme="dark"] .button-secondary:hover,html[data-theme="dark"] .home-tabs a:hover,html[data-theme="dark"] .nav-admin:hover{background:var(--surface-soft)}
+html[data-theme="dark"] .workspace-card,html[data-theme="dark"] .project-detail-card,html[data-theme="dark"] .service-detail-card,html[data-theme="dark"] .release-card,html[data-theme="dark"] .post-card,html[data-theme="dark"] .roadmap-item,html[data-theme="dark"] .account-card,html[data-theme="dark"] .social-composer,html[data-theme="dark"] .social-post{background:var(--surface);border-color:var(--line)}
+html[data-theme="dark"] .workspace-card{background:linear-gradient(155deg,#1b241e 0%,#171e19 100%)}
+html[data-theme="dark"] .workspace-icon,html[data-theme="dark"] .otp-panel,html[data-theme="dark"] .roadmap-note,html[data-theme="dark"] .community-media-uploader{background:var(--surface-soft);border-color:var(--line-strong);color:var(--ink)}
+html[data-theme="dark"] .workspace-card p,html[data-theme="dark"] .project-detail-copy p,html[data-theme="dark"] .service-detail-card p,html[data-theme="dark"] .roadmap-item p,html[data-theme="dark"] .page-intro p,html[data-theme="dark"] .social-post small{color:var(--muted)}
+html[data-theme="dark"] .workspace-card h3,html[data-theme="dark"] .service-detail-card h2,html[data-theme="dark"] .roadmap-item h3{color:var(--ink)}
+html[data-theme="dark"] .site-footer{background:#0c110e;border-top:1px solid var(--line)}
+html[data-theme="dark"] .footer-brand,html[data-theme="dark"] .footer-links a,html[data-theme="dark"] .footer-bottom{color:var(--muted)}
+html[data-theme="dark"] input,html[data-theme="dark"] textarea,html[data-theme="dark"] select,html[data-theme="dark"] .account-form input,html[data-theme="dark"] .otp-entry input,html[data-theme="dark"] .social-comment-form input,html[data-theme="dark"] .community-media-uploader input[type="file"]{background:#111813;color:var(--ink);border-color:var(--line-strong)}
+html[data-theme="dark"] input::placeholder,html[data-theme="dark"] textarea::placeholder{color:#78877d}
+html[data-theme="dark"] .project-art,html[data-theme="dark"] .release-cover,html[data-theme="dark"] .post-card-art{background-color:#202b23}
+html[data-theme="dark"] .project-type,html[data-theme="dark"] .project-index,html[data-theme="dark"] .project-status{color:#a5b3a9}
+html[data-theme="dark"] .profile-data,html[data-theme="dark"] .profile-data>div{border-color:var(--line)}
+html[data-theme="dark"] .profile-data dt{color:var(--muted)}
+html[data-theme="dark"] .profile-data dd{color:var(--ink)}
+html[data-theme="dark"] .social-actions{border-color:var(--line)}
+html[data-theme="dark"] .social-actions button,html[data-theme="dark"] .roadmap-note a{color:var(--sage-dark)}
+html[data-theme="dark"] .account-avatar-preview,html[data-theme="dark"] .profile-avatar{background:var(--surface-sage)}
+html[data-theme="dark"] .home-service-strip{background:#19241d;border-color:var(--line);color:var(--ink)}
+html[data-theme="dark"] .home-service-strip p{color:var(--muted)}
+html[data-theme="dark"] .post-media-image,html[data-theme="dark"] .post-media-video{background:#111813;border-color:var(--line)}
+html[data-theme="dark"] .project-detail-card img,html[data-theme="dark"] .hero-library-image{border-color:var(--line-strong)}
+html[data-theme="dark"] .hero-library-image{box-shadow:0 16px 45px rgba(0,0,0,.35)}
+html[data-theme="dark"] .theme-toggle-icon{background:var(--surface-soft);color:var(--sage-dark)}
+html[data-theme="dark"] .button-primary{background:#9db6a3;color:#142017}
+html[data-theme="dark"] ::selection{background:#405847;color:#fff}
+@media(prefers-reduced-motion:reduce){.theme-toggle,.workspace-card{transition:none}}
