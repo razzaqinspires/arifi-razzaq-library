@@ -1,6 +1,6 @@
 {
   "name": "arifi-razzaq-creator-library",
-  "version": "0.15.0",
+  "version": "0.15.1",
   "private": true,
   "engines": {
     "node": ">=22.16.0 <27"
