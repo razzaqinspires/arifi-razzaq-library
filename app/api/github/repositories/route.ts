@@ -1,7 +1,8 @@
 import repositoryIndex from "@/data/github/repositories.json";
 
 export const runtime = "nodejs";
-export const dynamic = "force-static";
+export const dynamic = "force-dynamic";
+export const revalidate = 0;
 
 type RepositoryRecord = {
   id: string;
@@ -56,6 +57,8 @@ export async function GET(request: Request) {
   return Response.json({
     repositories: filtered,
     categories: Array.from(new Set(all.map((repo) => repo.category))).sort(),
+    categoryCounts: Object.fromEntries(Array.from(new Set(all.map((repo) => repo.category))).map((name) => [name, all.filter((repo) => repo.category === name).length])),
+    filteredTotal: filtered.length,
     total: all.length,
     publicCount: all.length,
     privateExcluded: (repositoryIndex.repositories as RepositoryRecord[]).filter((repo) => repo.visibility === "private").length,
