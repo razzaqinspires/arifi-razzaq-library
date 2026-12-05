@@ -56,6 +56,5 @@ export default function HomePage() {
       <div><span className="eyebrow">MEMBER WORKSPACE</span><h2>Gabung ke ruang kerja.</h2><p>Buat akun untuk mengelola profil, berinteraksi di komunitas, dan mengikuti pembaruan Library.</p></div>
       <div className="home-member-actions"><Link href="/register" className="button-primary">Buat akun <span>↗</span></Link><Link href="/login" className="button-secondary">Masuk akun</Link></div>
     </section>
-    <footer className="home-brand-footer shell"><a href={venturesUrl} target="_blank" rel="noopener noreferrer"><Image src="/brand/razzaq-ventures-symbol.svg" alt="" width={30} height={30}/><span>RAZZAQ VENTURES <small>Official website ↗</small></span></a><span>ARIFI RAZZAQ LIBRARY · INDONESIA</span></footer>
   </main>;
 }
