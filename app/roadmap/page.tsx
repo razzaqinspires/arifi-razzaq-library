@@ -9,7 +9,7 @@ const available = [
   ["SearchAction metadata", "Structured data WebSite dan SearchAction untuk halaman pencarian publik.", "Tersedia"],
   ["Unified Search", "Pencarian terpadu untuk repository publik, jurnal dan komunitas yang dipublikasikan, serta rilis Library.", "Tersedia"],
   ["Compact services homepage", "Homepage ringkas dengan spotlight Lumóra, empat kategori layanan, akses cepat, dan CTA anggota.", "Tersedia"],
-  ["Member account experience", "Halaman masuk dan pendaftaran dengan form yang terhubung ke Nexora Cloud melalui server-side BFF.", "UI tersedia"],
+  ["Member account experience", "Desain login/daftar dan server-side BFF tersedia; penggunaan menunggu NEXORA_CLOUD_URL, integration key, dan aktivasi pendaftaran.", "UI tersedia · backend menunggu konfigurasi"],
 ];
 
 const planned = [
