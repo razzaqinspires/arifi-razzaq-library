@@ -36,7 +36,7 @@ export function UnifiedSearch({ initialQuery = "" }: { initialQuery?: string }) 
           if (!response.ok) throw new Error(payload.error || "Sumber tidak tersedia");
           return { key: endpoint.key, payload, error: "" };
         } catch (error) {
-          if (error instanceof Error && error.name === "AbortError") throw error;
+          if (error instanceof Error && error.name === "AbortError") return { key: endpoint.key, payload: {}, error: "" };
           return { key: endpoint.key, payload: {}, error: error instanceof Error ? error.message : "Gagal memuat sumber" };
         }
       }));
