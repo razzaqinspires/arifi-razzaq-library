@@ -1,3 +1,31 @@
-import type { Metadata } from 'next';import { RegisterForm } from '@/components/account-forms';
-export const metadata:Metadata={title:'Daftar akun'};
-export default function RegisterPage(){return <main className="account-page shell"><section className="account-card"><span className="eyebrow">ARIFI RAZZAQ LIBRARY · MEMBER</span><h1>Buat akun.</h1><p>Daftarkan identitas untuk ikut berkontribusi, memposting, berkomentar, dan berinteraksi di komunitas.</p><RegisterForm/></section></main>}
+import type { Metadata } from "next";
+import Link from "next/link";
+import { RegisterForm } from "@/components/account-forms";
+
+export const metadata: Metadata = { title: "Buat akun anggota" };
+
+export default function RegisterPage() {
+  return (
+    <main className="account-page account-page-register shell">
+      <section className="account-presentation">
+        <Link href="/" className="account-brand"><img src="/brand/arifi-razzaq-monogram.svg" alt="" width="42" height="42"/><span>ARIFI RAZZAQ LIBRARY<small>BY RAZZAQ VENTURES</small></span></Link>
+        <span className="eyebrow">JOIN THE WORKSPACE</span>
+        <h1>Mulai terhubung dengan karya dan komunitas.</h1>
+        <p>Buat identitas anggota untuk berpartisipasi dalam ruang diskusi dan mengikuti perkembangan produk digital.</p>
+        <div className="account-benefits">
+          <span><b>01</b><strong>Identitas pribadi</strong><small>Profil anggota dengan username unik.</small></span>
+          <span><b>02</b><strong>Interaksi komunitas</strong><small>Posting, komentar, dan diskusi.</small></span>
+          <span><b>03</b><strong>Verifikasi WhatsApp</strong><small>Verifikasi nomor melalui kode OTP setelah pendaftaran.</small></span>
+        </div>
+        <Link href="/login" className="account-side-link">Sudah menjadi anggota? Masuk ↗</Link>
+      </section>
+      <section className="account-card account-register-card">
+        <span className="eyebrow">ARIFI RAZZAQ LIBRARY · MEMBER</span>
+        <h2>Buat akun anggota.</h2>
+        <p>Lengkapi data berikut. Informasi digunakan untuk identitas dan verifikasi akun.</p>
+        <RegisterForm/>
+        <div className="account-form-footnote">Pendaftaran dan verifikasi membutuhkan Nexora Cloud yang aktif serta layanan OTP WhatsApp yang terkonfigurasi.</div>
+      </section>
+    </main>
+  );
+}
