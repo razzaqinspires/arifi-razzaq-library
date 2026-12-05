@@ -6,9 +6,9 @@ const heruUrl = "https://heru-bali-tour-website.vercel.app/";
 
 const services = [
   { number: "01", icon: "web", title: "Website Development", description: "Company profile, landing page, katalog, dan website bisnis yang responsif.", detail: "Lihat portofolio", href: heruUrl, external: true },
-  { number: "02", icon: "ai", title: "AI & Automation", description: "Integrasi AI, bot WhatsApp, API, dan otomasi alur kerja.", detail: "Detail layanan", href: "/services", external: false },
-  { number: "03", icon: "product", title: "Digital Product & Commerce", description: "Produk digital, template, script, aset, dan solusi e-commerce.", detail: "Detail layanan", href: "/services", external: false },
-  { number: "04", icon: "support", title: "Maintenance & Support", description: "Konsultasi teknis, maintenance, optimasi, dan pengembangan lanjutan.", detail: "Konsultasi", href: "/services", external: false }
+  { number: "02", icon: "ai", title: "AI & Automation", description: "Integrasi AI, bot WhatsApp, API, dan otomasi alur kerja.", detail: "Detail layanan", href: "/services#ai-automation", external: false },
+  { number: "03", icon: "product", title: "Digital Product & Commerce", description: "Produk digital, template, script, aset, dan solusi e-commerce.", detail: "Detail layanan", href: "/services#digital-product", external: false },
+  { number: "04", icon: "support", title: "Maintenance & Support", description: "Konsultasi teknis, maintenance, optimasi, dan pengembangan lanjutan.", detail: "Konsultasi", href: "/services#consulting-support", external: false }
 ] as const;
 
 function ServiceIcon({ name }: { name: string }) {
