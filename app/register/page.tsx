@@ -3,7 +3,7 @@ import Link from "next/link";
 import { RegisterForm } from "@/components/account-forms";
 import { RegistrationPending } from "@/components/registration-pending";
 
-export const metadata: Metadata = { title: "Buat akun anggota" };
+export const metadata: Metadata = { title: "Buat akun anggota", robots: { index: false, follow: false } };
 
 export default function RegisterPage() {
   return (
