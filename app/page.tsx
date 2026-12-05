@@ -6,55 +6,91 @@ const lumoraUrl = "https://shopee.co.id/Kado-Unik-Berkesan-%E2%80%93-LUMORA-Arom
 const heruUrl = "https://heru-bali-tour-website.vercel.app/";
 
 const services = [
-  { number: "01", icon: "web", title: "Website Development", description: "Company profile, landing page, katalog, dan website bisnis yang responsif.", detail: "Lihat portofolio", href: heruUrl, external: true },
-  { number: "02", icon: "ai", title: "AI & Automation", description: "Integrasi AI, bot WhatsApp, API, dan otomasi alur kerja.", detail: "Detail layanan", href: "/services#ai-automation", external: false },
-  { number: "03", icon: "product", title: "Digital Product & Commerce", description: "Produk digital, template, script, aset, dan solusi e-commerce.", detail: "Detail layanan", href: "/services#digital-product", external: false },
-  { number: "04", icon: "support", title: "Maintenance & Support", description: "Konsultasi teknis, maintenance, optimasi, dan pengembangan lanjutan.", detail: "Konsultasi", href: "/services#consulting-support", external: false }
+  { id: "01", code: "WEB / 01", title: "Website & Digital Experience", description: "Website bisnis, company profile, landing page, katalog, dan pengalaman digital yang dirancang untuk mengubah pengunjung menjadi pelanggan.", tags: "Next.js · UI/UX · E-commerce", href: heruUrl, label: "Lihat proyek Heru Bali Tour", external: true },
+  { id: "02", code: "SYSTEM / 02", title: "Software & Automation", description: "Aplikasi web, dashboard operasional, integrasi API, bot WhatsApp, dan otomasi proses kerja.", tags: "Node.js · PostgreSQL · API", href: "/services#ai-automation", label: "Jelajahi kapabilitas", external: false },
+  { id: "03", code: "AI / 03", title: "AI, Research & Prototyping", description: "Eksperimen AI, asisten digital, workflow agent, serta prototipe teknologi yang dapat diuji dan dikembangkan.", tags: "AI systems · R&D · Robotics", href: "/services#ai-automation", label: "Lihat bidang riset", external: false },
+  { id: "04", code: "PRODUCT / 04", title: "Digital Product & Brand", description: "Pengembangan produk digital, aset kreatif, identitas brand, dan pengalaman commerce.", tags: "Product strategy · Branding", href: "/services#digital-product", label: "Lihat layanan produk", external: false }
 ] as const;
 
-function ServiceIcon({ name }: { name: string }) {
-  const common = { fill: "none", stroke: "currentColor", strokeWidth: 1.7, strokeLinecap: "round" as const, strokeLinejoin: "round" as const };
-  if (name === "web") return <svg viewBox="0 0 24 24" aria-hidden="true" {...common}><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4M7 8l3 3-3 3m5 0h4"/></svg>;
-  if (name === "ai") return <svg viewBox="0 0 24 24" aria-hidden="true" {...common}><rect x="5" y="6" width="14" height="13" rx="3"/><path d="M12 3v3M9 11h.01M15 11h.01M9 15h6M2 10h3m14 0h3M8 19v2m8-2v2"/></svg>;
-  if (name === "product") return <svg viewBox="0 0 24 24" aria-hidden="true" {...common}><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/></svg>;
-  return <svg viewBox="0 0 24 24" aria-hidden="true" {...common}><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 13H3a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h3v-7H4Zm16 0h1a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-3v-7h2Z"/><path d="M17 19a5 5 0 0 1-5 3h-1"/></svg>;
+const projects = [
+  { name: "Heru Bali Tour", category: "WEB EXPERIENCE", description: "Platform layanan tour dan transport dengan katalog armada dan alur pemesanan WhatsApp.", image: "/images/projects/heru-bali-tour.jpg", href: heruUrl, external: true, index: "01" },
+  { name: "AISYAH × NEXORA", category: "AI / ANDROID / BACKEND", description: "Asisten digital dengan identitas pengguna, persistent memory, dan context engine.", image: "/images/projects/aisyah-nexora.jpg", href: "/projects", external: false, index: "02" },
+  { name: "WHISKAY RPG", category: "GAME / INTERACTIVE", description: "Eksperimen open-world RPG 3D dengan companion dan sistem animasi.", image: "/images/projects/whiskay-rpg.jpg", href: "/projects", external: false, index: "03" }
+] as const;
+
+function Arrow() {
+  return <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 16 16 4M6 4h10v10"/></svg>;
+}
+
+function ServiceGlyph({ index }: { index: string }) {
+  const common = { fill: "none", stroke: "currentColor", strokeWidth: 1.45, strokeLinecap: "round" as const, strokeLinejoin: "round" as const };
+  if (index === "01") return <svg viewBox="0 0 32 32" {...common}><rect x="4" y="5" width="24" height="18" rx="2"/><path d="M10 27h12M16 23v4M8 10h16M11 15l3 3-3 3m6 0h5"/></svg>;
+  if (index === "02") return <svg viewBox="0 0 32 32" {...common}><path d="M6 8h20v16H6zM11 4v4m10-4v4M11 24v4m10-4v4M2 13h4m20 0h4M2 19h4m20 0h4"/><circle cx="16" cy="16" r="4"/></svg>;
+  if (index === "03") return <svg viewBox="0 0 32 32" {...common}><path d="M16 3 19 12l9 4-9 4-3 9-4-9-9-4 9-4 4-9Z"/><path d="m24 3 1.5 3.5L29 8l-3.5 1.5L24 13l-1.5-3.5L19 8l3.5-1.5L24 3Z"/></svg>;
+  return <svg viewBox="0 0 32 32" {...common}><path d="m16 3 12 7-12 7L4 10l12-7Z"/><path d="m4 16 12 7 12-7M4 22l12 7 12-7"/></svg>;
 }
 
 export default function HomePage() {
-  return <main className="home-compact">
-    <section className="compact-hero shell">
-      <div className="compact-hero-copy">
-        <span className="eyebrow compact-kicker"><i/> DIGITAL WORKSPACE · RAZZAQ VENTURES</span>
-        <p className="compact-overline">PROJECTS · SERVICES · PRODUCTS</p>
-        <h1>Arifi Razzaq <span>Library.</span></h1>
-        <p className="compact-intro">Pusat karya, layanan digital, produk, dan dokumentasi teknis dalam satu ruang yang terorganisasi.</p>
-        <div className="compact-hero-actions"><Link href="/library" className="button-primary">Jelajahi Library <span>↗</span></Link><Link href="/services" className="button-secondary">Lihat layanan <span>→</span></Link></div>
-        <div className="compact-proof"><span><b>103+</b> repository publik</span><i/><span>Proyek & dokumentasi</span><i/><span>Razzaq Ventures</span></div>
+  return <main className="atelier-home">
+    <section className="atelier-hero">
+      <div className="atelier-shell atelier-hero-grid">
+        <div className="atelier-hero-copy">
+          <div className="atelier-index"><span className="atelier-pulse"/> INDEPENDENT DIGITAL STUDIO <i/> MEDAN · INDONESIA</div>
+          <p className="atelier-overline">IDEAS INTO WORKING SYSTEMS.</p>
+          <h1>Membangun<br/><em>yang berarti.</em></h1>
+          <p className="atelier-lede">Ruang kerja digital untuk merancang, membangun, dan mengembangkan produk, software, serta pengalaman digital bersama Razzaq Ventures.</p>
+          <div className="atelier-actions">
+            <Link href="/services" className="atelier-button atelier-button-primary">Mulai sebuah proyek <Arrow/></Link>
+            <Link href="/projects" className="atelier-text-link">Lihat karya terpilih <span>↗</span></Link>
+          </div>
+          <div className="atelier-hero-foot"><span>DESIGN <b>×</b> ENGINEERING <b>×</b> RESEARCH</span><span>AR / RV — 2026</span></div>
+        </div>
+        <div className="atelier-hero-art" aria-label="Arifi Razzaq digital workspace visual">
+          <div className="atelier-art-grid"/>
+          <div className="atelier-orbit atelier-orbit-one"/><div className="atelier-orbit atelier-orbit-two"/>
+          <div className="atelier-art-core"><span>AR</span><small>INDEPENDENT<br/>BUILDER</small></div>
+          <div className="atelier-float atelier-float-top"><small>01 / APPROACH</small><strong>Think<br/>precisely.</strong></div>
+          <div className="atelier-float atelier-float-bottom"><small>02 / EXECUTION</small><strong>Build<br/>with intent.</strong></div>
+          <div className="atelier-art-coordinate">3°35' N<br/>98°40' E</div>
+          <div className="atelier-art-label">A DIGITAL ATELIER<br/>BY RAZZAQ VENTURES</div>
+        </div>
       </div>
-      <div className="compact-product">
-        <div className="compact-product-glow"/>
-        <Image className="compact-product-image" src="/images/lumora/lumora-lavender-cutout.webp" alt="Lumóra Aromatherapy Candle Lavender dari Razzaq Ventures" width={230} height={243} sizes="(max-width: 640px) 230px, 300px" priority/>
-        <div className="compact-product-caption"><div><span className="eyebrow">PRODUCT BRAND · RAZZAQ VENTURES</span><strong>LUMÓRA</strong><small>Aromatherapy Candle — Lavender · Soy Wax · 85 g</small></div><a href={lumoraUrl} target="_blank" rel="noopener noreferrer" aria-label="Lihat Lumóra di Shopee">↗</a></div>
-      </div>
+      <div className="atelier-marquee" aria-hidden="true"><div>STRATEGY <i>✳</i> DESIGN <i>✳</i> ENGINEERING <i>✳</i> PRODUCT THINKING <i>✳</i> RESEARCH <i>✳</i> STRATEGY <i>✳</i> DESIGN <i>✳</i> ENGINEERING <i>✳</i></div></div>
     </section>
-    <section className="home-services shell" aria-labelledby="home-services-title">
-      <header className="home-section-heading"><div><span className="eyebrow">LAYANAN YANG TERSEDIA</span><h2 id="home-services-title">Solusi digital, dengan tujuan yang jelas.</h2></div><Link href="/services">Seluruh layanan <span>↗</span></Link></header>
-      <div className="home-service-grid">
+
+    <section className="atelier-services atelier-shell" id="services">
+      <div className="atelier-section-top"><div><span className="atelier-kicker">01 / WHAT WE DO</span><h2>Kapabilitas yang<br/><em>bisa digunakan.</em></h2></div><p>Bukan sekadar daftar teknologi. Pilih kebutuhan bisnis atau ide yang ingin diwujudkan—kami mulai dari masalah, lalu merancang solusi yang tepat.</p></div>
+      <div className="atelier-service-list">
         {services.map((service) => {
-          const card = <><span className="home-service-icon"><ServiceIcon name={service.icon}/></span><span className="home-service-number">{service.number}</span><h3>{service.title}</h3><p>{service.description}</p><span className="home-service-link">{service.detail} <b>↗</b></span></>;
-          return service.external ? <a className="home-service-card" key={service.number} href={service.href} target="_blank" rel="noopener noreferrer">{card}</a> : <Link className="home-service-card" key={service.number} href={service.href}>{card}</Link>;
+          const content = <><span className="atelier-service-id">{service.id}</span><span className="atelier-service-icon"><ServiceGlyph index={service.id}/></span><span className="atelier-service-main"><small>{service.code}</small><strong>{service.title}</strong><p>{service.description}</p><i>{service.tags}</i></span><span className="atelier-service-cta">{service.label}<b><Arrow/></b></span></>;
+          return service.external ? <a key={service.id} className="atelier-service-row" href={service.href} target="_blank" rel="noopener noreferrer">{content}</a> : <Link key={service.id} className="atelier-service-row" href={service.href}>{content}</Link>;
         })}
       </div>
+      <div className="atelier-service-bottom"><span>LAYANAN DAPAT DISESUAIKAN DENGAN SKALA DAN KEBUTUHAN PROYEK.</span><Link href="/services">Lihat detail layanan <b>↗</b></Link></div>
     </section>
-    <section className="home-quick-access shell" aria-label="Akses utama">
-      <Link href="/projects"><span>01</span><strong>Proyek</strong><small>Portofolio & produk</small><b>↗</b></Link>
-      <Link href="/library"><span>02</span><strong>Library</strong><small>Repository & source</small><b>↗</b></Link>
-      <Link href="/journal"><span>03</span><strong>Dokumentasi</strong><small>Jurnal & catatan teknis</small><b>↗</b></Link>
-      <Link href="/community"><span>04</span><strong>Komunitas</strong><small>Diskusi & kolaborasi</small><b>↗</b></Link>
+
+    <section className="atelier-work">
+      <div className="atelier-shell">
+        <div className="atelier-section-top atelier-work-heading"><div><span className="atelier-kicker">02 / SELECTED WORK</span><h2>Dirancang. Dibangun.<br/><em>Dijalankan.</em></h2></div><div className="atelier-work-note"><p>Beberapa karya yang merepresentasikan proses eksplorasi dan implementasi—dari website bisnis hingga sistem digital.</p><Link href="/projects">Arsip proyek lengkap <b>↗</b></Link></div></div>
+        <div className="atelier-project-grid">
+          {projects.map((project) => {
+            const body = <><div className="atelier-project-image"><Image src={project.image} alt={project.name} fill sizes="(max-width: 700px) 92vw, 34vw"/><span>{project.index} / FEATURED</span><b><Arrow/></b></div><div className="atelier-project-meta"><small>{project.category}</small><h3>{project.name}</h3><p>{project.description}</p><span>Buka detail <i>↗</i></span></div></>;
+            return project.external ? <a key={project.index} href={project.href} target="_blank" rel="noopener noreferrer" className="atelier-project-card">{body}</a> : <Link key={project.index} href={project.href} className="atelier-project-card">{body}</Link>;
+          })}
+        </div>
+      </div>
     </section>
-    <section className="home-member-cta shell">
-      <div><span className="eyebrow">MEMBER WORKSPACE</span><h2>Gabung ke ruang kerja.</h2><p>Buat akun untuk mengelola profil, berinteraksi di komunitas, dan mengikuti pembaruan Library.</p></div>
-      <div className="home-member-actions"><Link href="/register" className="button-primary">Buat akun <span>↗</span></Link><Link href="/login" className="button-secondary">Masuk akun</Link></div>
+
+    <section className="atelier-product atelier-shell">
+      <div className="atelier-product-frame">
+        <div className="atelier-product-visual"><div className="atelier-product-halo"/><Image src="/images/lumora/lumora-lavender-cutout.webp" alt="Lumóra Aromatherapy Candle Lavender 85 gram" width={360} height={380} sizes="(max-width: 700px) 70vw, 330px"/><span>RV / PRODUCT NO. 001</span></div>
+        <div className="atelier-product-copy"><span className="atelier-kicker">03 / VENTURE PRODUCT</span><p className="atelier-product-parent">A PRODUCT BRAND BY RAZZAQ VENTURES</p><h2>LUMÓRA<span>®</span></h2><h3>Aromatherapy Candle — Lavender</h3><p>Produk lifestyle dengan aroma Lavender, soy wax, dan identitas visual yang dirancang untuk menghadirkan suasana tenang di rumah.</p><div className="atelier-product-spec"><span>SOY WAX</span><span>85 GRAM</span><span>LAVENDER</span></div><a href={lumoraUrl} target="_blank" rel="noopener noreferrer" className="atelier-button atelier-button-dark">Jelajahi produk <Arrow/></a><small className="atelier-product-foot">DISCOVER LUMÓRA · RAZZAQ VENTURES</small></div>
+      </div>
     </section>
+
+    <section className="atelier-contact">
+      <div className="atelier-shell atelier-contact-inner"><div><span className="atelier-kicker">04 / YOUR NEXT MOVE</span><h2>Punya ide?<br/><em>Mari wujudkan.</em></h2><p>Ceritakan kebutuhanmu. Kita susun ruang lingkup, prioritas, dan langkah pengerjaan yang masuk akal.</p></div><div className="atelier-contact-actions"><Link href="/services" className="atelier-button atelier-button-primary">Diskusikan proyek <Arrow/></Link><Link href="/register" className="atelier-contact-link">Buat akun member <span>↗</span></Link><Link href="/login" className="atelier-contact-link">Masuk ke workspace <span>↗</span></Link></div></div>
+    </section>
+    <div className="atelier-bottomline"><div className="atelier-shell"><span>ARIFI RAZZAQ LIBRARY</span><span>AN INDEPENDENT DIGITAL WORKSPACE</span><a href={venturesUrl} target="_blank" rel="noopener noreferrer">RAZZAQ VENTURES ↗</a></div></div>
   </main>;
 }
