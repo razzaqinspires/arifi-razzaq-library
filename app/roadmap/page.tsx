@@ -8,6 +8,8 @@ const available = [
   ["Command Search", "Pencarian dan navigasi cepat melalui tombol header, Ctrl/⌘ + K, atau tombol slash. Pencarian dapat diteruskan ke katalog repository Library.", "Tersedia"],
   ["SearchAction metadata", "Structured data WebSite dan SearchAction untuk halaman pencarian publik.", "Tersedia"],
   ["Unified Search", "Pencarian terpadu untuk repository publik, jurnal dan komunitas yang dipublikasikan, serta rilis Library.", "Tersedia"],
+  ["Compact services homepage", "Homepage ringkas dengan spotlight Lumóra, empat kategori layanan, akses cepat, dan CTA anggota.", "Tersedia"],
+  ["Member account experience", "Halaman masuk dan pendaftaran dengan form yang terhubung ke Nexora Cloud melalui server-side BFF.", "UI tersedia"],
 ];
 
 const planned = [
@@ -15,6 +17,7 @@ const planned = [
   ["Quality and accessibility pass", "Audit keyboard navigation, kontras, metadata, empty states, dan pengalaman mobile lintas halaman."],
   ["Library search expansion", "Perluasan pencarian ke isi file sumber, template, dan dokumentasi teknis setelah indeks konten terkurasi tersedia."],
   ["Content operations", "Alur editorial untuk draft, review, publikasi, dan catatan perubahan yang lebih terstruktur."],
+  ["Member onboarding readiness", "Verifikasi kesehatan Nexora Cloud, migrasi identitas, persistence, dan pengiriman OTP sebelum pendaftaran publik dibuka penuh."],
 ];
 
 export default function RoadmapPage() {
