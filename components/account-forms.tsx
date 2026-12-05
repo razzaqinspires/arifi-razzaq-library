@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useRouter } from "next/navigation";
 import { useState, type FormEvent } from "react";
 
@@ -60,7 +61,7 @@ export function RegisterForm() {
       <label>Nomor WhatsApp<input required type="tel" inputMode="tel" placeholder="+6281234567890" pattern="\+[1-9][0-9]{7,14}" autoComplete="tel" value={form.whatsapp} onChange={(event) => update("whatsapp", event.target.value)}/><small>Gunakan format internasional, misalnya +6281234567890.</small></label>
       <label>Tanggal lahir<input required type="date" max={new Date().toISOString().slice(0, 10)} min="1900-01-01" autoComplete="bday" value={form.birthDate} onChange={(event) => update("birthDate", event.target.value)}/></label>
       <label className="account-file-field">Foto profil<input required type="file" accept="image/jpeg,image/png,image/webp" onChange={(event) => handleAvatar(event.target.files?.[0])}/><small>JPEG, PNG, atau WebP · Maksimal 2 MB.</small></label>
-      {avatar && <div className="account-avatar-wrap"><img className="account-avatar-preview" src={avatar} alt="Pratinjau foto profil"/><span>Foto profil siap digunakan</span></div>}
+      {avatar && <div className="account-avatar-wrap"><Image className="account-avatar-preview" src={avatar} alt="Pratinjau foto profil" width={54} height={54} unoptimized/><span>Foto profil siap digunakan</span></div>}
       <div className="account-form-section"><span>02</span><strong>Keamanan akun</strong><small>Gunakan username dan password yang kuat.</small></div>
       <label>Username<input required minLength={4} maxLength={24} pattern="[a-z][a-z0-9]{3,23}" autoComplete="username" placeholder="contoh: arifi2026" value={form.username} onChange={(event) => update("username", event.target.value.toLowerCase().replace(/[^a-z0-9]/g, ""))}/><small>4–24 karakter, huruf kecil dan angka, diawali huruf.</small></label>
       <label>Password<div className="password-field"><input required minLength={12} maxLength={128} pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[^A-Za-z0-9]).{12,128}" title="Minimal 12 karakter, huruf besar, huruf kecil, angka, dan simbol." type={showPassword ? "text" : "password"} autoComplete="new-password" placeholder="Buat password yang kuat" value={form.password} onChange={(event) => update("password", event.target.value)}/><button type="button" onClick={() => setShowPassword((value) => !value)} aria-pressed={showPassword}>{showPassword ? "Sembunyikan" : "Tampilkan"}</button></div><small>Minimal 12 karakter, huruf besar, huruf kecil, angka, dan simbol.</small></label>
