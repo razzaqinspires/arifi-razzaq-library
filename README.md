@@ -16,13 +16,15 @@ Konten publik tidak dimaksudkan sebagai salinan catatan internal bisnis. Jangan 
 
 - Memadatkan homepage menjadi hero produk Lumóra, empat kategori layanan utama, akses cepat ke Proyek/Library/Jurnal/Komunitas, dan CTA anggota.
 - Menghapus pengulangan katalog repository dan showcase panjang dari homepage; katalog lengkap tetap berada pada halaman Library dan Layanan.
+- Menambahkan aset produk Lumóra dengan background transparan di `public/images/lumora/lumora-lavender-cutout.webp`; PNG cutout resolusi penuh digunakan sebagai file master produksi.
 - Mempertahankan tautan pembelian Lumóra dan situs resmi Razzaq Ventures.
 - Menampilkan empat layanan: Website Development, AI & Automation, Digital Product, serta Consulting & Support. Contoh website publik HERU BALI TOUR tetap ditautkan sebagai hasil live.
 - Merancang ulang halaman Masuk dan Buat Akun dengan panel manfaat anggota, kartu form, dan layout responsif.
 - Merapikan form pendaftaran menjadi dua tahap visual (identitas dan keamanan), preview foto profil, validasi username/password, serta kontrol tampil/sembunyikan password.
 - Memperbaiki validasi nomor WhatsApp dan status loading/error form.
 - Login/register tetap menggunakan Nexora Cloud melalui same-origin `/api/nexora/*` BFF dan cookie HttpOnly; tidak dibuat sistem autentikasi kedua.
-- Pendaftaran tetap bergantung pada Nexora Cloud, migration v3, database persisten, secrets server, dan OTP WhatsApp yang aktif. UI baru tidak menyatakan layanan tersebut siap bila prasyarat operasional belum diverifikasi.
+- Pendaftaran publik ditutup secara default oleh `NEXORA_PUBLIC_REGISTRATION_ENABLED=false`; halaman menampilkan status pra-peluncuran dan BFF menolak POST pendaftaran saat flag belum diaktifkan.
+- Pendaftaran hanya boleh dibuka setelah Nexora Cloud, migration v3, database persisten, secrets server, dan OTP WhatsApp benar-benar siap.
 - Tidak menambah dependency runtime atau mengubah skema database.
 
 ## Yang berubah pada v0.18.0 — Unified Search untuk konten publik
