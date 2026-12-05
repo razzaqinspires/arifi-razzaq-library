@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { RegisterForm } from "@/components/account-forms";
+import { RegistrationPending } from "@/components/registration-pending";
 
 export const metadata: Metadata = { title: "Buat akun anggota" };
 
@@ -23,7 +24,7 @@ export default function RegisterPage() {
         <span className="eyebrow">ARIFI RAZZAQ LIBRARY · MEMBER</span>
         <h2>Buat akun anggota.</h2>
         <p>Lengkapi data berikut. Informasi digunakan untuk identitas dan verifikasi akun.</p>
-        <RegisterForm/>
+        {process.env.NEXORA_PUBLIC_REGISTRATION_ENABLED === "true" ? <RegisterForm/> : <RegistrationPending/>}
         <div className="account-form-footnote">Pendaftaran dan verifikasi membutuhkan Nexora Cloud yang aktif serta layanan OTP WhatsApp yang terkonfigurasi.</div>
       </section>
     </main>
