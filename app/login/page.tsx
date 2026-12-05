@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { LoginForm } from "@/components/account-forms";
+import { AccountAccessPending } from "@/components/account-access-pending";
 
 export const metadata: Metadata = { title: "Masuk akun", robots: { index: false, follow: false } };
 
@@ -24,7 +25,7 @@ export default function LoginPage() {
         <span className="eyebrow">SELAMAT DATANG KEMBALI</span>
         <h2>Masuk akun.</h2>
         <p>Gunakan username dan password yang terdaftar di Library.</p>
-        <LoginForm/>
+        {process.env.NEXORA_CLOUD_URL && process.env.NEXORA_LIBRARY_INTEGRATION_KEY ? <LoginForm/> : <AccountAccessPending/>}
         <div className="account-form-footnote">Koneksi akun menggunakan sesi server Nexora dan cookie HttpOnly.</div>
       </section>
     </main>
