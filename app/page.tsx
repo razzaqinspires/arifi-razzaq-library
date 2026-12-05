@@ -51,7 +51,7 @@ export default function HomePage() {
           <div className="atelier-art-core"><span>AR</span><small>INDEPENDENT<br/>BUILDER</small></div>
           <div className="atelier-float atelier-float-top"><small>01 / APPROACH</small><strong>Think<br/>precisely.</strong></div>
           <div className="atelier-float atelier-float-bottom"><small>02 / EXECUTION</small><strong>Build<br/>with intent.</strong></div>
-          <div className="atelier-art-coordinate">3°35' N<br/>98°40' E</div>
+          <div className="atelier-art-coordinate">3°35&apos; N<br/>98°40&apos; E</div>
           <div className="atelier-art-label">A DIGITAL ATELIER<br/>BY RAZZAQ VENTURES</div>
         </div>
       </div>
