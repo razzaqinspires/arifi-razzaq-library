@@ -1247,3 +1247,16 @@ html[data-theme="dark"] .home-quick-access>a:hover{background:var(--surface-soft
 html[data-theme="dark"] .account-form input,html[data-theme="dark"] .otp-entry input,html[data-theme="dark"] .social-comment-form input{background:var(--surface-soft);border-color:var(--line);color:var(--ink)}
 html[data-theme="dark"] .password-field button{background:var(--surface-soft);border-color:var(--line);color:var(--ink-soft)}
 @media(prefers-reduced-motion:reduce){.home-service-card,.home-quick-access>a{transition:none}}
+
+
+/* Registration pre-launch state */
+.registration-pending{display:grid;gap:13px;margin-top:22px;padding:22px;border:1px solid var(--line-strong);border-radius:15px;background:var(--surface-soft)}
+.registration-pending-state{display:inline-flex;align-items:center;gap:8px;color:var(--sage-dark);font-size:8px;font-weight:850;letter-spacing:.14em}
+.registration-pending-state i{width:7px;height:7px;border-radius:50%;background:#b08b43;box-shadow:0 0 0 4px rgba(176,139,67,.13)}
+.registration-pending h3{margin:0;color:var(--ink);font-size:22px;line-height:1.2;letter-spacing:-.04em}
+.registration-pending>p{margin:0;color:var(--muted);font-size:11px;line-height:1.8}
+.registration-pending-checks{display:grid;gap:8px;padding:13px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.registration-pending-checks span{display:flex;align-items:center;gap:10px;color:var(--ink-soft);font-size:10px;font-weight:650}
+.registration-pending-checks b{color:var(--sage-dark);font-size:9px;letter-spacing:.08em}
+.registration-pending .button-secondary{justify-self:start;min-height:39px;font-size:10px}
+html[data-theme="dark"] .registration-pending{background:var(--surface-soft);border-color:var(--line)}
