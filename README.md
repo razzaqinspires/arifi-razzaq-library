@@ -1,6 +1,6 @@
 # Arifi Razzaq Library — Projects, Products & Documentation
 
-**Versi: 0.18.0** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
+**Versi: 0.19.0** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
 
 Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, eksperimen, dan diskusi komunitas. Website ini mengembangkan Creator Library menjadi pusat proyek dan dokumentasi dengan area yang dipisahkan melalui navigasi khusus:
 
@@ -11,6 +11,19 @@ Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, 
 
 Konten publik tidak dimaksudkan sebagai salinan catatan internal bisnis. Jangan publikasikan modal, data pribadi, kredensial, token, password, konfigurasi privat, atau informasi pihak lain tanpa izin.
 
+
+## Yang berubah pada v0.19.0 — Lumóra spotlight, compact homepage, dan member account UX
+
+- Memadatkan homepage menjadi hero produk Lumóra, empat kategori layanan utama, akses cepat ke Proyek/Library/Jurnal/Komunitas, dan CTA anggota.
+- Menghapus pengulangan katalog repository dan showcase panjang dari homepage; katalog lengkap tetap berada pada halaman Library dan Layanan.
+- Mempertahankan tautan pembelian Lumóra dan situs resmi Razzaq Ventures.
+- Menampilkan empat layanan: Website Development, AI & Automation, Digital Product, serta Consulting & Support. Contoh website publik HERU BALI TOUR tetap ditautkan sebagai hasil live.
+- Merancang ulang halaman Masuk dan Buat Akun dengan panel manfaat anggota, kartu form, dan layout responsif.
+- Merapikan form pendaftaran menjadi dua tahap visual (identitas dan keamanan), preview foto profil, validasi username/password, serta kontrol tampil/sembunyikan password.
+- Memperbaiki validasi nomor WhatsApp dan status loading/error form.
+- Login/register tetap menggunakan Nexora Cloud melalui same-origin `/api/nexora/*` BFF dan cookie HttpOnly; tidak dibuat sistem autentikasi kedua.
+- Pendaftaran tetap bergantung pada Nexora Cloud, migration v3, database persisten, secrets server, dan OTP WhatsApp yang aktif. UI baru tidak menyatakan layanan tersebut siap bila prasyarat operasional belum diverifikasi.
+- Tidak menambah dependency runtime atau mengubah skema database.
 
 ## Yang berubah pada v0.18.0 — Unified Search untuk konten publik
 
