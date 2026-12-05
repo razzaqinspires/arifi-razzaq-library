@@ -7,8 +7,8 @@ const heruUrl = "https://heru-bali-tour-website.vercel.app/";
 const services = [
   { number: "01", icon: "web", title: "Website Development", description: "Company profile, landing page, katalog, dan website bisnis yang responsif.", detail: "Lihat portofolio", href: heruUrl, external: true },
   { number: "02", icon: "ai", title: "AI & Automation", description: "Integrasi AI, bot WhatsApp, API, dan otomasi alur kerja.", detail: "Detail layanan", href: "/services", external: false },
-  { number: "03", icon: "product", title: "Digital Product", description: "Produk digital, template, script, aset, dan solusi e-commerce.", detail: "Detail layanan", href: "/services", external: false },
-  { number: "04", icon: "support", title: "Consulting & Support", description: "Konsultasi teknis, maintenance, optimasi, dan pengembangan lanjutan.", detail: "Konsultasi", href: "/services", external: false }
+  { number: "03", icon: "product", title: "Digital Product & Commerce", description: "Produk digital, template, script, aset, dan solusi e-commerce.", detail: "Detail layanan", href: "/services", external: false },
+  { number: "04", icon: "support", title: "Maintenance & Support", description: "Konsultasi teknis, maintenance, optimasi, dan pengembangan lanjutan.", detail: "Konsultasi", href: "/services", external: false }
 ] as const;
 
 function ServiceIcon({ name }: { name: string }) {
@@ -32,7 +32,7 @@ export default function HomePage() {
       </div>
       <div className="compact-product">
         <div className="compact-product-glow"/>
-        <img className="compact-product-image" src="/images/projects/lumora-lavender-razzaq-ventures.webp" alt="Lumóra Aromatherapy Candle Lavender dari Razzaq Ventures" fetchPriority="high"/>
+        <img className="compact-product-image" src="/images/lumora/lumora-lavender-cutout.webp" alt="Lumóra Aromatherapy Candle Lavender dari Razzaq Ventures" fetchPriority="high"/>
         <div className="compact-product-caption"><div><span className="eyebrow">PRODUCT BRAND · RAZZAQ VENTURES</span><strong>LUMÓRA</strong><small>Aromatherapy Candle — Lavender · Soy Wax · 85 g</small></div><a href={lumoraUrl} target="_blank" rel="noopener noreferrer" aria-label="Lihat Lumóra di Shopee">↗</a></div>
       </div>
     </section>
