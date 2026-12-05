@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import { RegisterForm } from "@/components/account-forms";
 import { RegistrationPending } from "@/components/registration-pending";
 
@@ -9,7 +10,7 @@ export default function RegisterPage() {
   return (
     <main className="account-page account-page-register shell">
       <section className="account-presentation">
-        <Link href="/" className="account-brand"><img src="/brand/arifi-razzaq-monogram.svg" alt="" width="42" height="42"/><span>ARIFI RAZZAQ LIBRARY<small>BY RAZZAQ VENTURES</small></span></Link>
+        <Link href="/" className="account-brand"><Image src="/brand/arifi-razzaq-monogram.svg" alt="" width={42} height={42}/><span>ARIFI RAZZAQ LIBRARY<small>BY RAZZAQ VENTURES</small></span></Link>
         <span className="eyebrow">JOIN THE WORKSPACE</span>
         <h1>Mulai terhubung dengan karya dan komunitas.</h1>
         <p>Buat identitas anggota untuk berpartisipasi dalam ruang diskusi dan mengikuti perkembangan produk digital.</p>
