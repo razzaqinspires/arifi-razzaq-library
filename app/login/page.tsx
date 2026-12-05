@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import { LoginForm } from "@/components/account-forms";
 
 export const metadata: Metadata = { title: "Masuk akun", robots: { index: false, follow: false } };
@@ -8,7 +9,7 @@ export default function LoginPage() {
   return (
     <main className="account-page shell">
       <section className="account-presentation">
-        <Link href="/" className="account-brand"><img src="/brand/arifi-razzaq-monogram.svg" alt="" width="42" height="42"/><span>ARIFI RAZZAQ LIBRARY<small>BY RAZZAQ VENTURES</small></span></Link>
+        <Link href="/" className="account-brand"><Image src="/brand/arifi-razzaq-monogram.svg" alt="" width={42} height={42}/><span>ARIFI RAZZAQ LIBRARY<small>BY RAZZAQ VENTURES</small></span></Link>
         <span className="eyebrow">MEMBER WORKSPACE</span>
         <h1>Ruang kerja digital Anda, dalam satu akun.</h1>
         <p>Masuk untuk mengelola profil, mengikuti diskusi, dan mengakses aktivitas komunitas Library.</p>
