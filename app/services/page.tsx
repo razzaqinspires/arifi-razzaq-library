@@ -1,5 +1,3 @@
-import Link from "next/link";
-
 const services = [
   { id: "website-development", number: "01", category: "WEBSITE DEVELOPMENT", title: "Website bisnis & company profile", description: "Website profil usaha, layanan, portofolio, FAQ, dan formulir kontak. Dapat disesuaikan untuk bisnis lokal maupun perusahaan." },
   { id: "tour-travel", number: "02", category: "WEBSITE DEVELOPMENT", title: "Tour, travel & rental", description: "Katalog armada atau paket perjalanan, halaman layanan, informasi destinasi, dan permintaan booking WhatsApp." },
