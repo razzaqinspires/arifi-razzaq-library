@@ -1,32 +1,60 @@
 import Link from "next/link";
-import { LibraryBrowser } from "@/components/library-browser";
-import { BusinessShowcase } from "@/components/business-showcase";
-import { WorkspaceIcon } from "@/components/workspace-icon";
 
-const workspaceLinks = [
-  { number: "01", icon: "projects" as const, title: "Project portfolio", description: "Lihat produk, eksperimen, dan sistem yang sedang dikembangkan.", href: "/projects", label: "Jelajahi proyek" },
-  { number: "02", icon: "archive" as const, title: "Engineering archive", description: "Telusuri repository, source snapshot, dan dossier teknis internal.", href: "/next", label: "Buka engineering archive" },
-  { number: "03", icon: "library" as const, title: "Knowledge library", description: "Akses dokumentasi, panduan, script, dan rilis yang siap dibagikan.", href: "/library", label: "Telusuri library" },
-  { number: "04", icon: "journal" as const, title: "Work journal", description: "Ikuti catatan proses, keputusan teknis, dan perkembangan proyek.", href: "/journal", label: "Baca jurnal" },
-];
+const venturesUrl = "https://razzaq-ventures-platform.vercel.app/";
+const lumoraUrl = "https://shopee.co.id/Kado-Unik-Berkesan-%E2%80%93-LUMORA-Aromatherapy-Candle-Lilin-Soy-Wax-Handmade-85g-i.1003147266.56615863881?extraParams=%7B%22display_model_id%22%3A356355495087%2C%22model_selection_logic%22%3A3%7D";
+const heruUrl = "https://heru-bali-tour-website.vercel.app/";
+
+const services = [
+  { number: "01", icon: "web", title: "Website Development", description: "Company profile, landing page, katalog, dan website bisnis yang responsif.", detail: "Lihat portofolio", href: heruUrl, external: true },
+  { number: "02", icon: "ai", title: "AI & Automation", description: "Integrasi AI, bot WhatsApp, API, dan otomasi alur kerja.", detail: "Detail layanan", href: "/services", external: false },
+  { number: "03", icon: "product", title: "Digital Product", description: "Produk digital, template, script, aset, dan solusi e-commerce.", detail: "Detail layanan", href: "/services", external: false },
+  { number: "04", icon: "support", title: "Consulting & Support", description: "Konsultasi teknis, maintenance, optimasi, dan pengembangan lanjutan.", detail: "Konsultasi", href: "/services", external: false }
+] as const;
+
+function ServiceIcon({ name }: { name: string }) {
+  const common = { fill: "none", stroke: "currentColor", strokeWidth: 1.7, strokeLinecap: "round" as const, strokeLinejoin: "round" as const };
+  if (name === "web") return <svg viewBox="0 0 24 24" aria-hidden="true" {...common}><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4M7 8l3 3-3 3m5 0h4"/></svg>;
+  if (name === "ai") return <svg viewBox="0 0 24 24" aria-hidden="true" {...common}><rect x="5" y="6" width="14" height="13" rx="3"/><path d="M12 3v3M9 11h.01M15 11h.01M9 15h6M2 10h3m14 0h3M8 19v2m8-2v2"/></svg>;
+  if (name === "product") return <svg viewBox="0 0 24 24" aria-hidden="true" {...common}><path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5M3 16l9 5 9-5"/></svg>;
+  return <svg viewBox="0 0 24 24" aria-hidden="true" {...common}><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><path d="M4 13H3a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h3v-7H4Zm16 0h1a2 2 0 0 1 2 2v2a2 2 0 0 1-2 2h-3v-7h2Z"/><path d="M17 19a5 5 0 0 1-5 3h-1"/></svg>;
+}
 
 export default function HomePage() {
-  return <main>
-    <section className="hero-section library-hero"><div className="shell hero-content"><div className="hero-copy">
-      <div className="eyebrow"><span className="status-dot"/> DIGITAL WORKSPACE & PROJECT ARCHIVE</div>
-      <p className="hero-overline">ARIFI RAZZAQ <span>/</span> RAZZAQ VENTURES</p>
-      <h1>Build with purpose.<br/><span>Document every step.</span></h1>
-      <p className="hero-description">Pusat portofolio, produk digital, dokumentasi teknis, dan perjalanan pengembangan proyek Arifi Razzaq bersama Razzaq Ventures.</p>
-      <div className="hero-actions"><Link href="/projects" className="button-primary">Jelajahi proyek <span>↗</span></Link><Link href="/services" className="button-secondary">Konsultasi layanan <span>↗</span></Link></div>
-      <div className="hero-note"><span className="hero-note-mark"><img src="/brand/razzaq-ventures-symbol.svg" alt="Razzaq Ventures" width="54" height="54"/></span><span><strong>Digital solutions, products & innovation</strong><small>PROJECTS · PRODUCTS · DOCUMENTATION</small></span></div>
-    </div><div className="hero-visual hero-library-image"><img src="/images/library-workspace.jpg" alt="Visual ruang kerja digital Arifi Razzaq Library"/></div></div><div className="hero-footer shell"><span>PROJECT ARCHIVE · OPEN TEMPLATES · TECHNICAL NOTES</span><span>RAZZAQ VENTURES <b>•</b> INDONESIA</span></div></section>
-    <div className="shell"><div className="home-tabs"><Link href="/projects">Proyek & Portofolio</Link><Link href="/services">Layanan Profesional</Link><Link href="/library">File & Dokumentasi</Link><Link href="/journal">Rekam Jejak</Link><Link href="/community">Komunitas</Link><Link href="/templates">Template Terbuka</Link></div></div>
-    <section className="workspace-hub shell" aria-labelledby="workspace-heading">
-      <div className="workspace-heading"><div><span className="eyebrow">WORKSPACE NAVIGATOR · 2026</span><h2 id="workspace-heading">Satu ruang untuk seluruh alur kerja.</h2><p>Masuk langsung ke area kerja berdasarkan hal yang ingin ditelusuri.</p></div><Link className="workspace-index-link" href="/roadmap">Lihat pengembangan platform ↗</Link></div>
-      <div className="workspace-grid">{workspaceLinks.map((item)=><article className="workspace-card" key={item.number}><div className="workspace-card-top"><span className="workspace-icon"><WorkspaceIcon name={item.icon}/></span><span className="workspace-number">{item.number}</span></div><h3>{item.title}</h3><p>{item.description}</p><Link href={item.href}>{item.label} <span>→</span></Link></article>)}</div>
+  return <main className="home-compact">
+    <section className="compact-hero shell">
+      <div className="compact-hero-copy">
+        <span className="eyebrow compact-kicker"><i/> DIGITAL WORKSPACE · RAZZAQ VENTURES</span>
+        <p className="compact-overline">PROJECTS · SERVICES · PRODUCTS</p>
+        <h1>Arifi Razzaq <span>Library.</span></h1>
+        <p className="compact-intro">Pusat karya, layanan digital, produk, dan dokumentasi teknis dalam satu ruang yang terorganisasi.</p>
+        <div className="compact-hero-actions"><Link href="/library" className="button-primary">Jelajahi Library <span>↗</span></Link><Link href="/services" className="button-secondary">Lihat layanan <span>→</span></Link></div>
+        <div className="compact-proof"><span><b>103+</b> repository publik</span><i/><span>Proyek & dokumentasi</span><i/><span>Razzaq Ventures</span></div>
+      </div>
+      <div className="compact-product">
+        <div className="compact-product-glow"/>
+        <img className="compact-product-image" src="/images/projects/lumora-lavender-razzaq-ventures.webp" alt="Lumóra Aromatherapy Candle Lavender dari Razzaq Ventures" fetchPriority="high"/>
+        <div className="compact-product-caption"><div><span className="eyebrow">PRODUCT BRAND · RAZZAQ VENTURES</span><strong>LUMÓRA</strong><small>Aromatherapy Candle — Lavender · Soy Wax · 85 g</small></div><a href={lumoraUrl} target="_blank" rel="noopener noreferrer" aria-label="Lihat Lumóra di Shopee">↗</a></div>
+      </div>
     </section>
-    <BusinessShowcase />
-    <section className="library-home shell"><div className="section-heading"><div><span className="eyebrow">PUBLIC FILE ARCHIVE</span><h2>Library & dokumentasi terbuka.</h2><p>Source code, panduan, skrip, dan rilis yang memang disiapkan untuk dibagikan.</p></div><Link className="text-button" href="/library">Buka seluruh library ↗</Link></div><LibraryBrowser /></section>
-    <section className="home-service-strip"><div className="shell home-service-inner"><div><span className="eyebrow">RAZZAQ VENTURES · DIGITAL SERVICES</span><h2>Butuh website atau solusi digital?</h2><p>Konsultasikan kebutuhan bisnis, ruang lingkup, dan target proyek sebelum penawaran dibuat.</p></div><Link href="/services" className="button-primary">Lihat layanan <span>↗</span></Link></div></section>
+    <section className="home-services shell" aria-labelledby="home-services-title">
+      <header className="home-section-heading"><div><span className="eyebrow">LAYANAN YANG TERSEDIA</span><h2 id="home-services-title">Solusi digital, dengan tujuan yang jelas.</h2></div><Link href="/services">Seluruh layanan <span>↗</span></Link></header>
+      <div className="home-service-grid">
+        {services.map((service) => {
+          const card = <><span className="home-service-icon"><ServiceIcon name={service.icon}/></span><span className="home-service-number">{service.number}</span><h3>{service.title}</h3><p>{service.description}</p><span className="home-service-link">{service.detail} <b>↗</b></span></>;
+          return service.external ? <a className="home-service-card" key={service.number} href={service.href} target="_blank" rel="noopener noreferrer">{card}</a> : <Link className="home-service-card" key={service.number} href={service.href}>{card}</Link>;
+        })}
+      </div>
+    </section>
+    <section className="home-quick-access shell" aria-label="Akses utama">
+      <Link href="/projects"><span>01</span><strong>Proyek</strong><small>Portofolio & produk</small><b>↗</b></Link>
+      <Link href="/library"><span>02</span><strong>Library</strong><small>Repository & source</small><b>↗</b></Link>
+      <Link href="/journal"><span>03</span><strong>Dokumentasi</strong><small>Jurnal & catatan teknis</small><b>↗</b></Link>
+      <Link href="/community"><span>04</span><strong>Komunitas</strong><small>Diskusi & kolaborasi</small><b>↗</b></Link>
+    </section>
+    <section className="home-member-cta shell">
+      <div><span className="eyebrow">MEMBER WORKSPACE</span><h2>Gabung ke ruang kerja.</h2><p>Buat akun untuk mengelola profil, berinteraksi di komunitas, dan mengikuti pembaruan Library.</p></div>
+      <div className="home-member-actions"><Link href="/register" className="button-primary">Buat akun <span>↗</span></Link><Link href="/login" className="button-secondary">Masuk akun</Link></div>
+    </section>
+    <footer className="home-brand-footer shell"><a href={venturesUrl} target="_blank" rel="noopener noreferrer"><img src="/brand/razzaq-ventures-symbol.svg" alt="" width="30" height="30"/><span>RAZZAQ VENTURES <small>Official website ↗</small></span></a><span>ARIFI RAZZAQ LIBRARY · INDONESIA</span></footer>
   </main>;
 }
