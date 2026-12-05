@@ -6,6 +6,8 @@ const routes = [
   "/services",
   "/library",
   "/search",
+  "/login",
+  "/register",
   "/journal",
   "/community",
   "/templates",
