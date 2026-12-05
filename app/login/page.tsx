@@ -1,3 +1,31 @@
-import type { Metadata } from 'next';import { LoginForm } from '@/components/account-forms';
-export const metadata:Metadata={title:'Masuk akun'};
-export default function LoginPage(){return <main className="account-page shell"><section className="account-card"><span className="eyebrow">MEMBER ACCESS</span><h1>Selamat datang kembali.</h1><p>Masuk menggunakan username dan password akun Library.</p><LoginForm/></section></main>}
+import type { Metadata } from "next";
+import Link from "next/link";
+import { LoginForm } from "@/components/account-forms";
+
+export const metadata: Metadata = { title: "Masuk akun" };
+
+export default function LoginPage() {
+  return (
+    <main className="account-page shell">
+      <section className="account-presentation">
+        <Link href="/" className="account-brand"><img src="/brand/arifi-razzaq-monogram.svg" alt="" width="42" height="42"/><span>ARIFI RAZZAQ LIBRARY<small>BY RAZZAQ VENTURES</small></span></Link>
+        <span className="eyebrow">MEMBER WORKSPACE</span>
+        <h1>Ruang kerja digital Anda, dalam satu akun.</h1>
+        <p>Masuk untuk mengelola profil, mengikuti diskusi, dan mengakses aktivitas komunitas Library.</p>
+        <div className="account-benefits">
+          <span><b>01</b><strong>Profil anggota</strong><small>Identitas dan verifikasi akun.</small></span>
+          <span><b>02</b><strong>Komunitas</strong><small>Diskusi dan interaksi publik.</small></span>
+          <span><b>03</b><strong>Pembaruan</strong><small>Ikuti rilis serta catatan terbaru.</small></span>
+        </div>
+        <Link href="/register" className="account-side-link">Belum memiliki akun? Buat akun ↗</Link>
+      </section>
+      <section className="account-card">
+        <span className="eyebrow">SELAMAT DATANG KEMBALI</span>
+        <h2>Masuk akun.</h2>
+        <p>Gunakan username dan password yang terdaftar di Library.</p>
+        <LoginForm/>
+        <div className="account-form-footnote">Koneksi akun menggunakan sesi server Nexora dan cookie HttpOnly.</div>
+      </section>
+    </main>
+  );
+}
