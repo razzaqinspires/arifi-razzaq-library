@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 
 const venturesUrl = "https://razzaq-ventures-platform.vercel.app/";
 const lumoraUrl = "https://shopee.co.id/Kado-Unik-Berkesan-%E2%80%93-LUMORA-Aromatherapy-Candle-Lilin-Soy-Wax-Handmade-85g-i.1003147266.56615863881?extraParams=%7B%22display_model_id%22%3A356355495087%2C%22model_selection_logic%22%3A3%7D";
@@ -32,7 +33,7 @@ export default function HomePage() {
       </div>
       <div className="compact-product">
         <div className="compact-product-glow"/>
-        <img className="compact-product-image" src="/images/lumora/lumora-lavender-cutout.webp" alt="Lumóra Aromatherapy Candle Lavender dari Razzaq Ventures" fetchPriority="high"/>
+        <Image className="compact-product-image" src="/images/lumora/lumora-lavender-cutout.webp" alt="Lumóra Aromatherapy Candle Lavender dari Razzaq Ventures" width={230} height={243} sizes="(max-width: 640px) 230px, 300px" priority/>
         <div className="compact-product-caption"><div><span className="eyebrow">PRODUCT BRAND · RAZZAQ VENTURES</span><strong>LUMÓRA</strong><small>Aromatherapy Candle — Lavender · Soy Wax · 85 g</small></div><a href={lumoraUrl} target="_blank" rel="noopener noreferrer" aria-label="Lihat Lumóra di Shopee">↗</a></div>
       </div>
     </section>
@@ -55,6 +56,6 @@ export default function HomePage() {
       <div><span className="eyebrow">MEMBER WORKSPACE</span><h2>Gabung ke ruang kerja.</h2><p>Buat akun untuk mengelola profil, berinteraksi di komunitas, dan mengikuti pembaruan Library.</p></div>
       <div className="home-member-actions"><Link href="/register" className="button-primary">Buat akun <span>↗</span></Link><Link href="/login" className="button-secondary">Masuk akun</Link></div>
     </section>
-    <footer className="home-brand-footer shell"><a href={venturesUrl} target="_blank" rel="noopener noreferrer"><img src="/brand/razzaq-ventures-symbol.svg" alt="" width="30" height="30"/><span>RAZZAQ VENTURES <small>Official website ↗</small></span></a><span>ARIFI RAZZAQ LIBRARY · INDONESIA</span></footer>
+    <footer className="home-brand-footer shell"><a href={venturesUrl} target="_blank" rel="noopener noreferrer"><Image src="/brand/razzaq-ventures-symbol.svg" alt="" width={30} height={30}/><span>RAZZAQ VENTURES <small>Official website ↗</small></span></a><span>ARIFI RAZZAQ LIBRARY · INDONESIA</span></footer>
   </main>;
 }
