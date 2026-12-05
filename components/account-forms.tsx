@@ -109,6 +109,7 @@ export function RegisterForm() {
         cache: "no-store",
         body: JSON.stringify({
           ...form,
+          whatsapp: form.whatsapp.startsWith("+") ? form.whatsapp : `+${form.whatsapp}`,
           confirmPassword: form.confirm,
           avatarDataUrl: avatar,
         }),
@@ -146,7 +147,7 @@ export function RegisterForm() {
 
           <label>Nama lengkap<input required minLength={2} maxLength={100} autoComplete="name" placeholder="Masukkan nama lengkap" value={form.fullName} onChange={(event) => update("fullName", event.target.value)}/></label>
 
-          <label>Nomor WhatsApp<div className="account-input-with-prefix"><span>+</span><input required type="tel" inputMode="tel" placeholder="6281234567890" pattern="[1-9][0-9]{7,14}" autoComplete="tel" value={form.whatsapp} onChange={(event) => update("whatsapp", event.target.value.replace(/[^0-9]/g, "")}/></div><small>Masukkan kode negara dan nomor tanpa spasi. Contoh: 6281234567890.</small></label>
+          <label>Nomor WhatsApp<div className="account-input-with-prefix"><span>+</span><input required type="tel" inputMode="tel" placeholder="6281234567890" pattern="[1-9][0-9]{7,14}" autoComplete="tel" value={form.whatsapp} onChange={(event) => update("whatsapp", event.target.value.replace(/[^0-9]/g, ""))}/></div><small>Masukkan kode negara dan nomor tanpa spasi. Contoh: 6281234567890.</small></label>
 
           <label>Tanggal lahir<input required type="date" max={new Date().toISOString().slice(0, 10)} min="1900-01-01" autoComplete="bday" value={form.birthDate} onChange={(event) => update("birthDate", event.target.value)}/></label>
 
