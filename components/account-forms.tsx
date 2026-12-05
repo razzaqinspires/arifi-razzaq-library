@@ -57,7 +57,7 @@ export function RegisterForm() {
     <form className="account-form register-form" onSubmit={submit}>
       <div className="account-form-section"><span>01</span><strong>Identitas anggota</strong><small>Informasi dasar profil Anda.</small></div>
       <label>Nama lengkap<input required minLength={2} maxLength={100} autoComplete="name" placeholder="Nama sesuai identitas" value={form.fullName} onChange={(event) => update("fullName", event.target.value)}/></label>
-      <label>Nomor WhatsApp<input required type="tel" inputMode="tel" placeholder="+6281234567890" pattern="\\+[1-9][0-9]{7,14}" autoComplete="tel" value={form.whatsapp} onChange={(event) => update("whatsapp", event.target.value)}/><small>Gunakan format internasional, misalnya +6281234567890.</small></label>
+      <label>Nomor WhatsApp<input required type="tel" inputMode="tel" placeholder="+6281234567890" pattern="\+[1-9][0-9]{7,14}" autoComplete="tel" value={form.whatsapp} onChange={(event) => update("whatsapp", event.target.value)}/><small>Gunakan format internasional, misalnya +6281234567890.</small></label>
       <label>Tanggal lahir<input required type="date" max={new Date().toISOString().slice(0, 10)} min="1900-01-01" autoComplete="bday" value={form.birthDate} onChange={(event) => update("birthDate", event.target.value)}/></label>
       <label className="account-file-field">Foto profil<input required type="file" accept="image/jpeg,image/png,image/webp" onChange={(event) => handleAvatar(event.target.files?.[0])}/><small>JPEG, PNG, atau WebP · Maksimal 2 MB.</small></label>
       {avatar && <div className="account-avatar-wrap"><img className="account-avatar-preview" src={avatar} alt="Pratinjau foto profil"/><span>Foto profil siap digunakan</span></div>}
