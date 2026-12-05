@@ -1,6 +1,6 @@
 # Arifi Razzaq Library — Projects, Products & Documentation
 
-**Versi: 0.19.0** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
+**Versi: 0.20.0** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
 
 Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, eksperimen, dan diskusi komunitas. Website ini mengembangkan Creator Library menjadi pusat proyek dan dokumentasi dengan area yang dipisahkan melalui navigasi khusus:
 
@@ -11,6 +11,18 @@ Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, 
 
 Konten publik tidak dimaksudkan sebagai salinan catatan internal bisnis. Jangan publikasikan modal, data pribadi, kredensial, token, password, konfigurasi privat, atau informasi pihak lain tanpa izin.
 
+
+## Yang berubah pada v0.20.0 — member login dan two-step registration
+
+- Membangun ulang form pendaftaran menjadi dua langkah: identitas anggota dan keamanan akun.
+- Menambahkan indikator progres, ringkasan profil sebelum submit, pratinjau foto, kontrol mengganti/menghapus foto, serta validasi username dan password secara langsung.
+- Menampilkan persyaratan password (panjang, huruf besar/kecil, angka, dan simbol) sebelum tombol pendaftaran diaktifkan.
+- Menormalisasi nomor WhatsApp menjadi format E.164 ketika dikirim ke layanan identitas, dengan kode negara ditampilkan terpisah pada input.
+- Menambahkan tombol tampil/sembunyikan password, indikator proses, pesan error yang lebih jelas, pencegahan submit ganda, dan navigasi antar-langkah.
+- Merapikan login dengan normalisasi username, penanganan respons API yang aman, state verifikasi, serta tautan bantuan akses akun.
+- Mengubah halaman status backend yang belum aktif agar tidak mengekspos nama environment variable kepada pengunjung.
+- Memastikan halaman login dan pendaftaran membaca status konfigurasi server secara dinamis.
+- Tidak mengubah kontrak endpoint Nexora yang sudah digunakan. Pendaftaran tetap terkunci sampai layanan identitas dan verifikasi WhatsApp siap.
 
 ## Yang berubah pada v0.19.0 — Lumóra spotlight, compact homepage, dan member account UX
 
