@@ -32,6 +32,9 @@ jobs:
       - name: Install dependencies
         run: npm ci --no-audit --no-fund
 
+      - name: Nexora member integration contract
+        run: npm run test:nexora-integration
+
       - name: ESLint
         run: npm run lint
 
