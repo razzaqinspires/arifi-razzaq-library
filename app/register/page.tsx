@@ -5,6 +5,7 @@ import { RegisterForm } from "@/components/account-forms";
 import { RegistrationPending } from "@/components/registration-pending";
 
 export const metadata: Metadata = { title: "Buat akun anggota", robots: { index: false, follow: false } };
+export const dynamic = "force-dynamic";
 
 export default function RegisterPage() {
   return (
@@ -12,8 +13,8 @@ export default function RegisterPage() {
       <section className="account-presentation">
         <Link href="/" className="account-brand"><Image src="/brand/arifi-razzaq-monogram.svg" alt="" width={42} height={42}/><span>ARIFI RAZZAQ LIBRARY<small>BY RAZZAQ VENTURES</small></span></Link>
         <span className="eyebrow">JOIN THE WORKSPACE</span>
-        <h1>Mulai terhubung dengan karya dan komunitas.</h1>
-        <p>Buat identitas anggota untuk berpartisipasi dalam ruang diskusi dan mengikuti perkembangan produk digital.</p>
+        <h1>Buat ruang Anda di dalam Library.</h1>
+        <p>Bangun identitas anggota, bergabung dalam diskusi, dan ikuti perjalanan pengembangan produk digital.</p>
         <div className="account-benefits">
           <span><b>01</b><strong>Identitas pribadi</strong><small>Profil anggota dengan username unik.</small></span>
           <span><b>02</b><strong>Interaksi komunitas</strong><small>Posting, komentar, dan diskusi.</small></span>
