@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { LoginForm } from "@/components/account-forms";
 
-export const metadata: Metadata = { title: "Masuk akun" };
+export const metadata: Metadata = { title: "Masuk akun", robots: { index: false, follow: false } };
 
 export default function LoginPage() {
   return (
