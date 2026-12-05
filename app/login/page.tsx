@@ -5,6 +5,7 @@ import { LoginForm } from "@/components/account-forms";
 import { AccountAccessPending } from "@/components/account-access-pending";
 
 export const metadata: Metadata = { title: "Masuk akun", robots: { index: false, follow: false } };
+export const dynamic = "force-dynamic";
 
 export default function LoginPage() {
   return (
@@ -12,8 +13,8 @@ export default function LoginPage() {
       <section className="account-presentation">
         <Link href="/" className="account-brand"><Image src="/brand/arifi-razzaq-monogram.svg" alt="" width={42} height={42}/><span>ARIFI RAZZAQ LIBRARY<small>BY RAZZAQ VENTURES</small></span></Link>
         <span className="eyebrow">MEMBER WORKSPACE</span>
-        <h1>Ruang kerja digital Anda, dalam satu akun.</h1>
-        <p>Masuk untuk mengelola profil, mengikuti diskusi, dan mengakses aktivitas komunitas Library.</p>
+        <h1>Satu akun untuk melanjutkan aktivitas Anda.</h1>
+        <p>Kelola profil anggota, ikuti diskusi, simpan aktivitas, dan pantau pembaruan dari satu ruang kerja.</p>
         <div className="account-benefits">
           <span><b>01</b><strong>Profil anggota</strong><small>Identitas dan verifikasi akun.</small></span>
           <span><b>02</b><strong>Komunitas</strong><small>Diskusi dan interaksi publik.</small></span>
