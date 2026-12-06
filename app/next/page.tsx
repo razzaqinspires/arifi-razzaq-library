@@ -4,6 +4,8 @@ import repositoryIndex from "@/data/github/repositories.json";
 import dossierIndex from "@/data/github/repository-dossiers.json";
 import { getRepositoryCategory } from "@/lib/github-categories";
 import { readGithubSourceSnapshot } from "@/lib/github-source-reader.mjs";
+import { buildProjectIntelligence } from "@/lib/project-intelligence.mjs";
+import { ProjectIntelligenceDashboard } from "@/components/project-intelligence-dashboard";
 
 type RepositoryItem = {
   id: string; full_name: string; name: string; visibility: string; default_branch: string;
@@ -73,6 +75,47 @@ export default async function NextArchivePage({ searchParams }: { searchParams: 
   const previousRepo = currentIndex > 0 ? categoryPeers[currentIndex - 1] : undefined;
   const nextRepo = currentIndex >= 0 && currentIndex < categoryPeers.length - 1 ? categoryPeers[currentIndex + 1] : undefined;
   const backHref = params.category ? `/library?category=${encodeURIComponent(params.category)}` : "/library";
+  const dashboardRepositories = allPublic.map((item) => {
+    const itemDossier = dossiers.find((entry) => entry.name.toLowerCase() === item.name.toLowerCase());
+    const context = [itemDossier?.summary, itemDossier?.stack, ...(itemDossier?.files || [])].filter(Boolean).join(" ");
+    return {
+      name: item.name,
+      fullName: item.full_name,
+      description: item.description || "",
+      category: getRepositoryCategory(item, context),
+      language: item.language || null,
+      branch: item.default_branch,
+      archived: item.archived,
+      auditStatus: item.audit_status || itemDossier?.review_status || null,
+      archiveStatus: item.source_archive_status || null,
+      archivedFileCount: item.source_archived_file_count ?? item.source_archived_paths?.length ?? 0,
+      snapshotCount: item.source_snapshot_count || 0,
+      updatedAt: item.updated_at || null,
+      pushedAt: item.pushed_at || null,
+      stars: item.stargazers_count || 0,
+      forks: item.forks_count || 0,
+      license: item.license || null,
+      topics: item.topics || [],
+      stack: itemDossier?.stack || "",
+      summary: cleanMarkdown(itemDossier?.summary) || item.description || "",
+      hasDossier: Boolean(itemDossier),
+    };
+  });
+  const projectIntelligence = buildProjectIntelligence(dashboardRepositories, repositoryIndex.generated_at);
+
+  if (!selected) {
+    return (
+      <main className="inner-page dossier-page intelligence-page">
+        <div className="shell intelligence-shell">
+          <div className="intelligence-page-top">
+            <div><span className="eyebrow">ENGINEERING ARCHIVE · /NEXT</span><p>Project intelligence workspace</p></div>
+            <Link href="/library" className="button-secondary">Katalog repository ↗</Link>
+          </div>
+          <ProjectIntelligenceDashboard data={projectIntelligence} repositories={dashboardRepositories} />
+        </div>
+      </main>
+    );
+  }
 
   if (!selectedRepo) {
     return <main className="inner-page dossier-page"><div className="shell dossier-shell">
