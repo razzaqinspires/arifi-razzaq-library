@@ -1,0 +1,31 @@
+export type ProjectIntelligenceRepository = {
+  name: string;
+  fullName: string;
+  description: string;
+  category: string;
+  language: string | null;
+  branch: string;
+  archived: boolean;
+  auditStatus: string | null;
+  archiveStatus: string | null;
+  archivedFileCount: number;
+  snapshotCount: number;
+  updatedAt: string | null;
+  pushedAt: string | null;
+  stars: number;
+  forks: number;
+  license: string | null;
+  topics: string[];
+  stack: string;
+  summary: string;
+  hasDossier: boolean;
+};
+export function buildProjectIntelligence(repositories: ProjectIntelligenceRepository[], generatedAt?: string | null): {
+  generatedAt: string | null;
+  metrics: { repositories: number; sourceSnapshots: number; archivedFiles: number; reviewed: number; dossierRecords: number };
+  categories: { name: string; count: number }[];
+  evidence: { status: string; count: number }[];
+  archives: { status: string; count: number }[];
+  technologies: { label: string; count: number }[];
+  recent: ProjectIntelligenceRepository[];
+};
