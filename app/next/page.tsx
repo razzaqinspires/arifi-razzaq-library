@@ -3,6 +3,7 @@ import type { ReactNode } from "react";
 import repositoryIndex from "@/data/github/repositories.json";
 import dossierIndex from "@/data/github/repository-dossiers.json";
 import { getRepositoryCategory } from "@/lib/github-categories";
+import { readGithubSourceSnapshot } from "@/lib/github-source-reader.mjs";
 
 type RepositoryItem = {
   id: string; full_name: string; name: string; visibility: string; default_branch: string;
@@ -50,7 +51,7 @@ function Fact({ label, value, note }: { label: string; value: string; note?: str
   return <div className="dossier-fact"><span>{label}</span><strong>{value}</strong>{note ? <small>{note}</small> : null}</div>;
 }
 
-export default async function NextArchivePage({ searchParams }: { searchParams: Promise<{ repo?: string; from?: string; category?: string }> }) {
+export default async function NextArchivePage({ searchParams }: { searchParams: Promise<{ repo?: string; from?: string; category?: string; file?: string }> }) {
   const params = await searchParams;
   const selected = params.repo || "";
   const allPublic = repositories.filter((item) => item.visibility === "public" && item.inventory_status !== "historical");
@@ -81,6 +82,19 @@ export default async function NextArchivePage({ searchParams }: { searchParams: 
 
   const reviewedFiles = dossier?.files || [];
   const archivedFiles = sourcePaths.length ? sourcePaths : sourceRefs.filter((ref) => ref.archived).map((ref) => ref.path);
+  const requestedFile = params.file || "";
+  const sourcePreview = requestedFile
+    ? await readGithubSourceSnapshot({
+        repoName: selectedRepo.name,
+        fullName: selectedRepo.full_name,
+        relativePath: requestedFile,
+        allowedPaths: archivedFiles,
+        batchFiles: selectedRepo.source_archive_batches || [],
+      })
+    : null;
+  const readmeFile = archivedFiles.find((file) => /^README(?:\\.[a-z0-9]+)?$/i.test(file));
+  const dossierFileHref = (file: string) => `/next?repo=${encodeURIComponent(selectedRepo.name)}&file=${encodeURIComponent(file)}${params.category ? `&category=${encodeURIComponent(params.category)}` : ""}`;
+  const dossierBaseHref = `/next?repo=${encodeURIComponent(selectedRepo.name)}${params.category ? `&category=${encodeURIComponent(params.category)}` : ""}`;
   const stack = dossier?.stack && !dossier.stack.toLowerCase().startsWith("belum ditetapkan") ? dossier.stack : selectedRepo.language || "Belum teridentifikasi dari source yang ditinjau";
   const summary = cleanMarkdown(dossier?.summary) || selectedRepo.description || "Belum ada ringkasan proyek yang terverifikasi pada dossier. Informasi yang tersedia dibatasi pada metadata inventaris GitHub.";
 
@@ -104,8 +118,26 @@ export default async function NextArchivePage({ searchParams }: { searchParams: 
           <Fact label="File tersimpan" value={numberLabel(selectedRepo.source_archived_file_count ?? archivedFiles.length)} note="Jumlah path source di arsip Library"/>
           <Fact label="Source snapshot" value={numberLabel(selectedRepo.source_snapshot_count)} note="Snapshot bundle yang tercatat"/>
           <Fact label="Bahasa utama" value={selectedRepo.language || "Tidak terdeteksi"} note="Metadata bahasa GitHub"/>
-        </section>
-
+        
+        {sourcePreview ? (
+          <section className="dossier-source-viewer" aria-label="Pembaca source snapshot">
+            <div className="dossier-source-viewer-head">
+              <div>
+                <span className="eyebrow">SOURCE SNAPSHOT READER</span>
+                <h2>{requestedFile}</h2>
+                {sourcePreview.ok ? <p>{sourcePreview.sourceType === "batch" ? "Dibaca dari bundle arsip" : "Dibaca dari snapshot file"} · {numberLabel(sourcePreview.lines)} baris · {numberLabel(sourcePreview.bytes)} byte</p> : <p>{sourcePreview.message}</p>}
+              </div>
+              <Link href={dossierBaseHref} scroll={false} className="dossier-source-close">Tutup pembaca ×</Link>
+            </div>
+            {sourcePreview.ok ? (
+              <>
+                {sourcePreview.sourceBlobSha ? <div className="dossier-source-sha">UPSTREAM GIT BLOB SHA · <code>{sourcePreview.sourceBlobSha}</code></div> : null}
+                <pre className="dossier-source-code" tabIndex={0} aria-label={`Isi file ${requestedFile}`}><code>{sourcePreview.content}</code></pre>
+              </>
+            ) : null}
+          </section>
+        ) : null}
+        
         <div className="dossier-content-grid">
           <div className="dossier-main-column">
             <DossierCard kicker="PROJECT OVERVIEW" title="Ringkasan dossier">
@@ -114,9 +146,10 @@ export default async function NextArchivePage({ searchParams }: { searchParams: 
             </DossierCard>
             <DossierCard kicker="SOURCE ARCHIVE" title="File yang disimpan di Library">
               <div className="dossier-file-summary"><strong>{archivedFiles.length}</strong><span>path source tersimpan pada snapshot repository ini</span></div>
+              {readmeFile ? <div className="dossier-source-shortcut"><span>Mulai dari dokumentasi proyek</span><Link href={dossierFileHref(readmeFile)} scroll={false}>Baca README snapshot ↗</Link></div> : null}
               {archivedFiles.length ? <div className="dossier-file-list">{archivedFiles.map((file) => {
                 const ref = sourceRefByPath.get(file);
-                return <article className="dossier-file-item" key={file}><span className="dossier-file-icon" aria-hidden="true">FILE</span><div className="dossier-file-copy"><strong>{file.split("/").pop()}</strong><span>{file}</span>{ref?.blob_sha ? <code>Git blob SHA · {ref.blob_sha}</code> : null}</div><span className="dossier-file-state">SNAPSHOT</span></article>;
+                return <article className={`dossier-file-item${requestedFile === file ? " is-selected" : ""}`} key={file}><span className="dossier-file-icon" aria-hidden="true">FILE</span><div className="dossier-file-copy"><strong>{file.split("/").pop()}</strong><span>{file}</span>{ref?.blob_sha ? <code>Git blob SHA · {ref.blob_sha}</code> : null}<Link className="dossier-file-open" href={dossierFileHref(file)} scroll={false} aria-current={requestedFile === file ? "page" : undefined}>{requestedFile === file ? "Sedang dibuka ✓" : "Baca source di sini ↗"}</Link></div><span className="dossier-file-state">SNAPSHOT</span></article>;
               })}</div> : <p className="dossier-muted-note">Belum ada file source yang tercatat sebagai snapshot. Repository ini hanya ditampilkan berdasarkan metadata yang tersedia.</p>}
               {reviewedFiles.length ? <div className="dossier-reviewed-list"><span>FILE YANG DITINJAU DALAM DOSSIER</span><p>{reviewedFiles.join(" · ")}</p></div> : null}
             </DossierCard>
