@@ -226,3 +226,12 @@ The original Library supported downloadable releases, detail pages, engagement a
 - Added isolated tests for direct snapshot reads, batch bundle reads, path traversal, manifest allowlisting, file type, and size limits.
 
 **Verification:** The dedicated test is wired into GitHub Actions as `source-reader:test`. The workflow result is the authority for the repository build/test outcome.
+
+## 2026-12-06 — Interactive Project Intelligence Dashboard
+
+- Replaced the empty `/next` landing state with a portfolio-level Project Intelligence Dashboard. Existing `/next?repo=<name>` dossier routing remains intact.
+- Added dataset-cutoff-aware metrics for active public repositories, source snapshots, archived path counts, and reviewed README/source records.
+- Added evidence coverage, stack notes index, category distribution, and recent repository activity derived from the checked-in repository/dossier inventory.
+- Added client-side repository search, category/evidence filters, and deterministic sorting without additional API requests.
+- Added a pure summary helper, tests, documentation, and a GitHub Actions quality step.
+- Dashboard labels explicitly distinguish recorded documentation evidence from runtime/security/deployment verification and stack notes from dependency manifest analysis.

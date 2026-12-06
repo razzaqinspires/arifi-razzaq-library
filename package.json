@@ -12,6 +12,7 @@
     "lint": "eslint .",
     "assets:check": "node scripts/check-visual-assets.mjs",
     "source-reader:test": "node scripts/test-github-source-reader.mjs",
+    "project-intelligence:test": "node scripts/test-project-intelligence.mjs",
     "typecheck": "tsc --noEmit",
     "db:setup": "node --env-file-if-exists=.env --env-file-if-exists=.env.local scripts/setup-db.mjs",
     "db:check": "node --env-file-if-exists=.env --env-file-if-exists=.env.local scripts/check-db.mjs",

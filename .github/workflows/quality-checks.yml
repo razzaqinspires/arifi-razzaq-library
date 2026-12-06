@@ -32,6 +32,9 @@ jobs:
       - name: Install dependencies
         run: npm ci --no-audit --no-fund
 
+      - name: Project intelligence summary tests
+        run: npm run project-intelligence:test
+
       - name: In-page source reader tests
         run: npm run source-reader:test
 
