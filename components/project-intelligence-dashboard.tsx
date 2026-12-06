@@ -108,6 +108,7 @@ export function ProjectIntelligenceDashboard({ data, repositories }: { data: Int
         <article className="intelligence-metric"><span>REPOSITORY PUBLIK AKTIF</span><strong>{number(data.metrics.repositories)}</strong><small>Repository aktif yang tercatat</small></article>
         <article className="intelligence-metric"><span>ARSIP SOURCE</span><strong>{number(data.metrics.sourceSnapshots)}</strong><small>Repository dengan snapshot</small></article>
         <article className="intelligence-metric"><span>FILE SOURCE</span><strong>{number(data.metrics.archivedFiles)}</strong><small>Path file yang terdaftar dalam arsip</small></article>
+        <article className="intelligence-metric"><span>DOSSIER TERCATAT</span><strong>{number(data.metrics.dossierRecords)}</strong><small>Repository dengan dossier proyek</small></article>
         <article className="intelligence-metric"><span>BUKTI DITINJAU</span><strong>{number(data.metrics.reviewed)}</strong><small>README atau source telah ditinjau</small></article>
       </section>
 
@@ -123,6 +124,7 @@ export function ProjectIntelligenceDashboard({ data, repositories }: { data: Int
               </div>;
             })}
           </div>
+          <div className="intelligence-archive-coverage"><span>STATUS ARSIP</span><div>{data.archives.map((item) => <small key={item.status}><b>{number(item.count)}</b> {archiveLabels[item.status] || item.status}</small>)}</div></div>
           <p className="intelligence-panel-note">Status menunjukkan bukti dokumentasi/source yang tercatat, bukan hasil audit runtime, keamanan, lisensi, atau deployment.</p>
         </section>
 
