@@ -5,7 +5,7 @@ The `/next` landing route is the project intelligence index. A selected `?repo=<
 ## Dashboard surfaces
 
 - Portfolio metrics: active public repository count, source snapshots, archived file paths, and reviewed evidence count.
-- Evidence coverage: README-reviewed, source-reviewed without README, source-inventory-only, and metadata-only records.
+- Evidence coverage: README-reviewed, source-reviewed without README, source-inventory-only, empty repositories, and metadata-only records.
 - Technology index: labels and frequencies extracted from dossier stack notes.
 - Repository intelligence directory: local search across repository identity, category, language, topic, stack, and dossier summary; category/evidence filters; sort by activity, name, or archived file count.
 - Category distribution and recent activity links into existing Library/dossier routes.
