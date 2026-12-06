@@ -202,3 +202,15 @@ The original Library supported downloadable releases, detail pages, engagement a
 - Updated README, repository register and source audit notes to v0.10.0. Added a reproducible source-export workflow; generated ZIP excludes `.git`, dependency/build caches, old ZIPs, and private environment files.
 
 **Verification status:** GitHub listing and repository files were fetched through the connected GitHub integration. This commit does not claim that local `npm install`, lint, typecheck, full Next.js build, browser QA, production deployment, or live database checks were executed. The repository source archive continues to exclude private repository bodies and secrets.
+
+## 2026-12-06 — Portfolio visual asset system refresh
+
+**Scope:** Correct the Lumóra project visual to the Lavender sticker reference and make project artwork consistent across the homepage, project register, and journal fallbacks.
+
+- Added `public/images/projects/lumora-sticker.svg`, a resolution-independent label illustration based on the saved sticker reference. It follows the ivory horizontal label, double black border, RV mark, LUMÓRA wordmark, lavender botanical, Lavender scent line, Relax / Calm / Balance tagline, and soy wax / 85 g / 100 ml specification row. This is a vector reconstruction for the Library, not the original print-production source file.
+- Added original vector key art for WHISKAY RPG and AISYAH × NEXORA. The illustrations are portfolio concepts and are not represented as screenshots of running software or completed hardware.
+- Updated homepage featured-work imagery, the Lumóra product visual, project dossier cards, and post category fallbacks to use the new assets.
+- Added `npm run assets:check` to validate SVG structure, required label copy, and UI asset references; integrated it into the GitHub quality workflow.
+- Added `docs/PROJECT_VISUAL_ASSETS.md` with provenance, rendering, and commercial-use boundaries. Historical JPEG assets remain in place.
+
+**Verification:** The asset-check results and dependency-backed checks are recorded by the GitHub Actions run for this commit. A Vercel production deployment is not claimed.

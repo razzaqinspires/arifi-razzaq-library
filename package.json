@@ -10,6 +10,7 @@
     "build": "node scripts/build.mjs",
     "start": "node --env-file-if-exists=.env --env-file-if-exists=.env.local scripts/launch.mjs start",
     "lint": "eslint .",
+    "assets:check": "node scripts/check-visual-assets.mjs",
     "typecheck": "tsc --noEmit",
     "db:setup": "node --env-file-if-exists=.env --env-file-if-exists=.env.local scripts/setup-db.mjs",
     "db:check": "node --env-file-if-exists=.env --env-file-if-exists=.env.local scripts/check-db.mjs",

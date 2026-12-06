@@ -1,3 +1,19 @@
+## Visual portfolio refresh — 2026-12-06
+
+### Implemented
+
+- Added a scalable Lumóra Lavender sticker label in `public/images/projects/lumora-sticker.svg`. It follows the saved ivory label reference, double rounded border, RV mark, LUMÓRA wordmark, lavender botanical, scent line, and soy wax / 85 g / 100 ml specification panel.
+- Added original SVG key art for WHISKAY RPG and AISYAH × NEXORA. These are illustrative portfolio concepts, not gameplay screenshots, real humanoid photographs, or claims that prototype features are complete.
+- Updated homepage featured-work cards, the Lumóra product visual, project dossier cards, and journal cover fallbacks to use the new assets.
+- Added `npm run assets:check` and included it in GitHub Actions quality checks.
+- Added asset provenance notes in `docs/PROJECT_VISUAL_ASSETS.md`; historical JPEG covers remain in place.
+
+### Verification
+
+- The new asset checker validates SVG structure and viewBoxes, checks required sticker wording, rejects script/foreign-object/external-reference content, and verifies all four UI surfaces reference the intended SVG assets.
+- The dependency-backed lint, typecheck, and Next.js build run in GitHub Actions. The resulting run must pass before the source change is described as fully quality-verified.
+- A production Vercel deployment is not claimed by this change.
+
 # QA and changelog
 
 ## v0.11.0 — Build repair and GitHub community media — 2026-12-02
