@@ -15,7 +15,7 @@ assert.equal(result.metrics.sourceSnapshots, 2);
 assert.equal(result.metrics.archivedFiles, 10);
 assert.equal(result.metrics.reviewed, 2);
 assert.equal(result.metrics.dossierRecords, 2);
-assert.deepEqual(result.categories, [{name:"Web",count:2},{name:"AI",count:1},{name:"Tools",count:2}]);
+assert.deepEqual(result.categories, [{name:"Tools",count:2},{name:"Web",count:2},{name:"AI",count:1}]);
 assert.deepEqual(result.evidence.map(x=>x.count), [1,1,1,1,1]);
 assert.deepEqual(result.archives.map(x=>x.count), [2,2,1]);
 assert.equal(result.technologies.find(x=>x.label==="Next.js").count, 1);
