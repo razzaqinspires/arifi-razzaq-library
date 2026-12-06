@@ -14,8 +14,8 @@ const services = [
 
 const projects = [
   { name: "Heru Bali Tour", category: "WEB EXPERIENCE", description: "Platform layanan tour dan transport dengan katalog armada dan alur pemesanan WhatsApp.", image: "/images/projects/heru-bali-tour.jpg", href: heruUrl, external: true, index: "01" },
-  { name: "AISYAH × NEXORA", category: "AI / ANDROID / BACKEND", description: "Asisten digital dengan identitas pengguna, persistent memory, dan context engine.", image: "/images/projects/aisyah-nexora.jpg", href: "/projects", external: false, index: "02" },
-  { name: "WHISKAY RPG", category: "GAME / INTERACTIVE", description: "Eksperimen open-world RPG 3D dengan companion dan sistem animasi.", image: "/images/projects/whiskay-rpg.jpg", href: "/projects", external: false, index: "03" }
+  { name: "AISYAH × NEXORA", category: "AI / ANDROID / BACKEND", description: "Asisten digital dengan identitas pengguna, persistent memory, dan context engine.", image: "/images/projects/aisyah-nexora.svg", href: "/projects", external: false, index: "02" },
+  { name: "WHISKAY RPG", category: "GAME / INTERACTIVE", description: "Eksperimen open-world RPG 3D dengan companion dan sistem animasi.", image: "/images/projects/whiskay-rpg.svg", href: "/projects", external: false, index: "03" }
 ] as const;
 
 function Arrow() {
@@ -83,7 +83,7 @@ export default function HomePage() {
 
     <section className="atelier-product atelier-shell">
       <div className="atelier-product-frame">
-        <div className="atelier-product-visual"><div className="atelier-product-halo"/><Image src="/images/lumora/lumora-lavender-cutout.webp" alt="Lumóra Aromatherapy Candle Lavender 85 gram" width={360} height={380} sizes="(max-width: 700px) 70vw, 330px"/><span>RV / PRODUCT NO. 001</span></div>
+        <div className="atelier-product-visual"><div className="atelier-product-halo"/><Image src="/images/projects/lumora-sticker.svg" alt="Stiker label Lumóra Aromatherapy Candle Lavender" width={480} height={355} sizes="(max-width: 700px) 70vw, 330px"/><span>RV / PRODUCT NO. 001</span></div>
         <div className="atelier-product-copy"><span className="atelier-kicker">03 / VENTURE PRODUCT</span><p className="atelier-product-parent">A PRODUCT BRAND BY RAZZAQ VENTURES</p><h2>LUMÓRA<span>®</span></h2><h3>Aromatherapy Candle — Lavender</h3><p>Produk lifestyle dengan aroma Lavender, soy wax, dan identitas visual yang dirancang untuk menghadirkan suasana tenang di rumah.</p><div className="atelier-product-spec"><span>SOY WAX</span><span>85 GRAM</span><span>LAVENDER</span></div><a href={lumoraUrl} target="_blank" rel="noopener noreferrer" className="atelier-button atelier-button-dark">Jelajahi produk <Arrow/></a><small className="atelier-product-foot">DISCOVER LUMÓRA · RAZZAQ VENTURES</small></div>
       </div>
     </section>

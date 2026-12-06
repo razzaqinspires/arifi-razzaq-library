@@ -10,10 +10,10 @@ function postImage(category: string, kind: PostDetail["kind"]) {
   const value = category.toLowerCase();
   if (value.includes("web") || value.includes("tour")) return "/images/projects/heru-bali-tour.jpg";
   if (value.includes("bot") || value.includes("automation")) return "/images/projects/whiskay-bot.jpg";
-  if (value.includes("ai") || value.includes("robot") || value.includes("embedded") || value.includes("riset")) return "/images/projects/aisyah-nexora.jpg";
-  if (value.includes("game")) return "/images/projects/whiskay-rpg.jpg";
-  if (value.includes("product") || value.includes("creative")) return "/images/projects/lumora.jpg";
-  if (value.includes("software") || value.includes("coding") || value.includes("bot") || value.includes("automation")) return "/images/projects/whiskay-bot.jpg";
+  if (value.includes("game") || value.includes("whiskay rpg")) return "/images/projects/whiskay-rpg.svg";
+  if (value.includes("product") || value.includes("creative") || value.includes("lum") || value.includes("lavender")) return "/images/projects/lumora-sticker.svg";
+  if (value.includes("ai") || value.includes("robot") || value.includes("embedded") || value.includes("riset") || value.includes("aisyah") || value.includes("nexora")) return "/images/projects/aisyah-nexora.svg";
+  if (value.includes("software") || value.includes("coding")) return "/images/projects/whiskay-bot.jpg";
   return "/images/library-workspace.jpg";
 }
 
