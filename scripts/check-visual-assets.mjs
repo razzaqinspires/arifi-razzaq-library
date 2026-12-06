@@ -28,7 +28,10 @@ for (const term of ["LUMÓRA", "AROMATHERAPY CANDLE", "LAVENDER", "RELAX", "CALM
 
 for (const [file, ...paths] of sourceChecks) {
   const source = await readFile(file, "utf8");
-  for (const path of paths) assert.ok(source.includes("/" + path), file + " does not reference " + path);
+  for (const path of paths) {
+    const publicPath = path.replace(/^public\\//, "/");
+    assert.ok(source.includes(publicPath), file + " does not reference " + publicPath);
+  }
 }
 
 console.log("Visual asset checks passed: 3 SVG assets, sticker copy, and 4 UI references.");
