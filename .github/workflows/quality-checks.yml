@@ -32,6 +32,9 @@ jobs:
       - name: Install dependencies
         run: npm ci --no-audit --no-fund
 
+      - name: In-page source reader tests
+        run: npm run source-reader:test
+
       - name: Portfolio visual asset integrity
         run: npm run assets:check
 

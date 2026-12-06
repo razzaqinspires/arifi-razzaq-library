@@ -92,7 +92,7 @@ export default async function NextArchivePage({ searchParams }: { searchParams: 
         batchFiles: selectedRepo.source_archive_batches || [],
       })
     : null;
-  const readmeFile = archivedFiles.find((file) => /^README(?:\\.[a-z0-9]+)?$/i.test(file));
+  const readmeFile = archivedFiles.find((file) => ["readme.md", "readme.txt"].includes(file.toLowerCase()) || file.toLowerCase().startsWith("readme."));
   const dossierFileHref = (file: string) => `/next?repo=${encodeURIComponent(selectedRepo.name)}&file=${encodeURIComponent(file)}${params.category ? `&category=${encodeURIComponent(params.category)}` : ""}`;
   const dossierBaseHref = `/next?repo=${encodeURIComponent(selectedRepo.name)}${params.category ? `&category=${encodeURIComponent(params.category)}` : ""}`;
   const stack = dossier?.stack && !dossier.stack.toLowerCase().startsWith("belum ditetapkan") ? dossier.stack : selectedRepo.language || "Belum teridentifikasi dari source yang ditinjau";
