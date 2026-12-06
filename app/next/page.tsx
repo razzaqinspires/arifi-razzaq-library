@@ -119,6 +119,8 @@ export default async function NextArchivePage({ searchParams }: { searchParams: 
           <Fact label="Source snapshot" value={numberLabel(selectedRepo.source_snapshot_count)} note="Snapshot bundle yang tercatat"/>
           <Fact label="Bahasa utama" value={selectedRepo.language || "Tidak terdeteksi"} note="Metadata bahasa GitHub"/>
         
+        </section>
+
         {sourcePreview ? (
           <section className="dossier-source-viewer" aria-label="Pembaca source snapshot">
             <div className="dossier-source-viewer-head">

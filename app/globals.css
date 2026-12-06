@@ -1589,3 +1589,23 @@ html[data-theme="dark"] .password-field button,html[data-theme="dark"] .register
 .project-venture-copy .project-stack{margin-top:18px}
 html[data-theme="dark"] .project-venture-feature{background:var(--surface);border-color:var(--line)}
 @media(max-width:680px){.project-venture-feature{grid-template-columns:1fr;gap:17px;margin-bottom:20px;padding:13px}.project-venture-art img{max-height:260px}.project-venture-copy h2{font-size:50px}.project-detail-card.has-image>img{min-height:190px}}
+
+
+/* In-page GitHub source snapshot reader */
+.dossier-source-viewer{min-width:0;margin:0 0 14px;padding:clamp(16px,2.4vw,24px);border:1px solid var(--line-strong);border-radius:17px;background:var(--surface);box-shadow:var(--shadow)}
+.dossier-source-viewer-head{display:flex;justify-content:space-between;align-items:flex-start;gap:18px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.dossier-source-viewer-head .eyebrow{font-size:8px}
+.dossier-source-viewer-head h2{margin:6px 0 4px;color:var(--ink);font-size:18px;overflow-wrap:anywhere}
+.dossier-source-viewer-head p{margin:0;color:var(--muted);font-size:10px;line-height:1.7}
+.dossier-source-close{flex:0 0 auto;padding:8px 11px;border:1px solid var(--line);border-radius:9px;color:var(--sage-dark);font-size:10px;font-weight:800;text-decoration:none}
+.dossier-source-close:hover,.dossier-file-open:hover{text-decoration:underline}
+.dossier-source-sha{padding:11px 0 0;color:var(--muted);font-size:8px;font-weight:850;letter-spacing:.08em;overflow-wrap:anywhere}
+.dossier-source-sha code{color:var(--ink-soft);font-size:9px;font-weight:600;letter-spacing:0}
+.dossier-source-code{max-height:620px;overflow:auto;margin:12px 0 0;padding:17px;border:1px solid var(--line);border-radius:12px;background:#111a17;color:#e1eee4;font:11px/1.75 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;tab-size:2;white-space:pre;scrollbar-width:thin}
+.dossier-source-code code{font:inherit}
+.dossier-source-shortcut{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:12px 0;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface-soft)}
+.dossier-source-shortcut span{color:var(--muted);font-size:9px}
+.dossier-source-shortcut a,.dossier-file-open{color:var(--sage-dark);font-size:10px;font-weight:850;text-decoration:none}
+.dossier-file-item.is-selected{border-color:var(--sage);background:var(--surface-soft)}
+.dossier-file-open{display:inline-flex;width:fit-content;margin-top:5px;padding:4px 0}
+@media(max-width:680px){.dossier-source-viewer-head{flex-direction:column}.dossier-source-close{align-self:flex-start}.dossier-source-code{max-height:480px;padding:12px;font-size:10px}.dossier-source-shortcut{align-items:flex-start;flex-direction:column}}
