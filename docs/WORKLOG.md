@@ -214,3 +214,15 @@ The original Library supported downloadable releases, detail pages, engagement a
 - Added `docs/PROJECT_VISUAL_ASSETS.md` with provenance, rendering, and commercial-use boundaries. Historical JPEG assets remain in place.
 
 **Verification:** The asset-check results and dependency-backed checks are recorded by the GitHub Actions run for this commit. A Vercel production deployment is not claimed.
+
+## 2026-12-06 — In-page engineering source reader
+
+**Scope:** Make archived source files readable from the Library's `/next` dossier without sending visitors to the upstream GitHub file viewer.
+
+- Added a read-only source snapshot reader for expanded archive files and dated source-bundle JSON entries.
+- Added same-page dossier links for individual files and README snapshots, using the `file` query parameter.
+- Added manifest allowlisting, repository/path containment checks, symlink containment, supported text-format filtering, a 350 KiB preview cap, and exact source-bundle identity matching.
+- Displays storage origin, line/byte counts, and upstream Git blob SHA when recorded. Does not silently fall back to current upstream content or rewrite archived bytes.
+- Added isolated tests for direct snapshot reads, batch bundle reads, path traversal, manifest allowlisting, file type, and size limits.
+
+**Verification:** The dedicated test is wired into GitHub Actions as `source-reader:test`. The workflow result is the authority for the repository build/test outcome.
