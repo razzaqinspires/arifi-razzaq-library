@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1185" viewBox="0 0 1600 1185" role="img" aria-labelledby="title desc">
+<title id="title">AISYAH × NEXORA — AI Companion</title><desc id="desc">Konsep visual asisten humanoid AI fiktif berhijab dengan antarmuka holografik dalam laboratorium futuristik.</desc>
+<defs>
+<linearGradient id="room" x2="1" y2="1"><stop stop-color="#061522"/><stop offset=".52" stop-color="#102b43"/><stop offset="1" stop-color="#0b1828"/></linearGradient>
+<linearGradient id="veil" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff8eb"/><stop offset=".5" stop-color="#c7d7e1"/><stop offset="1" stop-color="#879eae"/></linearGradient>
+<linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8d8c3"/><stop offset="1" stop-color="#d5a995"/></linearGradient>
+<linearGradient id="armor" x2="1" y2="1"><stop stop-color="#f9f7f0"/><stop offset=".55" stop-color="#b5c5cd"/><stop offset="1" stop-color="#667d91"/></linearGradient>
+<linearGradient id="cyan" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#70e5ff"/><stop offset="1" stop-color="#6aaed4"/></linearGradient>
+<filter id="aGlow"><feGaussianBlur stdDeviation="13" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1600" height="1185" fill="url(#room)"/>
+<g stroke="#3ca2c8" stroke-opacity=".17" fill="none"><path d="M0 140 H1600 M0 1040 H1600 M120 0 V1185 M1480 0 V1185" stroke-width="2"/><path d="M0 220 H420 L485 155 H650 M1600 260 H1330 L1270 320 H1190 M0 930 H400 L475 860 H610 M1600 900 H1340 L1270 970 H1170" stroke-width="3"/><path d="M0 350 H210 M0 370 H310 M1290 160 H1600 M1340 180 H1600 M0 790 H190 M1390 790 H1600"/></g>
+<g fill="#65d7f4" opacity=".6"><circle cx="116" cy="220" r="4"/><circle cx="1470" cy="320" r="4"/><circle cx="140" cy="870" r="3"/><circle cx="1450" cy="890" r="3"/></g>
+<g transform="translate(110 360)" fill="none" stroke="#70d9f5" stroke-opacity=".42"><rect width="310" height="360" rx="18" stroke-width="2"/><path d="M24 55 H286 M24 90 H190 M24 120 H252 M24 155 H160 M24 190 H282 M24 225 H232" stroke-width="8" stroke-linecap="round"/><circle cx="150" cy="292" r="45" stroke-width="2"/><path d="M150 247 V337 M105 292 H195 M118 260 182 324 M182 260 118 324"/></g>
+<g transform="translate(1200 360)" fill="none" stroke="#70d9f5" stroke-opacity=".48"><rect width="285" height="390" rx="18" stroke-width="2"/><text x="24" y="48" fill="#9deaff" stroke="none" font-family="Arial,sans-serif" font-size="18" letter-spacing="4">NEXORA CORE</text><path d="M24 80 H260 M24 100 H205 M24 140 H260 M24 160 H218 M24 200 H260 M24 220 H190" stroke-width="7" stroke-linecap="round"/><circle cx="145" cy="315" r="55" stroke-width="2"/><circle cx="145" cy="315" r="31" stroke-width="2"/><path d="M145 260 V370 M90 315 H200" stroke-width="2"/></g>
+<g transform="translate(800 0)">
+<ellipse cx="0" cy="1050" rx="400" ry="66" fill="#45bddc" opacity=".12" filter="url(#aGlow)"/>
+<path d="M-360 1055 Q-330 820 -245 760 Q-180 690 -95 705 L95 705 Q180 690 245 760 Q330 820 360 1055Z" fill="url(#armor)" stroke="#d8f2f7" stroke-opacity=".5" stroke-width="5"/>
+<path d="M-260 810 Q-160 720 -68 760 L0 870 68 760 Q160 720 260 810 L205 1090 H-205Z" fill="#f5f3eb" stroke="#9bb6c5" stroke-width="5"/>
+<path d="M-105 805 Q0 875 105 805 L130 1120 H-130Z" fill="#1d3a50"/><path d="M-35 885 H35 L48 1030 H-48Z" fill="#10253a" stroke="#80dff3" stroke-width="4"/><circle cx="0" cy="961" r="22" fill="#d8b67b" filter="url(#aGlow)"/>
+<path d="M-105 432 Q-155 220 -32 145 Q160 75 236 260 Q278 382 190 574 Q140 705 0 785 Q-150 704 -208 550Z" fill="url(#veil)" stroke="#e6f6f7" stroke-width="7"/>
+<path d="M-140 415 Q-124 234 -5 200 Q105 169 175 260 Q228 345 172 490 Q125 630 0 677 Q-105 616 -145 496Z" fill="url(#face)" stroke="#c4a499" stroke-width="4"/>
+<path d="M-158 422 Q-100 190 24 188 Q180 189 218 385 Q165 320 98 308 Q15 290 -32 345 Q-85 397 -113 515Z" fill="#b9cbd6"/>
+<path d="M-146 467 Q-110 600 -22 653 Q-115 650 -195 558 Q-245 462 -198 325 Q-182 272 -145 242Z" fill="#e8e4d8"/><path d="M145 466 Q130 605 22 674 Q144 642 220 542 Q254 430 197 290 Q180 260 157 240Z" fill="#9cb2c2"/>
+<path d="M-73 423 Q-47 404 -18 423 M42 420 Q73 400 101 421" stroke="#3d4b5c" stroke-width="9" stroke-linecap="round" fill="none"/>
+<ellipse cx="-45" cy="438" rx="8" ry="11" fill="#27364c"/><ellipse cx="72" cy="436" rx="8" ry="11" fill="#27364c"/>
+<path d="M-6 453 Q-17 484 -4 489" stroke="#aa806e" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M-40 526 Q0 548 40 520" stroke="#9e5f64" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M-100 376 Q-65 346 -14 373 M36 370 Q83 340 119 373" stroke="#e4b99e" stroke-width="8" fill="none" opacity=".7"/>
+<path d="M-226 344 Q-290 334 -302 407 Q-304 476 -238 496" fill="none" stroke="url(#cyan)" stroke-width="20" filter="url(#aGlow)"/><path d="M214 340 Q280 340 296 414 Q292 474 229 493" fill="none" stroke="url(#cyan)" stroke-width="20" filter="url(#aGlow)"/>
+<circle cx="-258" cy="420" r="22" fill="#10283e" stroke="#80dcf1" stroke-width="8"/><circle cx="262" cy="420" r="22" fill="#10283e" stroke="#80dcf1" stroke-width="8"/>
+<path d="M-185 778 Q-130 706 -84 722 M185 778 Q130 706 84 722" stroke="#bf9d68" stroke-width="6" fill="none"/><path d="M-180 1000 H-90 M90 1000 H180" stroke="#7de5f9" stroke-width="6" stroke-linecap="round" filter="url(#aGlow)"/>
+</g>
+<g fill="#e9f8ff" font-family="Arial,sans-serif">
+<text x="100" y="125" font-size="25" letter-spacing="8" opacity=".72">RAZZAQ VENTURES / AI RESEARCH</text>
+<text x="98" y="228" font-family="Georgia,serif" font-size="82" letter-spacing="3">AISYAH × NEXORA</text>
+<text x="105" y="282" font-size="22" letter-spacing="8" fill="#83dff4">PERSONAL AI COMPANION · HUMANOID PROJECT</text>
+<text x="122" y="450" font-size="17" letter-spacing="3" fill="#9deaff">CONTEXT ENGINE</text><text x="122" y="490" font-size="14" letter-spacing="2" opacity=".72">Persistent memory</text><text x="122" y="525" font-size="14" letter-spacing="2" opacity=".72">Identity &amp; governance</text>
+<text x="1220" y="460" font-size="17" letter-spacing="3" fill="#9deaff">VISION SYSTEM</text><text x="1220" y="500" font-size="14" letter-spacing="2" opacity=".72">Perception interface</text><text x="1220" y="535" font-size="14" letter-spacing="2" opacity=".72">Voice &amp; interaction</text>
+</g>
+<path d="M100 310 H500" stroke="#76def5" stroke-width="3"/><g fill="#8feaff" filter="url(#aGlow)"><circle cx="495" cy="310" r="5"/><circle cx="1105" cy="310" r="5"/></g>
+<g fill="none" stroke="#83def3" stroke-opacity=".52" stroke-width="2"><path d="M420 800 H530 L580 750 H650 M1180 810 H1080 L1030 760 H970"/><path d="M420 830 H510 L560 880 H650 M1180 840 H1090 L1040 890 H960"/></g>
+</svg>
