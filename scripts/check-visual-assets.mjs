@@ -29,7 +29,7 @@ for (const term of ["LUMÓRA", "AROMATHERAPY CANDLE", "LAVENDER", "RELAX", "CALM
 for (const [file, ...paths] of sourceChecks) {
   const source = await readFile(file, "utf8");
   for (const path of paths) {
-    const publicPath = path.replace(/^public\\//, "/");
+    const publicPath = path.startsWith("public/") ? path.slice(6) : path;
     assert.ok(source.includes(publicPath), file + " does not reference " + publicPath);
   }
 }
