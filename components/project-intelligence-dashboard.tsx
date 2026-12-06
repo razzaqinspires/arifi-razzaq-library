@@ -39,6 +39,7 @@ const evidenceLabels: Record<string, string> = {
   "readme-reviewed": "README ditinjau",
   "source-reviewed-no-readme": "Source ditinjau",
   "source-inventory-only": "Inventaris source",
+  "empty-or-no-files": "Repository kosong",
   "metadata-only": "Metadata saja",
 };
 const archiveLabels: Record<string, string> = {
@@ -154,12 +155,14 @@ export function ProjectIntelligenceDashboard({ data, repositories }: { data: Int
               <div className="intelligence-repository-meta"><span>{repo.category}</span><span className={"intelligence-status intelligence-status-" + evidenceKey(repo.auditStatus)}>{evidenceLabels[evidenceKey(repo.auditStatus)]}</span></div>
               <h3>{repo.name}</h3>
               <p>{repo.summary || repo.description || "Belum ada ringkasan dossier."}</p>
-              <div className="intelligence-repository-tags">{repo.language ? <span>{repo.language}</span> : <span>Language metadata unavailable</span>}{repo.license ? <span>{repo.license}</span> : null}{repo.topics.slice(0, 4).map((topic) => <span key={topic}>{topic}</span>)}</div>
+              <div className="intelligence-repository-tags">{repo.language ? <span>{repo.language}</span> : <span>Language metadata unavailable</span>}{repo.license ? <span>{repo.license}</span> : null}<span>Branch · {repo.branch}</span>{repo.archived ? <span>Archived</span> : null}{repo.topics.slice(0, 4).map((topic) => <span key={topic}>{topic}</span>)}</div>
               {repo.stack ? <small className="intelligence-stack-line">{repo.stack}</small> : null}
             </div>
             <div className="intelligence-repository-side">
               <div><strong>{number(repo.archivedFileCount)}</strong><span>FILE ARSIP</span></div>
               <div><strong>{number(repo.snapshotCount)}</strong><span>SNAPSHOT</span></div>
+              <div><strong>{number(repo.stars)}</strong><span>STARS</span></div>
+              <div><strong>{number(repo.forks)}</strong><span>FORKS</span></div>
               <small>Push terakhir · {date(repo.pushedAt || repo.updatedAt)}</small>
               <Link href={"/next?repo=" + encodeURIComponent(repo.name)}>Buka dossier <span>↗</span></Link>
             </div>
