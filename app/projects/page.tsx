@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 
 type Project = {
-  id: string; name: string; repo: string; category: string; status: string;
+  id: string; name: string; repo?: string; category: string; status: string;
   summary: string; detail: string; stack: string[]; image?: string; version?: string;
   featured?: boolean; external?: string;
 };
@@ -14,7 +14,7 @@ const projects: Project[] = [
   { id:"whiskay-bot", name:"WHISKAY-BOT", repo:"whiskay-bot", category:"Bot & Automation", status:"Active development", version:"Runtime modular", featured:true, image:"/images/projects/whiskay-bot.svg", summary:"WhatsApp automation dengan runtime plugin modular.", detail:"Arsitektur Node.js dan Baileys dengan command discovery, plugin ES Modules, sistem energi, downloader, serta integrasi layanan yang dipisahkan per modul.", stack:["Node.js","Baileys","ES Modules","Automation"] },
   { id:"aisyah", name:"AISYAH × NEXORA", repo:"aisyah-nexora-android", category:"AI & Robotics", status:"In development", version:"Software-first · HHP-01", featured:true, image:"/images/projects/aisyah-nexora.svg", summary:"Asisten Android dengan persona Aisyah dan sistem Nexora.", detail:"Mencakup Google Authentication, identitas pengguna, persistent memory, memory governance, context engine, serta roadmap voice, vision, dan prototipe humanoid.", stack:["Flutter","Node.js","PostgreSQL","pgvector"] },
   { id:"whiskay-rpg", name:"WHISKAY RPG", repo:"whiskay-rpg-companion", category:"Game Development", status:"Prototype development", version:"3D · Open World", featured:true, image:"/images/projects/whiskay-rpg.svg", summary:"RPG open-world isekai dengan companion dan eksplorasi.", detail:"Dikembangkan dengan Next.js dan React Three Fiber. Fokus pada streaming aset, animasi karakter, LOD, world interaction, dan sistem progresi yang dapat diuji.", stack:["Next.js","React Three Fiber","Three.js","GLB"] },
-  { id:"lumora", name:"LUMÓRA", repo:"lumora-candle", category:"Product & Brand", status:"Product brand", version:"Lavender · 85 g", featured:true, image:"/images/projects/lumora-sticker.svg", summary:"Produk aromatherapy candle berbahan soy wax dengan aroma Lavender.", detail:"Identitas produk lifestyle dengan label ivory, ilustrasi botanical, dan spesifikasi kemasan yang konsisten. Artwork Library merupakan rekonstruksi visual, bukan master cetak produksi.", stack:["Product design","Aromatherapy","Soy wax","Lifestyle"], external:"https://shopee.co.id/Kado-Unik-Berkesan-%E2%80%93-LUMORA-Aromatherapy-Candle-Lilin-Soy-Wax-Handmade-85g-i.1003147266.56615863881?extraParams=%7B%22display_model_id%22%3A356355495087%2C%22model_selection_logic%22%3A3%7D" },
+  { id:"lumora", name:"LUMÓRA", category:"Product & Brand", status:"Product brand", version:"Lavender · 85 g", featured:true, image:"/images/projects/lumora-sticker.svg", summary:"Produk aromatherapy candle berbahan soy wax dengan aroma Lavender.", detail:"Identitas produk lifestyle dengan label ivory, ilustrasi botanical, dan spesifikasi kemasan yang konsisten. Artwork Library merupakan rekonstruksi visual, bukan master cetak produksi.", stack:["Product design","Aromatherapy","Soy wax","Lifestyle"], external:"https://shopee.co.id/Kado-Unik-Berkesan-%E2%80%93-LUMORA-Aromatherapy-Candle-Lilin-Soy-Wax-Handmade-85g-i.1003147266.56615863881?extraParams=%7B%22display_model_id%22%3A356355495087%2C%22model_selection_logic%22%3A3%7D" },
   { id:"heru", name:"HERU BALI TOUR", repo:"heru-bali-tour-website", category:"Web & SaaS", status:"Published website", summary:"Website layanan tour dan transport Bali.", detail:"Beranda, katalog armada, layanan, FAQ, dan booking WhatsApp. Source client-work disimpan dengan provenance; penggunaan ulang memerlukan izin.", stack:["Next.js","Responsive UI","WhatsApp"] },
   { id:"nexora-bot", name:"NEXORA WHATSAPP BOT", repo:"nexora-whatsapp-bot", category:"Bot & Automation", status:"Active development", summary:"Automation WhatsApp dengan AI multi-provider dan RPG interaktif.", detail:"Native flow, visual RPG, JSONL persistence, cache, owner controls, dan stage-based engineering notes.", stack:["Node.js","Baileys","Sharp","JSONL"] },
   { id:"nexora-cloud", name:"NEXORA CLOUD", repo:"nexora-cloud", category:"Infrastructure", status:"Controlled prototype", summary:"Control plane dan layanan cloud untuk ekosistem proyek.", detail:"Fokus pada deployment terkontrol, PostgreSQL, backup, telemetry, dan pemisahan layanan.", stack:["Node.js","Docker","PostgreSQL"] },
@@ -46,10 +46,10 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
         <p className="projects-card-detail">{project.detail}</p>
         <div className="projects-tags">{project.stack.map((tag) => <span key={tag}>{tag}</span>)}</div>
         <div className="projects-card-footer">
-          <span className="projects-repo-label"><b>GITHUB REPOSITORY</b><code>{project.repo}</code></span>
+          <span className="projects-repo-label"><b>{project.repo ? "GITHUB REPOSITORY" : "PRODUCT RECORD"}</b><code>{project.repo || "Razzaq Ventures · LUMÓRA"}</code></span>
           <div className="projects-actions">
             {project.external ? <a href={project.external} target="_blank" rel="noopener noreferrer" className="projects-secondary-link">Produk ↗</a> : null}
-            <Link href={"/next?repo=" + encodeURIComponent(project.repo)} className="projects-open-link">Buka dossier <span>↗</span></Link>
+            {project.repo ? <Link href={"/next?repo=" + encodeURIComponent(project.repo)} className="projects-open-link">Buka dossier <span>↗</span></Link> : null}
           </div>
         </div>
       </div>
