@@ -249,3 +249,13 @@ The original Library supported downloadable releases, detail pages, engagement a
 - Search and filters are local client-side interactions; they do not issue GitHub API requests. Repository data is a curated project register, not a live repository inventory.
 
 **Verification:** Static asset integrity and UI reference checks are wired into `npm run assets:check`. Dependency-backed lint, typecheck, production build, browser/mobile screenshot QA, and Vercel deployment must be confirmed by CI and deployment evidence; they are not inferred from source edits.
+
+## 2026-12-07 — Minimal portfolio landing and section directory
+
+- Simplified `/projects` into an editorial landing with restrained RV identity, selected project previews, a directory of existing Library destinations, and an expandable complete register.
+- Preserved all 15 curated project entries, local search and category filtering, same-site dossier links, and the external LUMÓRA product listing.
+- Reduced repeated metadata and removed the oversized hero orbit/stat treatment from the active composition.
+- Confirmed the route directory against existing App Router pages; no unsupported Releases page is advertised.
+- Added `docs/PORTFOLIO_LANDING.md` with route inventory and evidence boundaries.
+
+**Verification boundary:** CI must validate the source changes. Physical Android screenshot QA and production deployment are not inferred from this commit.

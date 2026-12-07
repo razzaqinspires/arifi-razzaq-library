@@ -14,3 +14,14 @@
 - The asset checker validates SVG structure and route references.
 - Interactive filtering is local state and does not imply live GitHub synchronization.
 - Visual/browser QA on physical Android devices and production deployment remain separate checks and must not be described as complete without a successful run.
+
+## Minimal portfolio landing — 2026-12-07
+
+### Implemented
+- Replaced the dense project landing composition with an editorial introduction, selected project previews, compact navigation directory, and expandable full register.
+- Added links to existing Library destinations, preserving all 15 curated projects, local search, category filters, internal dossiers, and LUMÓRA product listing.
+- Documented that curated project metadata is not live operational evidence.
+
+### Verification boundary
+- Static source and asset checks are covered by the repository quality workflow.
+- Browser rendering, physical Android screenshot review, and Vercel production deployment remain unverified until separately observed.
