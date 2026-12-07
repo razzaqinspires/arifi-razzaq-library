@@ -235,3 +235,17 @@ The original Library supported downloadable releases, detail pages, engagement a
 - Added client-side repository search, category/evidence filters, and deterministic sorting without additional API requests.
 - Added a pure summary helper, tests, documentation, and a GitHub Actions quality step.
 - Dashboard labels explicitly distinguish recorded documentation evidence from runtime/security/deployment verification and stack notes from dependency manifest analysis.
+
+
+## 2026-12-07 — Project catalogue redesign and visual identity pass
+
+**Scope:** Reconstruct the public `/projects` page after mobile review showed oversized, inconsistent project covers and weak information hierarchy.
+
+- Rebuilt the page as a responsive project catalogue with a clear hero, portfolio summary, live local search, category filters, deterministic sorting, and consistent project cards.
+- Restored all 15 curated portfolio entries to a single searchable catalogue, with four featured projects (WHISKAY-BOT, AISYAH × NEXORA, WHISKAY RPG, and LUMÓRA) shown first.
+- Added concise project summaries, technical context, stack tags, status/version metadata, repository identifiers, and same-page internal dossier links to `/next?repo=<name>`.
+- Added original WHISKAY-BOT vector key art. Retained the Lumóra, AISYAH × NEXORA, and WHISKAY RPG artwork with explicit provenance boundaries.
+- Introduced a dedicated visual system: graphite surfaces, restrained gold accents, editorial typography, balanced landscape art, compact metadata, and mobile-first spacing.
+- Search and filters are local client-side interactions; they do not issue GitHub API requests. Repository data is a curated project register, not a live repository inventory.
+
+**Verification:** Static asset integrity and UI reference checks are wired into `npm run assets:check`. Dependency-backed lint, typecheck, production build, browser/mobile screenshot QA, and Vercel deployment must be confirmed by CI and deployment evidence; they are not inferred from source edits.

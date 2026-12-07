@@ -1,14 +1,32 @@
-## Interactive Project Intelligence Dashboard — 2026-12-06
+
+
+## Project catalogue redesign — 2026-12-07
 
 ### Implemented
 
-- `/next` now opens a project intelligence overview when no repository query is supplied. Existing `/next?repo=<name>` single-repository dossier and source reader flows are preserved.
-- Added portfolio metrics, five separate evidence classes (including empty repositories), archive coverage, technology mentions from dossier stack notes, category distribution, and recently pushed/updated repository links. Each repository card also exposes recorded stars, forks, branch, archive count and archived status.
-- Added local interactive search across names, descriptions, categories, stack, topics, and summaries; filters for category and evidence level; sorting by recent activity, name, and archived file count.
-- Added explicit dataset generation date and limitations. The dashboard does not claim live GitHub activity, automatic dependency scanning, runtime status, or a completed security/license audit.
-- Added pure summary aggregation and a dedicated test step in GitHub Actions.
+- Rebuilt `/projects` into an editorial portfolio landing page with responsive catalogue cards, category filters, local search, sorting, project count, stack tags, status/version labels, and dossier links.
+- Preserved the complete 15-entry curated portfolio list and placed four featured entries first.
+- Added dedicated WHISKAY-BOT vector artwork and documented provenance for each current project visual.
+- Added responsive layout rules for desktop, tablet, and narrow mobile viewports; card art and copy now use a consistent hierarchy and bounded image ratio.
 
-### Verification
+### Verification boundary
 
-- `npm run project-intelligence:test` covers portfolio counts, evidence/archive aggregation, category counts, technology mentions, and recent ordering.
-- GitHub Actions remains the authority for final lint, typecheck, and production build results.
+- The asset checker validates SVG structure and route references.
+- Interactive filtering is local state and does not imply live GitHub synchronization.
+- Visual/browser QA on physical Android devices and production deployment remain separate checks and must not be described as complete without a successful run.
+
+
+## Project catalogue redesign — 2026-12-07
+
+### Implemented
+
+- Rebuilt `/projects` into an editorial portfolio landing page with responsive catalogue cards, category filters, local search, sorting, project count, stack tags, status/version labels, and dossier links.
+- Preserved the complete 15-entry curated portfolio list and placed four featured entries first.
+- Added dedicated WHISKAY-BOT vector artwork and documented provenance for each current project visual.
+- Added responsive layout rules for desktop, tablet, and narrow mobile viewports; card art and copy now use a consistent hierarchy and bounded image ratio.
+
+### Verification boundary
+
+- The asset checker validates SVG structure and route references.
+- Interactive filtering is local state and does not imply live GitHub synchronization.
+- Visual/browser QA on physical Android devices and production deployment remain separate checks and must not be described as complete without a successful run.
