@@ -6,6 +6,7 @@ import { getRepositoryCategory } from "@/lib/github-categories";
 import { readGithubSourceSnapshot } from "@/lib/github-source-reader.mjs";
 import { buildProjectIntelligence } from "@/lib/project-intelligence.mjs";
 import { ProjectIntelligenceDashboard } from "@/components/project-intelligence-dashboard";
+import { DossierFileExplorer, DossierTools } from "@/components/dossier-interactions";
 
 type RepositoryItem = {
   id: string; full_name: string; name: string; visibility: string; default_branch: string;
@@ -154,6 +155,7 @@ export default async function NextArchivePage({ searchParams }: { searchParams: 
           <p className="dossier-full-name">{selectedRepo.full_name}</p>
           <p className="dossier-summary">{summary}</p>
           <div className="dossier-hero-tags"><span>{selectedRepo.visibility.toUpperCase()}</span><span>BRANCH · {selectedRepo.default_branch}</span><span>{archiveLabel(selectedRepo.source_archive_status)}</span></div>
+          <DossierTools fullName={selectedRepo.full_name} repositoryUrl={selectedRepo.url} defaultBranch={selectedRepo.default_branch}/>
         </header>
 
         <section className="dossier-metrics" aria-label="Ringkasan repository">
@@ -192,10 +194,7 @@ export default async function NextArchivePage({ searchParams }: { searchParams: 
             <DossierCard kicker="SOURCE ARCHIVE" title="File yang disimpan di Library">
               <div className="dossier-file-summary"><strong>{archivedFiles.length}</strong><span>path source tersimpan pada snapshot repository ini</span></div>
               {readmeFile ? <div className="dossier-source-shortcut"><span>Mulai dari dokumentasi proyek</span><Link href={dossierFileHref(readmeFile)} scroll={false}>Baca README snapshot ↗</Link></div> : null}
-              {archivedFiles.length ? <div className="dossier-file-list">{archivedFiles.map((file) => {
-                const ref = sourceRefByPath.get(file);
-                return <article className={`dossier-file-item${requestedFile === file ? " is-selected" : ""}`} key={file}><span className="dossier-file-icon" aria-hidden="true">FILE</span><div className="dossier-file-copy"><strong>{file.split("/").pop()}</strong><span>{file}</span>{ref?.blob_sha ? <code>Git blob SHA · {ref.blob_sha}</code> : null}<Link className="dossier-file-open" href={dossierFileHref(file)} scroll={false} aria-current={requestedFile === file ? "page" : undefined}>{requestedFile === file ? "Sedang dibuka ✓" : "Baca source di sini ↗"}</Link></div><span className="dossier-file-state">SNAPSHOT</span></article>;
-              })}</div> : <p className="dossier-muted-note">Belum ada file source yang tercatat sebagai snapshot. Repository ini hanya ditampilkan berdasarkan metadata yang tersedia.</p>}
+              {archivedFiles.length ? <DossierFileExplorer files={archivedFiles.map((file) => ({ path: file, blobSha: sourceRefByPath.get(file)?.blob_sha, href: dossierFileHref(file), selected: requestedFile === file }))}/> : <p className="dossier-muted-note">Belum ada file source yang tercatat sebagai snapshot. Repository ini hanya ditampilkan berdasarkan metadata yang tersedia.</p>}
               {reviewedFiles.length ? <div className="dossier-reviewed-list"><span>FILE YANG DITINJAU DALAM DOSSIER</span><p>{reviewedFiles.join(" · ")}</p></div> : null}
             </DossierCard>
             <DossierCard kicker="VERIFICATION & SCOPE" title="Status peninjauan dan batas audit">

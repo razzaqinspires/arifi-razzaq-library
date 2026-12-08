@@ -21,3 +21,7 @@ The `/next` landing route is the project intelligence index. A selected `?repo=<
 ## Verification
 
 Run `npm run project-intelligence:test`. The test covers counts, categories, evidence aggregation, archive aggregation, technology extraction, and recent ordering.
+
+## Dossier experience
+
+The selected repository dossier includes local copy actions for repository identity and a git clone command, upstream GitHub navigation, and browser print / save-to-PDF support. Its source archive explorer is searchable and grouped by folder. It receives only manifest-listed archive paths and preserves same-page source preview navigation. The print stylesheet removes navigation/action controls. The `/next` repository directory renders the first 18 filtered records and exposes a local load-more action in increments of 18. Search, category, evidence, and sort remain client-side and do not call the GitHub API.

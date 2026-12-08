@@ -259,3 +259,14 @@ The original Library supported downloadable releases, detail pages, engagement a
 - Added `docs/PORTFOLIO_LANDING.md` with route inventory and evidence boundaries.
 
 **Verification boundary:** CI must validate the source changes. Physical Android screenshot QA and production deployment are not inferred from this commit.
+
+## 2026-12-08 — Dossier UX and Project Intelligence refinement
+
+- Reworked dossier hierarchy with a wider editorial grid, clearer metric cards, consistent section spacing, and refined mobile breakpoints.
+- Added local dossier actions: copy repository identity, copy a git clone command, open the upstream repository, and print/save the dossier as PDF through the browser.
+- Replaced the flat archived-file list with a searchable, folder-grouped source explorer. It only displays paths already present in the archive manifest and preserves same-page source preview navigation.
+- Improved the source viewer and print stylesheet for dossier export.
+- Added progressive rendering to the repository index: first 18 results, then load 18 more, preserving local search and filters.
+- Documented all new controls and their local-only behavior.
+
+**Verification boundary:** Browser rendering, clipboard permission behavior, print-to-PDF output, mobile screenshot QA, and production deployment still require direct runtime verification. CI checks source correctness and production compilation only.

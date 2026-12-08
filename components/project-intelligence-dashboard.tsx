@@ -60,6 +60,7 @@ export function ProjectIntelligenceDashboard({ data, repositories }: { data: Int
   const [category, setCategory] = useState("Semua kategori");
   const [evidence, setEvidence] = useState("Semua status");
   const [sort, setSort] = useState("recent");
+  const [visibleLimit, setVisibleLimit] = useState(18);
 
   const filtered = useMemo(() => {
     const normalized = query.trim().toLowerCase();
@@ -78,6 +79,7 @@ export function ProjectIntelligenceDashboard({ data, repositories }: { data: Int
   }, [repositories, query, category, evidence, sort]);
 
   const reset = () => {
+    setVisibleLimit(18);
     setQuery("");
     setCategory("Semua kategori");
     setEvidence("Semua status");
@@ -142,15 +144,15 @@ export function ProjectIntelligenceDashboard({ data, repositories }: { data: Int
           <div className="intelligence-directory-count"><strong>{number(filtered.length)}</strong><span>HASIL TERFILTER</span></div>
         </div>
         <div className="intelligence-filters">
-          <label className="intelligence-search"><span aria-hidden="true">⌕</span><input value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Cari repository, stack, atau topik..." aria-label="Cari proyek" /></label>
-          <label><span>Kategori</span><select value={category} onChange={(event) => setCategory(event.target.value)}><option>Semua kategori</option>{data.categories.map((item) => <option key={item.name}>{item.name}</option>)}</select></label>
-          <label><span>Bukti</span><select value={evidence} onChange={(event) => setEvidence(event.target.value)}><option>Semua status</option>{Object.entries(evidenceLabels).map(([key, label]) => <option value={key} key={key}>{label}</option>)}</select></label>
-          <label><span>Urutkan</span><select value={sort} onChange={(event) => setSort(event.target.value)}><option value="recent">Aktivitas terbaru</option><option value="name">Nama A–Z</option><option value="files">Jumlah file arsip</option></select></label>
+          <label className="intelligence-search"><span aria-hidden="true">⌕</span><input value={query} onChange={(event) => { setQuery(event.target.value); setVisibleLimit(18); }} placeholder="Cari repository, stack, atau topik..." aria-label="Cari proyek" /></label>
+          <label><span>Kategori</span><select value={category} onChange={(event) => { setCategory(event.target.value); setVisibleLimit(18); }}><option>Semua kategori</option>{data.categories.map((item) => <option key={item.name}>{item.name}</option>)}</select></label>
+          <label><span>Bukti</span><select value={evidence} onChange={(event) => { setEvidence(event.target.value); setVisibleLimit(18); }}><option>Semua status</option>{Object.entries(evidenceLabels).map(([key, label]) => <option value={key} key={key}>{label}</option>)}</select></label>
+          <label><span>Urutkan</span><select value={sort} onChange={(event) => { setSort(event.target.value); setVisibleLimit(18); }}><option value="recent">Aktivitas terbaru</option><option value="name">Nama A–Z</option><option value="files">Jumlah file arsip</option></select></label>
           <button type="button" className="intelligence-reset" onClick={reset}>Reset filter ↺</button>
         </div>
-        <div className="intelligence-results-line" aria-live="polite"><span>{number(filtered.length)} dari {number(repositories.length)} repository publik</span><span>FILTER LOKAL · TANPA REQUEST API</span></div>
+        <div className="intelligence-results-line" aria-live="polite"><span>Menampilkan {number(Math.min(visibleLimit, filtered.length))} dari {number(filtered.length)} hasil · {number(repositories.length)} repository publik</span><span>FILTER LOKAL · TANPA REQUEST API</span></div>
         {filtered.length ? <div className="intelligence-repository-list">
-          {filtered.map((repo) => <article className="intelligence-repository-card" key={repo.fullName}>
+          {filtered.slice(0, visibleLimit).map((repo) => <article className="intelligence-repository-card" key={repo.fullName}>
             <div className="intelligence-repository-main">
               <div className="intelligence-repository-meta"><span>{repo.category}</span><span className={"intelligence-status intelligence-status-" + evidenceKey(repo.auditStatus)}>{evidenceLabels[evidenceKey(repo.auditStatus)]}</span></div>
               <h3>{repo.name}</h3>
@@ -168,6 +170,7 @@ export function ProjectIntelligenceDashboard({ data, repositories }: { data: Int
             </div>
           </article>)}
         </div> : <div className="intelligence-empty"><strong>Tidak ada repository yang cocok.</strong><p>Ubah kata kunci atau reset filter untuk menampilkan seluruh inventaris publik.</p><button type="button" onClick={reset}>Reset filter</button></div>}
+        {filtered.length > visibleLimit ? <button type="button" className="intelligence-load-more" onClick={() => setVisibleLimit(value => value + 18)}>Muat 18 repository berikutnya <span>↓</span></button> : null}
       </section>
 
       <section className="intelligence-bottom-grid">

@@ -25,3 +25,15 @@
 ### Verification boundary
 - Static source and asset checks are covered by the repository quality workflow.
 - Browser rendering, physical Android screenshot review, and Vercel production deployment remain unverified until separately observed.
+
+## Dossier and Project Intelligence refinement — 2026-12-08
+
+### Implemented
+- Refined repository dossier layout and responsive information hierarchy.
+- Added copy identity, copy clone command, upstream navigation, and browser print/PDF action.
+- Added searchable folder-grouped source explorer with counts and selected-file state; source allowlisting remains enforced by the existing server reader.
+- Added progressive repository list rendering in `/next`, showing 18 results at a time and loading additional results on demand.
+
+### Verification boundary
+- Existing source-reader and intelligence tests remain applicable; CI must run lint, typecheck, and production build against this commit.
+- Clipboard permissions, browser print output, physical Android layout, and production deployment are not inferred from code changes.
