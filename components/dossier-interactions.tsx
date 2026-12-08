@@ -19,7 +19,7 @@ export function DossierFileExplorer({files}:{files:DossierFile[]}){
  const groups=useMemo(()=>{const map=new Map<string,DossierFile[]>();for(const file of filtered){const slash=file.path.lastIndexOf("/");const folder=slash>=0?file.path.slice(0,slash):"ROOT";map.set(folder,[...(map.get(folder)||[]),file])}return [...map.entries()].sort((a,b)=>a[0].localeCompare(b[0]))},[filtered]);
  return <div className="dossier-explorer">
   <div className="dossier-explorer-toolbar"><label className="dossier-explorer-search"><span aria-hidden="true">⌕</span><input value={query} onChange={event=>setQuery(event.target.value)} placeholder="Cari nama file atau folder..." aria-label="Cari file dalam arsip"/></label><span className="dossier-explorer-count">{filtered.length} / {files.length} FILE</span><button type="button" onClick={()=>setExpanded(value=>!value)}>{expanded?"Ringkas folder":"Perluas folder"}</button></div>
-  {groups.length?<div className="dossier-explorer-groups">{groups.map(([folder,entries])=><details className="dossier-explorer-folder" key={folder} open={expanded||Boolean(query)||groups.length<=3}>
+  {groups.length?<div className="dossier-explorer-groups">{groups.map(([folder,entries])=><details className="dossier-explorer-folder" key={folder} open={expanded||Boolean(query)}>
    <summary><span className="dossier-folder-glyph" aria-hidden="true">⌄</span><strong>{folder==="ROOT"?"Root files":folder}</strong><small>{entries.length} file</small></summary>
    <div className="dossier-file-list">{entries.map(file=><article className={"dossier-file-item"+(file.selected?" is-selected":"")} key={file.path}>
     <span className="dossier-file-icon" aria-hidden="true">{file.path.split(".").pop()?.slice(0,4).toUpperCase()||"FILE"}</span>
