@@ -1,8 +1,8 @@
 # Arifi Razzaq Library — Projects, Products & Documentation
 
-**Versi: 0.21.0** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
+**Versi: 0.22.0** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
 
-Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, eksperimen, dan diskusi komunitas. Website ini mengembangkan Creator Library menjadi pusat proyek dan dokumentasi dengan area yang dipisahkan melalui navigasi khusus:
+Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, eksperimen, dan diskusi komunitas. Digital Hub di `/hub` menjadi pusat navigasi untuk Project Directory, Engineering Archive, Digital Library, Work Journal, Services Studio, Community Space, Template Gallery, Roadmap, Unified Search, dan Infrastructure. Website ini mengembangkan Creator Library menjadi pusat proyek dan dokumentasi dengan area yang dipisahkan melalui navigasi khusus:
 
 1. **Library** — source code, script, bot, aplikasi, tools, modifikasi buatan sendiri, dan berkas rilis yang memang siap dibagikan.
 2. **Jurnal Kerja** — catatan pengembangan, eksperimen, troubleshooting, pembelajaran, serta proses di balik sebuah project.
@@ -482,3 +482,10 @@ Audit scope and limitations: README review is not a full code/security/runtime/d
 ## v0.8.0 deployment status
 
 The GitHub source update is committed, but the Vercel Production build is blocked because the project has no `DATABASE_URL` environment variable. Configure the pooled PostgreSQL/Neon URL in Vercel Project Settings → Environment Variables and redeploy. Do not share the database credential in chat or commit it.
+
+## Yang berubah pada v0.22.0 — Digital Hub directory
+
+- Menambahkan halaman `/hub` sebagai pusat navigasi yang menyatukan 10 area platform: proyek, engineering archive, digital library, jurnal, layanan, komunitas, template, roadmap, pencarian, dan infrastruktur.
+- Menambahkan hero editorial, kartu direktori responsif, prinsip platform, serta CTA menuju area inti.
+- Menambahkan akses Digital Hub ke Command Search, footer, homepage, sitemap, dan roadmap.
+- Tidak menambah dependency runtime, endpoint API, atau skema database.

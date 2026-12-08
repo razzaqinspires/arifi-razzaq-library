@@ -270,3 +270,11 @@ The original Library supported downloadable releases, detail pages, engagement a
 - Documented all new controls and their local-only behavior.
 
 **Verification boundary:** Browser rendering, clipboard permission behavior, print-to-PDF output, mobile screenshot QA, and production deployment still require direct runtime verification. CI checks source correctness and production compilation only.
+
+## 2026-12-08 — v0.22.0 Digital Hub directory
+
+- Added `/hub` as the platform's central directory for ten existing destinations: projects, engineering archive, library, work journal, services, community, templates, roadmap, unified search, and infrastructure.
+- Added responsive editorial hero, directory cards, platform principles, and focused next-step links.
+- Added Digital Hub to command search, footer, homepage, sitemap, and roadmap.
+- No new runtime dependency, API endpoint, or database schema was introduced.
+- CI and production deployment are tracked separately; physical-device visual QA remains outstanding.

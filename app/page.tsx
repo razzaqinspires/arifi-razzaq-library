@@ -41,7 +41,7 @@ export default function HomePage() {
           <p className="atelier-lede">Ruang kerja digital untuk merancang, membangun, dan mengembangkan produk, software, serta pengalaman digital bersama Razzaq Ventures.</p>
           <div className="atelier-actions">
             <Link href="/services" className="atelier-button atelier-button-primary">Mulai sebuah proyek <Arrow/></Link>
-            <Link href="/projects" className="atelier-text-link">Lihat karya terpilih <span>↗</span></Link>
+            <Link href="/projects" className="atelier-text-link">Lihat karya terpilih <span>↗</span></Link><Link href="/hub" className="atelier-text-link">Jelajahi Digital Hub <span>↗</span></Link>
           </div>
           <div className="atelier-hero-foot"><span>DESIGN <b>×</b> ENGINEERING <b>×</b> RESEARCH</span><span>AR / RV — 2026</span></div>
         </div>

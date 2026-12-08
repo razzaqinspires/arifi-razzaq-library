@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 const available = [
+  ["Digital Hub Directory", "Halaman /hub sebagai pusat navigasi terstruktur untuk proyek, engineering archive, library, jurnal, layanan, komunitas, template, roadmap, pencarian, dan infrastruktur.", "Tersedia"],
   ["Workspace Navigator", "Homepage dengan akses cepat ke proyek, arsip engineering, library, dan jurnal.", "Tersedia"],
   ["Engineering Archive", "Katalog repository, dossier, source snapshot, dan provenance yang dibuka pada rute internal /next.", "Tersedia"],
   ["Library & Work Journal", "Area publik untuk rilis, dokumentasi, catatan proses, dan diskusi.", "Tersedia"],

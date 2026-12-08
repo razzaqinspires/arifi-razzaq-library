@@ -37,3 +37,15 @@
 ### Verification boundary
 - Existing source-reader and intelligence tests remain applicable; CI must run lint, typecheck, and production build against this commit.
 - Clipboard permissions, browser print output, physical Android layout, and production deployment are not inferred from code changes.
+
+## Digital Hub directory — 2026-12-08 (v0.22.0)
+
+### Implemented
+- Added `/hub` as a central directory to ten existing Library destinations.
+- Added responsive cards, editorial hero, platform principles, and CTA links.
+- Added access through Command Search, footer, homepage, sitemap, and roadmap.
+- Bumped application version to 0.22.0 and updated README.
+
+### Verification boundary
+- CI verifies lint, typecheck, source tests, and Next.js production compilation.
+- Physical-device visual QA remains separate from CI.
