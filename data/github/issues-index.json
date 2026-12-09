@@ -1,0 +1,9 @@
+{
+  "status": "awaiting-first-scheduled-run",
+  "generated_at": "2026-12-09T09:25:00+07:00",
+  "repository_count": 113,
+  "open_issue_count": 4,
+  "open_pull_request_count": 12,
+  "discovery_source": "GitHub issue and pull-request search during the initial audit; full per-repository issue indexing begins after GH_AUTONOMY_TOKEN is configured.",
+  "repositories": []
+}

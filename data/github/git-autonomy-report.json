@@ -1,0 +1,72 @@
+{
+  "status": "awaiting-first-scheduled-run",
+  "generated_at": "2026-12-09T09:25:00+07:00",
+  "owner": "razzaqinspires",
+  "repository_count": 113,
+  "public_repository_count": 110,
+  "private_repository_count": 3,
+  "historical_repository_count": 0,
+  "open_issue_count": 4,
+  "open_pull_request_count": 12,
+  "new_repositories": [
+    {
+      "name": "ocha-lidya-platform",
+      "url": "https://github.com/razzaqinspires/ocha-lidya-platform"
+    },
+    {
+      "name": "autopilot-instregramer",
+      "url": "https://github.com/razzaqinspires/autopilot-instregramer"
+    },
+    {
+      "name": "arven-language",
+      "url": "https://github.com/razzaqinspires/arven-language"
+    },
+    {
+      "name": "verifiable-software-architecture",
+      "url": "https://github.com/razzaqinspires/verifiable-software-architecture"
+    },
+    {
+      "name": "nexora-instagram-cli",
+      "url": "https://github.com/razzaqinspires/nexora-instagram-cli"
+    },
+    {
+      "name": "tempodesk",
+      "url": "https://github.com/razzaqinspires/tempodesk"
+    },
+    {
+      "name": "aisyah-nexora-web-android",
+      "url": "https://github.com/razzaqinspires/aisyah-nexora-web-android"
+    },
+    {
+      "name": "ocha-lidya-bot",
+      "url": "https://github.com/razzaqinspires/ocha-lidya-bot"
+    }
+  ],
+  "findings": [
+    {
+      "severity": "high",
+      "code": "sensitive-path-review",
+      "repository": "razzaqinspires/ocha-lidya-bot",
+      "message": "Tracked public paths resemble operational runtime state, authentication recovery, traffic logs and backups. A targeted pattern scan did not detect common private-key, GitHub-token, AWS-key or API-key formats in the inspected files, but this is not a complete secret or privacy audit.",
+      "paths": [
+        "config/runtime.json",
+        "data/operations/whatsapp-auth-recovery.json",
+        "data/operations/whatsapp-incidents.jsonl",
+        "data/operations/whatsapp-outbound-guard.json",
+        "data/operations/whatsapp-traffic.jsonl",
+        "data/operations/whatsapp-traffic.jsonl.1",
+        "data/maintenance-backups/ac-auto-git-sync.js.1.10.68.2026-12-04T09-42-56-199Z.7061.bak"
+      ]
+    }
+  ],
+  "findings_by_severity": {
+    "high": 1,
+    "medium": 0,
+    "low": 0
+  },
+  "tree_scans": {
+    "status": "manual-initial-path-review"
+  },
+  "history_events_added": 8,
+  "automation_policy": "Child repositories are read-only. Library inventory and its single governance issue may be updated. No child issue is closed, no PR is merged, and no source is pushed to child repositories."
+}
