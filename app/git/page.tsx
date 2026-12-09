@@ -12,15 +12,15 @@ export const dynamic = "force-dynamic";
 type Finding = { severity: string; code: string; repository: string; message: string; paths?: string[] };
 type Report = {
   status?: string; generated_at?: string; repository_count?: number; public_repository_count?: number;
-  private_repository_count?: number; historical_repository_count?: number; open_issue_count?: number;
-  open_pull_request_count?: number; new_repositories?: Array<{name:string;url:string}>;
+  private_repository_count?: number; historical_repository_count?: number; open_issue_count?: number | null;
+  open_pull_request_count?: number | null; new_repositories?: Array<{name:string;url:string}>;
   findings?: Finding[]; findings_by_severity?: Record<string,number>; automation_policy?: string;
 };
 async function readJson<T>(file: string, fallback: T): Promise<T> {
   try { return JSON.parse(await readFile(path.join(process.cwd(), file), "utf8")) as T; }
   catch { return fallback; }
 }
-function count(value?: number) { return Number(value || 0).toLocaleString("en-US"); }
+function count(value?: number | null) { return value == null ? "—" : Number(value).toLocaleString("en-US"); }
 function date(value?: string) {
   if (!value) return "Belum tersedia";
   const parsed = new Date(value);

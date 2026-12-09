@@ -292,3 +292,6 @@ The original Library supported downloadable releases, detail pages, engagement a
 - Audited Ocha Lidya Bot public tree names; tracked operational JSON/JSONL/backup paths require owner privacy review. No credential values were copied into the Library.
 - Child repositories remain read-only; no child issue is auto-closed, no PR is auto-merged, and no child source is pushed.
 - First scheduled run requires configuring the `GH_AUTONOMY_TOKEN` repository secret.
+
+- Privacy boundary: the public issue/PR index excludes private repository issue details; only public-repository issue metadata is exported.
+- Added a deterministic identity-correction event for the prior ocha-lidya-platform repository-name/ID mismatch.

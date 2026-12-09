@@ -499,5 +499,6 @@ The GitHub source update is committed, but the Vercel Production build is blocke
 - Added a six-hour GitHub Actions schedule and one automatically maintained governance issue in this Library repository.
 - Added local Git pre-commit policy checks and post-commit metadata journaling templates.
 - Child repositories remain read-only. The engine never pushes child source, closes child issues, merges PRs, or rewrites Git history.
+- Private repository issue details are excluded from the public issue index; private repository metadata remains metadata-only.
 - Requires the read-only `GH_AUTONOMY_TOKEN` Actions secret for complete owner-wide discovery; without it the workflow fails closed.
 - Initial audit flagged operational JSON/JSONL/backup path names in `ocha-lidya-bot` for owner privacy review. Path flags are not proof of secret exposure.

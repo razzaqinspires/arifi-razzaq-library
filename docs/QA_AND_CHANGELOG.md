@@ -64,3 +64,7 @@
 - Private repository source is not mirrored. Path-based warnings are indicators, not proof of secret exposure.
 - Full workflow execution requires the owner-wide read-only `GH_AUTONOMY_TOKEN` secret. CI test/build and the first scheduled scan must be verified after the commit.
 - Ocha Lidya Bot tracked operational JSON/JSONL/backup paths are marked for owner review; no credentials are reproduced.
+
+### Privacy boundary refinement
+- Public Issues and Pull Requests are indexed; private repository issue details are excluded from public Library data.
+- The intentional shared event journal path is allowlisted by the local pre-commit policy, while runtime JSONL/log/backup paths remain blocked.
