@@ -2,17 +2,17 @@
 import { execFileSync } from "node:child_process";
 
 const forbidden = [
-  /^\\.env(?:\\.|$)(?!example$)/i,
-  /(^|\\/)(\\.private|private-vault|secret-vault|credentials|secrets|sessions?)(\\/|$)/i,
-  /(^|\\/)data\\/(operations|runtime|private|secrets|auth|journal|replica|archives)(\\/|$)/i,
-  /\\.(pem|key|p12|pfx|sqlite|db|log|jsonl|bak)$/i
+  /^\.env(?:\.|$)(?!example$)/i,
+  /(^|\/)(\.private|private-vault|secret-vault|credentials|secrets|sessions?)(\/|$)/i,
+  /(^|\/)data\/(operations|runtime|private|secrets|auth|journal|replica|archives)(\/|$)/i,
+  /\.(pem|key|p12|pfx|sqlite|db|log|jsonl|bak)$/i
 ];
 const strongSecrets = [
   /-----BEGIN (?:RSA |OPENSSH |EC |DSA )?PRIVATE KEY-----/,
-  /\\b(?:gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,})\\b/,
-  /\\bAKIA[0-9A-Z]{16}\\b/,
-  /\\bAIza[0-9A-Za-z_-]{25,}\\b/,
-  /\\bsk-[A-Za-z0-9_-]{24,}\\b/
+  /\b(?:gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,})\b/,
+  /\bAKIA[0-9A-Z]{16}\b/,
+  /\bAIza[0-9A-Za-z_-]{25,}\b/,
+  /\bsk-[A-Za-z0-9_-]{24,}\b/
 ];
 function git(args) {
   return execFileSync("git", args, { encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }).trim();

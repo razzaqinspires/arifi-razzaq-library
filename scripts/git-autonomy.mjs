@@ -257,11 +257,10 @@ async function updateShaManifest(relativePaths) {
 
 async function main() {
   if (!TOKEN) throw new Error("GH_AUTONOMY_TOKEN is required.");
-  const [manifest, dossier, oldState, oldHistory] = await Promise.all([
+  const [manifest, dossier, oldState] = await Promise.all([
     readJson("data/github/repositories.json", { repositories: [], source_coverage: {} }),
     readJson("data/github/repository-dossiers.json", { dossiers: [], coverage: {} }),
-    readJson("git/state/repository-state.json", { initialized: false, repositories: {}, issues: {} }),
-    readFile(path.join(ROOT, "git/history/events.jsonl"), "utf8").catch((error) => error.code === "ENOENT" ? "" : Promise.reject(error))
+    readJson("git/state/repository-state.json", { initialized: false, repositories: {}, issues: {} })
   ]);
   const repositories = await discoverRepositories();
   const previousByName = new Map((manifest.repositories || []).map((item) => [item.full_name.toLowerCase(), item]));
