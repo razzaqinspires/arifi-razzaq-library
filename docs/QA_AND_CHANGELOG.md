@@ -49,3 +49,18 @@
 ### Verification boundary
 - CI verifies lint, typecheck, source tests, and Next.js production compilation.
 - Physical-device visual QA remains separate from CI.
+
+
+## Git Autonomy & Repository Governance — 2026-12-09 (v0.23.0)
+
+### Implemented
+- Reconciled the repository register to 113 live owner repositories and 109 dossier entries; archived eight additional public README snapshots.
+- Added Git Autonomy policy, baseline state, append-only JSONL event history, and a cross-repository scanner for repository metadata, root files, tracked path indicators, open issues and pull requests.
+- Added scheduled GitHub Actions automation and a single Library governance issue synchronization path.
+- Added local Git policy hooks and unit tests.
+
+### Safety and verification boundaries
+- Child repositories are read-only. The only automated writes target this Library repository.
+- Private repository source is not mirrored. Path-based warnings are indicators, not proof of secret exposure.
+- Full workflow execution requires the owner-wide read-only `GH_AUTONOMY_TOKEN` secret. CI test/build and the first scheduled scan must be verified after the commit.
+- Ocha Lidya Bot tracked operational JSON/JSONL/backup paths are marked for owner review; no credentials are reproduced.

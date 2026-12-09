@@ -278,3 +278,17 @@ The original Library supported downloadable releases, detail pages, engagement a
 - Added Digital Hub to command search, footer, homepage, sitemap, and roadmap.
 - No new runtime dependency, API endpoint, or database schema was introduced.
 - CI and production deployment are tracked separately; physical-device visual QA remains outstanding.
+
+
+## 2026-12-09 — v0.23.0 Git Autonomy & Repository Governance
+
+- Reconciled 113 repositories from two paginated GitHub search result pages; added eight missing public repositories and README snapshots, and expanded the dossier register to 109 entries.
+- Corrected the misattributed `ocha-lidya-whatsapp-bot` name/ID row to `ocha-lidya-platform` after direct repository metadata verification.
+- Added `git/` governance configuration, baseline state and append-only JSONL event history.
+- Added `scripts/git-autonomy.mjs` to discover owner repositories, inventory public root files, review tracked-path risk indicators, index open Issues/PRs, detect repository metadata changes, and append deduplicated events.
+- Added a scheduled GitHub Actions workflow (six-hour cadence) with a read-only cross-repository token and a Library-scoped write token for inventory commits and one governance summary issue.
+- Added local pre-commit policy and post-commit metadata journaling hooks.
+- Added unit tests for repository normalization, issue/PR classification, path-risk detection, metadata fingerprints, event transitions and concurrency mapping.
+- Audited Ocha Lidya Bot public tree names; tracked operational JSON/JSONL/backup paths require owner privacy review. No credential values were copied into the Library.
+- Child repositories remain read-only; no child issue is auto-closed, no PR is auto-merged, and no child source is pushed.
+- First scheduled run requires configuring the `GH_AUTONOMY_TOKEN` repository secret.

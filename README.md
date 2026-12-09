@@ -1,6 +1,6 @@
 # Arifi Razzaq Library — Projects, Products & Documentation
 
-**Versi: 0.22.0** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
+**Versi: 0.23.0** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
 
 Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, eksperimen, dan diskusi komunitas. Digital Hub di `/hub` menjadi pusat navigasi untuk Project Directory, Engineering Archive, Digital Library, Work Journal, Services Studio, Community Space, Template Gallery, Roadmap, Unified Search, dan Infrastructure. Website ini mengembangkan Creator Library menjadi pusat proyek dan dokumentasi dengan area yang dipisahkan melalui navigasi khusus:
 
@@ -489,3 +489,15 @@ The GitHub source update is committed, but the Vercel Production build is blocke
 - Menambahkan hero editorial, kartu direktori responsif, prinsip platform, serta CTA menuju area inti.
 - Menambahkan akses Digital Hub ke Command Search, footer, homepage, sitemap, dan roadmap.
 - Tidak menambah dependency runtime, endpoint API, atau skema database.
+
+## v0.23.0 — Git Autonomy & Repository Governance
+
+- Reconciled the owner repository search across two pages: 113 live repositories and eight newly added public README snapshots/dossiers.
+- Corrected the stale `ocha-lidya-whatsapp-bot` name/ID mismatch to the verified `ocha-lidya-platform` repository.
+- Added a cross-repository observer for metadata, public root-file inventories, tracked-path risk indicators, open Issues and Pull Requests.
+- Added an append-only, deduplicated event journal and machine-readable repository/issue state under `git/` and `data/github/`.
+- Added a six-hour GitHub Actions schedule and one automatically maintained governance issue in this Library repository.
+- Added local Git pre-commit policy checks and post-commit metadata journaling templates.
+- Child repositories remain read-only. The engine never pushes child source, closes child issues, merges PRs, or rewrites Git history.
+- Requires the read-only `GH_AUTONOMY_TOKEN` Actions secret for complete owner-wide discovery; without it the workflow fails closed.
+- Initial audit flagged operational JSON/JSONL/backup path names in `ocha-lidya-bot` for owner privacy review. Path flags are not proof of secret exposure.

@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 const available = [
+  ["Git Autonomy", "Pemantauan lintas 113 repositori, root inventory, Issues, Pull Requests, path risk review, metadata drift dan append-only history. Memerlukan GH_AUTONOMY_TOKEN untuk pemindaian owner-wide.", "Kode tersedia · secret wajib dikonfigurasi"],
   ["Digital Hub Directory", "Halaman /hub sebagai pusat navigasi terstruktur untuk proyek, engineering archive, library, jurnal, layanan, komunitas, template, roadmap, pencarian, dan infrastruktur.", "Tersedia"],
   ["Workspace Navigator", "Homepage dengan akses cepat ke proyek, arsip engineering, library, dan jurnal.", "Tersedia"],
   ["Engineering Archive", "Katalog repository, dossier, source snapshot, dan provenance yang dibuka pada rute internal /next.", "Tersedia"],
