@@ -1966,6 +1966,7 @@
     "total_archive_records": 101,
     "total_dossiers": 109,
     "new_dossiers_added": 8,
-    "source_basis": "Dossiers derive from exact public README snapshots and selected upstream tree paths. They are not full implementation, dependency, security, runtime or deployment audits."
+    "source_basis": "Dossiers derive from exact public README snapshots and selected upstream tree paths. They are not full implementation, dependency, security, runtime or deployment audits.",
+    "provenance_added_for_new_readmes": 8
   }
 }
