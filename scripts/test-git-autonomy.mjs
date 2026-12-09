@@ -19,7 +19,7 @@ test("detects risky tracked paths but exempts documented templates", () => {
 });
 
 test("separates open issues from pull requests", () => {
-  assert.deepEqual(summarizeIssues([{ number: 1 }, { number: 2, pull_request: { url: "x" } }]), { open_issues: 1, open_pull_requests: 1 });
+  assert.deepEqual(summarizeIssues([{ number: 1, state: "open" }, { number: 2, state: "open", pull_request: { url: "x" } }, { number: 3, state: "closed" }]), { open_issues: 1, open_pull_requests: 1 });
 });
 
 test("issue baseline is observed without being misclassified as newly opened", () => {
@@ -31,7 +31,7 @@ test("issue baseline is observed without being misclassified as newly opened", (
 test("new and removed issues become distinct history events", () => {
   const before = { "4": { number: 4, title: "Existing", state: "open", updated_at: "2026-12-01", html_url: "https://example.test/4", is_pull_request: false } };
   const result = buildIssueEvents(before, [{ number: 5, title: "New", state: "open", updated_at: "2026-12-03", html_url: "https://example.test/5" }], false, "owner/repo");
-  assert.deepEqual(result.events.map((x) => x.type).sort(), ["issue.closed_or_removed", "issue.opened"]);
+  assert.deepEqual(result.events.map((x) => x.type).sort(), ["issue.closed", "issue.created"]);
 });
 
 test("metadata fingerprint changes only when governed fields change", () => {
@@ -42,4 +42,17 @@ test("metadata fingerprint changes only when governed fields change", () => {
 
 test("mapLimit preserves item ordering", async () => {
   assert.deepEqual(await mapLimit([1, 2, 3, 4], 2, async (n) => n * 2), [2, 4, 6, 8]);
+});
+
+test("records issue reopen and pull request merge transitions", () => {
+  const previous = {
+    "8": { number: 8, title: "Issue", state: "closed", updated_at: "2026-12-01", html_url: "https://example.test/8", is_pull_request: false },
+    "9": { number: 9, title: "PR", state: "open", updated_at: "2026-12-01", html_url: "https://example.test/9", is_pull_request: true, merged_at: null }
+  };
+  const current = [
+    { number: 8, title: "Issue", state: "open", updated_at: "2026-12-02", html_url: "https://example.test/8" },
+    { number: 9, title: "PR", state: "closed", updated_at: "2026-12-03", html_url: "https://example.test/9", pull_request: { merged_at: "2026-12-03" } }
+  ];
+  const result = buildIssueEvents(previous, current, false, "owner/repo");
+  assert.deepEqual(result.events.map((x) => x.type).sort(), ["issue.reopened", "pull_request.merged"]);
 });

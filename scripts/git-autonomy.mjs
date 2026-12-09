@@ -47,9 +47,10 @@ export function isSensitivePath(filePath) {
 }
 
 export function summarizeIssues(issues = []) {
+  const open = issues.filter((item) => item.state === "open");
   return {
-    open_issues: issues.filter((item) => !item.pull_request).length,
-    open_pull_requests: issues.filter((item) => Boolean(item.pull_request)).length
+    open_issues: open.filter((item) => !item.pull_request).length,
+    open_pull_requests: open.filter((item) => Boolean(item.pull_request)).length
   };
 }
 
@@ -69,8 +70,11 @@ export function buildIssueEvents(previous = {}, current = [], baseline = false, 
     };
     next[key] = normalized;
     const old = previous[key], kind = normalized.is_pull_request ? "pull_request" : "issue";
-    if (!old) events.push({ type: baseline ? kind + ".baseline_observed" : kind + ".opened", repository, number: issue.number, title: issue.title, url: issue.html_url, at: issue.created_at || issue.updated_at });
-    else if (old.updated_at !== normalized.updated_at || old.state !== normalized.state || old.merged_at !== normalized.merged_at) {
+    if (!old) events.push({ type: baseline ? kind + ".baseline_observed" : kind + ".created", repository, number: issue.number, title: issue.title, state: issue.state, url: issue.html_url, at: issue.created_at || issue.updated_at });
+    else if (old.state !== normalized.state) {
+      const transition = normalized.state === "closed" ? (normalized.is_pull_request && normalized.merged_at ? "pull_request.merged" : kind + ".closed") : kind + ".reopened";
+      events.push({ type: transition, repository, number: issue.number, title: issue.title, url: issue.html_url, previous_state: old.state, state: normalized.state, at: new Date().toISOString() });
+    } else if (old.updated_at !== normalized.updated_at || old.merged_at !== normalized.merged_at) {
       events.push({ type: kind + ".updated", repository, number: issue.number, title: issue.title, url: issue.html_url, previous_updated_at: old.updated_at, updated_at: normalized.updated_at, at: new Date().toISOString() });
     }
   }
@@ -169,9 +173,9 @@ async function readRoot(repo) {
   }
 }
 
-async function readOpenIssues(repo) {
+async function readRepositoryIssues(repo) {
   if (repo.private) return [];
-  try { return await listPages("/repos/" + repo.full_name + "/issues?state=open&sort=updated&direction=desc"); }
+  try { return await listPages("/repos/" + repo.full_name + "/issues?state=all&sort=updated&direction=desc"); }
   catch (error) { if (error.status === 404 || error.status === 410) return []; throw error; }
 }
 
@@ -270,7 +274,7 @@ async function main() {
   const previousByName = new Map((manifest.repositories || []).map((item) => [item.full_name.toLowerCase(), item]));
   const oldRepoState = oldState.repositories || {};
   const rootResults = await mapLimit(repositories, CONCURRENCY, async (repo) => ({ repo, root: await readRoot(repo) }));
-  const issueResults = await mapLimit(repositories, CONCURRENCY, async (repo) => ({ repo, issues: await readOpenIssues(repo) }));
+  const issueResults = await mapLimit(repositories, CONCURRENCY, async (repo) => ({ repo, issues: await readRepositoryIssues(repo) }));
   const issueMap = {}, issueEvents = [], issueIndex = [];
   let openIssueCount = 0, openPullRequestCount = 0;
   for (const result of issueResults) {
@@ -358,6 +362,7 @@ async function main() {
     historical_repository_count: allRecords.filter((r) => r.inventory_status !== "active").length,
     open_issue_count: openIssueCount, open_pull_request_count: openPullRequestCount,
     private_issue_monitoring: "excluded from the public index to protect private repository issue metadata",
+    issue_history_mode: "all-states (open and closed issues/pull requests) for public repositories",
     new_repositories: newRepositories, findings,
     findings_by_severity: {
       high: findings.filter((x) => x.severity === "high").length,
