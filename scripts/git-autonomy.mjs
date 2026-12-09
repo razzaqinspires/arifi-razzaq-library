@@ -201,7 +201,9 @@ function appendEvents(existing, events) {
   const known = new Set(lines.map((line) => { try { return JSON.parse(line).event_id; } catch { return null; } }).filter(Boolean));
   const additions = [];
   for (const event of events) {
-    const identity = { ...event };\n    delete identity.at;\n    const payload = { ...event, event_id: createHash("sha256").update(JSON.stringify(identity)).digest("hex") };
+    const identity = { ...event };
+    delete identity.at;
+    const payload = { ...event, event_id: createHash("sha256").update(JSON.stringify(identity)).digest("hex") };
     if (!known.has(payload.event_id)) additions.push(JSON.stringify(payload));
   }
   return additions.length ? lines.concat(additions).join("\n") + "\n" : (existing.endsWith("\n") || !existing ? existing : existing + "\n");
