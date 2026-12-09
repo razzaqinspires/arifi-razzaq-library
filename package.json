@@ -1,6 +1,6 @@
 {
   "name": "arifi-razzaq-creator-library",
-  "version": "0.22.0",
+  "version": "0.23.0",
   "private": true,
   "engines": {
     "node": ">=22.16.0 <27"
@@ -17,7 +17,11 @@
     "db:setup": "node --env-file-if-exists=.env --env-file-if-exists=.env.local scripts/setup-db.mjs",
     "db:check": "node --env-file-if-exists=.env --env-file-if-exists=.env.local scripts/check-db.mjs",
     "test:nexora-integration": "node scripts/test-nexora-integration.mjs",
-    "github:sync": "node scripts/sync-github-repositories.mjs"
+    "github:sync": "node scripts/sync-github-repositories.mjs",
+    "git:autonomy": "node scripts/git-autonomy.mjs",
+    "git:autonomy:test": "node --test scripts/test-git-autonomy.mjs",
+    "git:hooks:install": "node scripts/install-git-hooks.mjs",
+    "git:policy-check": "node scripts/git-policy-check.mjs"
   },
   "dependencies": {
     "next": "16.4.5",

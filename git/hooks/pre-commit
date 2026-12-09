@@ -1,0 +1,6 @@
+#!/bin/sh
+# ARIFI_RAZZAQ_LIBRARY_GIT_AUTONOMY
+set -eu
+ROOT="$(git rev-parse --show-toplevel)"
+cd "$ROOT"
+node scripts/git-policy-check.mjs

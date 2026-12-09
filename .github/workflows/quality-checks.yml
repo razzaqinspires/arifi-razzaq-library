@@ -44,6 +44,9 @@ jobs:
       - name: Nexora member integration contract
         run: npm run test:nexora-integration
 
+      - name: Git Autonomy unit tests
+        run: npm run git:autonomy:test
+
       - name: ESLint
         run: npm run lint
 

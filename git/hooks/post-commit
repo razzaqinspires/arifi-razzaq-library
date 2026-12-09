@@ -1,0 +1,18 @@
+#!/bin/sh
+# ARIFI_RAZZAQ_LIBRARY_GIT_AUTONOMY
+set -eu
+GIT_DIR="$(git rev-parse --git-dir)"
+mkdir -p "$GIT_DIR"
+SHA="$(git rev-parse HEAD)"
+AUTHOR="$(git log -1 --format=%an HEAD | tr '\n' ' ')"
+EMAIL="$(git log -1 --format=%ae HEAD | tr '\n' ' ')"
+DATE="$(git log -1 --format=%aI HEAD | tr '\n' ' ')"
+SUBJECT="$(git log -1 --format=%s HEAD | tr '\n' ' ')"
+node -e '
+const fs=require("node:fs");
+const crypto=require("node:crypto");
+const [sha,author,email,date,subject,file]=process.argv.slice(1);
+const event={type:"local.git.commit",sha,author,email,date,subject};
+event.event_id=crypto.createHash("sha256").update(JSON.stringify(event)).digest("hex");
+fs.appendFileSync(file,JSON.stringify(event)+"\n",{mode:0o600});
+' "$SHA" "$AUTHOR" "$EMAIL" "$DATE" "$SUBJECT" "$GIT_DIR/arifi-razzaq-library-history.jsonl"
