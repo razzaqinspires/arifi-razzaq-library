@@ -68,3 +68,5 @@
 ### Privacy boundary refinement
 - Public Issues and Pull Requests are indexed; private repository issue details are excluded from public Library data.
 - The intentional shared event journal path is allowlisted by the local pre-commit policy, while runtime JSONL/log/backup paths remain blocked.
+
+- Issue lifecycle index covers open and closed public Issues and Pull Requests; private repository issue metadata remains excluded from the public Library.

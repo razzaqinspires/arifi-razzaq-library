@@ -494,11 +494,11 @@ The GitHub source update is committed, but the Vercel Production build is blocke
 
 - Reconciled the owner repository search across two pages: 113 live repositories and eight newly added public README snapshots/dossiers.
 - Corrected the stale `ocha-lidya-whatsapp-bot` name/ID mismatch to the verified `ocha-lidya-platform` repository.
-- Added a cross-repository observer for metadata, public root-file inventories, tracked-path risk indicators, open Issues and Pull Requests.
+- Added a cross-repository observer for metadata, public root-file inventories, tracked-path risk indicators, all-state Issues and Pull Requests (open and closed).
 - Added an append-only, deduplicated event journal and machine-readable repository/issue state under `git/` and `data/github/`.
 - Added a six-hour GitHub Actions schedule and one automatically maintained governance issue in this Library repository.
 - Added local Git pre-commit policy checks and post-commit metadata journaling templates.
 - Child repositories remain read-only. The engine never pushes child source, closes child issues, merges PRs, or rewrites Git history.
-- Private repository issue details are excluded from the public issue index; private repository metadata remains metadata-only.
+- Public issue history includes open and closed Issues/Pull Requests; private repository issue details are excluded from the public index.
 - Requires the read-only `GH_AUTONOMY_TOKEN` Actions secret for complete owner-wide discovery; without it the workflow fails closed.
 - Initial audit flagged operational JSON/JSONL/backup path names in `ocha-lidya-bot` for owner privacy review. Path flags are not proof of secret exposure.

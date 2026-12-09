@@ -295,3 +295,5 @@ The original Library supported downloadable releases, detail pages, engagement a
 
 - Privacy boundary: the public issue/PR index excludes private repository issue details; only public-repository issue metadata is exported.
 - Added a deterministic identity-correction event for the prior ocha-lidya-platform repository-name/ID mismatch.
+
+- Expanded issue history monitoring to include open and closed public Issues and Pull Requests, with explicit created, updated, closed, reopened and merged transitions.
