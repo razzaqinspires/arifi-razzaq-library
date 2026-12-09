@@ -1,6 +1,6 @@
 # Git Autonomy & Repository Governance
 
-Git Autonomy is the Library's cross-repository observer and governance ledger. It discovers repositories owned by razzaqinspires, inventories public root files, indexes open Issues and Pull Requests for public repositories only, audits tracked path names for possible private runtime material, and appends a deduplicated JSONL event history.
+Git Autonomy is the Library's cross-repository observer and governance ledger. It discovers repositories owned by razzaqinspires, inventories public root files, indexes all-state Issues and Pull Requests (open and closed) for public repositories only, audits tracked path names for possible private runtime material, and appends a deduplicated JSONL event history.
 
 ## Capabilities
 

@@ -23,7 +23,8 @@
     "trackedPathAudit": true,
     "openIssues": "public-repositories-only",
     "openPullRequests": "public-repositories-only",
-    "history": true
+    "history": true,
+    "issueHistory": "all-states"
   },
   "history": {
     "format": "append-only-jsonl",
