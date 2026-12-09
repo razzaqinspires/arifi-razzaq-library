@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02",
+  "generated_at": "2026-12-09",
   "source_basis": "Dossiers are derived from fetched README files and selected manifests, documentation, entrypoints and scripts. Source bundle contents and upstream Git blob SHAs are retained under archive/github-source/. README review is not a full runtime, security, license or deployment audit.",
   "dossiers": [
     {
@@ -1812,6 +1812,146 @@
       ],
       "review_status": "source-reviewed-no-readme",
       "readme_present": false
+    },
+    {
+      "name": "ocha-lidya-platform",
+      "summary": "Public rental storefront for Ocha Lidya WhatsApp Bot. The repository README describes a separate read-only plan catalogue and checkout handoff to the existing private WhatsApp flow; no bot runtime is part of this storefront snapshot.",
+      "stack": "HTML; serverless plans endpoint; static web-store",
+      "files": [
+        "README.md",
+        "api/store/plans.js",
+        "web-store/index.html",
+        "web-store/app.js",
+        "web-store/styles.css",
+        "docs/WEB_STORE_INTEGRATION.md",
+        "docs/CHANGE_LOG.md"
+      ],
+      "limits": "README describes the public storefront boundary. Payment verification and bot activation are handled through WhatsApp; live deployment was not verified.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
+    },
+    {
+      "name": "autopilot-instregramer",
+      "summary": "WhatsApp self-bot for Instagram feed and Reels publishing. README documents Baileys transport, dynamic ESM plugins, owner-controlled self-chat access, and a local Python instagrapi bridge.",
+      "stack": "Node.js 20+; Baileys 7.1.1; ESM plugins; Python 3.11+; instagrapi",
+      "files": [
+        "README.md",
+        "package.json",
+        "src/lib/plugin-loader.js",
+        "src/lib/runtime-config.js",
+        "src/lib/instagram.js",
+        "plugins/instagram.js",
+        "plugins/self-access.js",
+        "test/runtime-config.test.js"
+      ],
+      "limits": "Instagram automation uses an unofficial private API wrapper and can trigger account checkpoints or restrictions. Use only owned accounts; live publishing is not verified.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
+    },
+    {
+      "name": "arven-language",
+      "summary": "Independent Rust programming-language research prototype with a handwritten lexer, Pratt parser, AST, bytecode compiler, and stack-based virtual machine. README states the core uses Rust standard library only and can run offline.",
+      "stack": "Rust standard library; handwritten lexer; Pratt parser; bytecode compiler; stack VM",
+      "files": [
+        "README.md",
+        "Cargo.toml",
+        "src/lexer.rs",
+        "src/parser.rs",
+        "src/compiler.rs",
+        "src/bytecode.rs",
+        "src/vm.rs",
+        "docs/LANGUAGE_SPEC.md"
+      ],
+      "limits": "Version 0.1.0 is a research interpreter; functions, modules, types, GC, JIT, optimization, and self-hosting are outside the documented scope.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
+    },
+    {
+      "name": "verifiable-software-architecture",
+      "summary": "Independent verification research engine for software integrity, build provenance, dependency evidence, and architecture policies. README documents local deterministic evidence generation without external AI or runtime dependencies.",
+      "stack": "Node.js built-ins; deterministic source hashing; dependency intelligence; provenance; policy checks",
+      "files": [
+        "README.md",
+        "package.json",
+        "src/core.js",
+        "src/dependency-intelligence.js",
+        "src/artifact-integrity.js",
+        "src/provenance.js",
+        "src/security.js",
+        "test/",
+        "docs/THREAT_MODEL.md"
+      ],
+      "limits": "v0.8.0 is described as an experimental research prototype. Bounded lockfile parsers and supplied advisory feeds have explicit limitations; this is not production security certification.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
+    },
+    {
+      "name": "nexora-instagram-cli",
+      "summary": "Standalone terminal application for public media discovery, authenticated account search, local video download, watermark editing, persistent scheduling, and feed/Reel publishing.",
+      "stack": "Node.js; Python 3.11+; FFmpeg; instagrapi/CAA provider; local session stores",
+      "files": [
+        "README.md",
+        "package.json",
+        "src/cli.js",
+        "src/instagram-discovery.js",
+        "src/instagram-upload.js",
+        "src/instagram-watermark.js",
+        "src/instagram-scheduler.js",
+        "python/auth_fallback.py",
+        "tests/"
+      ],
+      "limits": "README says public-web search is not an official Instagram trending index. Account sessions remain local and must never be committed.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
+    },
+    {
+      "name": "tempodesk",
+      "summary": "B2B Micro-SaaS MVP foundation for small distributors and wholesalers, covering customers, credit invoices, accounts receivable, partial payments, and collections.",
+      "stack": "TypeScript; React/Vite; Node.js API; PostgreSQL migration",
+      "files": [
+        "README.md",
+        "package.json",
+        "apps/api/src/server.ts",
+        "apps/api/src/routes/invoices.ts",
+        "apps/api/src/routes/collections.ts",
+        "apps/api/src/lib/money.ts",
+        "apps/api/migrations/001_initial.sql",
+        "apps/api/test/money.test.ts"
+      ],
+      "limits": "MVP scope; deployment, production authentication, payment reconciliation and real customer data handling require independent verification.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
+    },
+    {
+      "name": "aisyah-nexora-web-android",
+      "summary": "Project AISYAH / Nexora documentation snapshot describing a web platform, Flutter Android client, backend API, Firebase authentication and PostgreSQL context services.",
+      "stack": "README-declared Flutter; Node.js backend; Firebase; PostgreSQL/pgvector; visible tree primary language HTML",
+      "files": [
+        "README.md",
+        "index.html",
+        ".env.example",
+        ".gitignore"
+      ],
+      "limits": "The visible upstream tree contains only four files at this audit point. The broader Flutter/backend implementation described in README is not present in this repository snapshot and must not be assumed to be included.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
+    },
+    {
+      "name": "ocha-lidya-bot",
+      "summary": "Ocha Lidya WhatsApp Bot repository with a large Node.js ESM runtime, Baileys integration, owner controls, JSONL state, AI provider orchestration, NADI and ACIE components, plus operational documentation.",
+      "stack": "Node.js ESM; Baileys; JSONL; Python sidecar/NADI; ACIE governance",
+      "files": [
+        "README.md",
+        "package.json",
+        "src/",
+        "plugins/",
+        "docs/",
+        "config/",
+        "data/"
+      ],
+      "limits": "README marks v1.10.77 as the package release; later v1.10.78–1.10.81 notes are explicitly candidates, not released. Public tree contains operational-looking JSON/JSONL/backup paths that require a repository-side privacy review; no credential value is reproduced here.",
+      "readme_present": true,
+      "review_status": "readme-reviewed"
     }
   ],
   "coverage": {
@@ -1821,8 +1961,11 @@
     "empty": 5,
     "metadata": 1,
     "unavailable": 0,
-    "current_repositories": 100,
+    "current_repositories": 113,
     "historical_repository_records": 1,
-    "total_archive_records": 101
+    "total_archive_records": 101,
+    "total_dossiers": 109,
+    "new_dossiers_added": 8,
+    "source_basis": "Dossiers derive from exact public README snapshots and selected upstream tree paths. They are not full implementation, dependency, security, runtime or deployment audits."
   }
 }
