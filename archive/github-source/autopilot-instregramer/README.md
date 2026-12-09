@@ -1,0 +1,211 @@
+# AUTOPILOT INSTREGRAMER
+
+WhatsApp self-bot for publishing Instagram feed images and Reels. Version 0.4.1 uses Baileys 7.1.1 for WhatsApp and a local Python bridge with instagrapi password login.
+
+## Stack
+
+- Node.js 20+ — WhatsApp WebSocket and dynamic ESM plugins
+- Baileys 7.1.1 — WhatsApp linked-device connection
+- Python 3.11+ — Instagram client bridge
+- instagrapi 3.2+ — unofficial Instagram private/mobile API wrapper
+
+## Important compatibility and account-risk notice
+
+Baileys is an unofficial WhatsApp Web protocol library, not a WhatsApp-supported API. The WhatsApp Web protocol can change and cause authentication or connection failures.
+
+instagrapi is an unofficial, reverse-engineered Instagram client, not an API endorsed by Meta. Instagram can change its private endpoints at any time. Automated login or publishing may trigger a checkpoint, 2FA, rate limits, temporary restrictions, or account logout. Use only accounts you own. Do not use this project for spam, scraping, mass engagement, or bypassing platform security controls.
+
+Password login is performed locally on the machine running the bot. The Instagram password is read from .env, never embedded in source code, command-line arguments, WhatsApp messages, or Git commits. After a successful login, instagrapi stores a reusable session in data/private/instagram-session.json; protect that file like a password.
+
+## Environment-file policy
+
+- .env.example is the tracked template.
+- A real .env is local configuration and must remain untracked.
+- .gitignore ignores .env and .env.*, with an explicit exception for .env.example.
+- git pull does not replace an ignored, untracked .env file.
+- Never copy .env.example over an existing .env.
+
+## Requirements
+
+- Node.js 20+
+- Python 3.11+
+- pip
+- Your own WhatsApp account
+- Your own Instagram account
+
+## Installation
+
+```bash
+git clone https://github.com/razzaqinspires/autopilot-instregramer.git
+cd autopilot-instregramer
+npm install
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install --upgrade pip
+python -m pip install -r requirements.txt
+
+# Create local config only if one does not already exist.
+[ -f .env ] || cp .env.example .env
+nvim .env
+```
+
+Set these values in .env:
+
+```dotenv
+OWNER_NUMBER=your_whatsapp_number_in_international_digits
+PAIRING_NUMBER=the_whatsapp_account_to_link_in_international_digits
+WHATSAPP_AUTH_MODE=pairing
+IG_USERNAME=your_own_instagram_username
+IG_PASSWORD=your_instagram_password
+IG_VERIFICATION_CODE=
+IG_SESSION_FILE=./data/private/instagram-session.json
+PYTHON_BIN=python3
+```
+
+For an Indonesian number, use 62 plus the mobile number without the leading 0, spaces, or +. A number beginning 08... should be entered as 628.... OWNER_NUMBER and PAIRING_NUMBER must each resolve to 8–15 digits. If both accounts are the same (the normal self-bot setup), set both to the same number. An empty PAIRING_NUMBER falls back to OWNER_NUMBER.
+
+WHATSAPP_AUTH_MODE accepts:
+- pairing — prints an 8-character phone-number pairing code (default).
+- qr — prints a QR code in the terminal.
+
+Never paste your Instagram password or verification code into this repository, GitHub Issues, or this chat.
+
+## Start and pair WhatsApp
+
+```bash
+npm run check:all
+npm start
+```
+
+For pairing-code mode, use the code printed in the terminal:
+
+WhatsApp → Linked devices → Link a device → Link with phone number instead.
+
+For QR mode, open WhatsApp → Linked devices → Link a device and scan the QR code displayed in the terminal.
+
+The connection handler requests the pairing code after Baileys reports connection=connecting or provides a QR update. If the pairing-code request fails and a QR update is available, the bot prints the QR as a fallback. Baileys' connection guide documents these connection-update events as valid points to request a pairing code: https://github.com/WhiskeySockets/baileys.wiki-site/blob/main/docs/socket/connecting.md
+
+If the bot reports loggedOut (usually HTTP status 401), WhatsApp rejected the saved local auth state. The bot deliberately stops reconnecting with that rejected state and does not delete it automatically. Preserve the old session as a backup before creating a new one.
+
+Assuming SESSION_DIR=./session, run:
+
+```bash
+cd ~/autopilot-instregramer
+mkdir -p data/private/session-backups
+if [ -d session ]; then
+  mv session "data/private/session-backups/session-$(date +%Y%m%d-%H%M%S)"
+fi
+npm start
+```
+
+If you configured another SESSION_DIR, move that exact directory instead. A fresh local pairing attempt cannot resolve an upstream WhatsApp protocol failure, an account restriction, or a server-side rate limit.
+
+## How to send commands (important for self-bot mode)
+
+This project pairs the owner's own WhatsApp account as the bot. Send commands to the account's own Message yourself / Pesan ke diri sendiri chat, not to another contact.
+
+The message handler intentionally accepts an outgoing (fromMe) command only when its destination is the logged-in account's own PN/LID self-chat. Outgoing messages to other contacts are ignored. Incoming commands from a separately configured owner number are checked through Baileys' PN/LID mappings. Group chats are ignored.
+
+A message sent by you from your own phone to your own self-chat is marked fromMe=true on the linked device. The handler must allow this exact self-chat or the bot will ignore every command.
+
+## Owner-controlled self-access
+
+Self-access is enabled by default. On first startup, the bot creates the local JSON runtime configuration file at data/configuration.json:
+
+```json
+{
+  "schemaVersion": 1,
+  "selfAccessEnabled": true,
+  "updatedAt": "ISO-8601 timestamp"
+}
+```
+
+The owner controls this feature from the WhatsApp **Message yourself / Pesan ke diri sendiri** chat:
+
+- `.selfaccess status` — show current state and JSON storage path
+- `.selfaccess on` — allow the bot to process its own self-chat commands
+- `.selfaccess off` — block ordinary commands sent in the bot's own self-chat
+
+The `.selfaccess` control command remains available while the feature is disabled, so the owner can turn it back on without editing files or restarting the bot. Only the authenticated owner self-chat can change this setting. Commands from other chats are not granted self-access by this setting.
+
+The state is written atomically to JSON and survives restarts. The file is local-only, excluded from Git, and created with restrictive file permissions where supported. If the JSON is malformed or has an unsupported schema, startup fails with an error rather than silently overwriting the owner's configuration. Back up and repair the file manually if that occurs.
+
+## Sender identity: PN and LID
+
+Baileys may identify a sender with a Linked Identity JID ending in @lid, rather than a phone-number JID ending in @s.whatsapp.net. A LID is an opaque identifier; its digits must not be interpreted as a phone number.
+
+For incoming sender checks, the handler:
+1. Prefers participantAlt or remoteJidAlt when Baileys supplies an alternate phone-number JID.
+2. Otherwise asks Baileys' cached LID mapping for the phone-number JID.
+3. Also checks the cached owner phone-number → LID mapping.
+4. Keeps the original remoteJid for replies.
+
+A reverse LID → phone-number lookup is only possible when Baileys has learned and cached the mapping. If no mapping is available, the bot fails closed. Self-chat commands use the logged-in account's own JID/LID identity and do not treat a LID as a phone number.
+
+## Instagram login
+
+1. Put your own IG_USERNAME and IG_PASSWORD in the local .env.
+2. In the WhatsApp self-chat, send .igstatus or .iglogin.
+3. The Python bridge calls Client.login(username, password) and saves the local session.
+4. If Instagram requests a supported verification code, set IG_VERIFICATION_CODE locally in .env and retry. Clear the value after successful login.
+
+Some Instagram challenges must be completed in the official Instagram app. The bot does not bypass those checks. Do not repeatedly retry a failed login.
+
+## Commands
+
+Default prefixes: ., !, #, /.
+
+| Command | Usage | Description |
+|---|---|---|
+| help | .help | Show available commands |
+| ping | .ping | Check bot response |
+| selfaccess | .selfaccess status/on/off | Owner control for self-chat access |
+| igstatus | .igstatus | Validate Instagram login and session |
+| iglogin | .iglogin | Login with password or restore session |
+| igpost | Image attachment + .igpost caption | Publish one feed image |
+| igreel | MP4 attachment + .igreel caption | Publish one Reel |
+
+Send the image/video with its command in the caption, or reply to a media message with the command. The bot accepts owner commands only. Captions are limited to 2,200 characters.
+
+## Publishing pipeline
+
+1. Download WhatsApp media to a temporary local file.
+2. Invoke the Python bridge with JSON over stdin; credentials are inherited through environment variables and are not passed as process arguments.
+3. Load and validate the instagrapi session, or login using username/password.
+4. Upload directly from the local file using photo_upload() or clip_upload().
+5. Save refreshed session settings and delete the temporary media file.
+
+Pillow-readable images that are not JPEG are normalized to JPEG. Reels currently require MP4.
+
+## Security controls
+
+- Owner-only command execution, exact self-chat validation, and persisted owner-controlled self-access.
+- .env, .env.* (except .env.example), WhatsApp session folders, Python virtual environments, and Instagram session files are ignored by Git.
+- Instagram session directory is created with restrictive permissions where supported; session file mode is set to 0600.
+- Password is not passed in process arguments or logged intentionally.
+- Do not upload the Instagram session JSON or WhatsApp auth state to GitHub.
+- Use a dedicated host account with restricted filesystem access and disk encryption where available.
+
+## Checks
+
+```bash
+npm run check
+npm test
+npm run check:python
+# or all three:
+npm run check:all
+```
+
+## Known limitations
+
+- Baileys depends on an unofficial WhatsApp Web protocol and can be affected by upstream or account-side changes.
+- Pairing and QR authentication depend on WhatsApp's linked-device service and account security state.
+- Reverse LID → phone-number resolution is limited to mappings Baileys has previously cached.
+- instagrapi's private API behavior is not stable and can break when Instagram changes its app protocol.
+- Login challenge and 2FA behavior depends on the account-specific security flow.
+- No carousel, scheduling queue, multi-account support, or public dashboard in this release.
+- This is not an official WhatsApp or Meta integration.
+
+## License
+
+MIT. See LICENSE.
