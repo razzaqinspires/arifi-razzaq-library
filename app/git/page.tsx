@@ -43,7 +43,7 @@ export default async function GitAutonomyPage() {
     </section>
     <section className="git-section"><div className="git-section-head"><h2>Repository coverage</h2><p>Inventory terpisah antara repository publik dan privat. Source privat tidak pernah disalin ke Library publik.</p></div><div className="git-policy-grid">
       <article><strong>{count(report.public_repository_count)} public</strong><p>Metadata, README snapshots yang dipilih, root inventory dan audit path.</p></article>
-      <article><strong>{count(report.private_repository_count)} private</strong><p>Metadata dan issue index saja; tidak ada source atau README body yang diarsipkan.</p></article>
+      <article><strong>{count(report.private_repository_count)} private</strong><p>Metadata only. Private issue details, source and README bodies are excluded from the public index.</p></article>
       <article><strong>{count(report.historical_repository_count)} historical</strong><p>Catatan lama tetap dipertahankan ketika repository tidak lagi muncul dalam inventory aktif.</p></article>
     </div></section>
     <section className="git-section"><div className="git-section-head"><h2>New repositories discovered</h2><p>Delapan repositori yang belum ada di katalog sebelumnya telah ditambahkan bersama README snapshot dan dossier awal.</p></div><div className="git-repo-list">{newRepos.map((item)=><article className="git-repo-item" key={item.name}><strong>{item.name}</strong><p><Link href={item.url} target="_blank" rel="noreferrer">Open upstream repository ↗</Link></p></article>)}</div></section>
