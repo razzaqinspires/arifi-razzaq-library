@@ -3,13 +3,6 @@ name: Git Autonomy — repository governance
 on:
   schedule:
     - cron: "17 */6 * * *"
-  workflow_dispatch:
-    inputs:
-      sync_summary_issue:
-        description: Update the single Library governance issue
-        type: boolean
-        default: true
-
 permissions:
   contents: write
   issues: write
@@ -48,7 +41,7 @@ jobs:
           GIT_AUTONOMY_WRITE_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_OWNER: razzaqinspires
           GITHUB_REPOSITORY: ${{ github.repository }}
-          GIT_AUTONOMY_SYNC_ISSUE: ${{ inputs.sync_summary_issue || 'true' }}
+          GIT_AUTONOMY_SYNC_ISSUE: "true"
           GIT_AUTONOMY_CONCURRENCY: "5"
         run: node scripts/git-autonomy.mjs
 
@@ -60,6 +53,6 @@ jobs:
           fi
           git config user.name "arifi-razzaq-library[bot]"
           git config user.email "arifi-razzaq-library[bot]@users.noreply.github.com"
-          git add data/github/repositories.json data/github/repository-dossiers.json data/github/issues-index.json data/github/git-autonomy-report.json git/state/repository-state.json git/history/events.jsonl
+          git add SHA256SUMS.txt data/github/repositories.json data/github/repository-dossiers.json data/github/issues-index.json data/github/git-autonomy-report.json git/state/repository-state.json git/history/events.jsonl
           git commit -m "chore(git-autonomy): reconcile repository governance state"
           git push origin HEAD:main

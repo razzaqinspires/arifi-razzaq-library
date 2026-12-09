@@ -238,6 +238,23 @@ async function syncSummaryIssue(report) {
   return { status: "created", number: created.number };
 }
 
+
+async function updateShaManifest(relativePaths) {
+  const manifestPath = path.join(ROOT, "SHA256SUMS.txt");
+  const existing = await readFile(manifestPath, "utf8");
+  let lines = existing.split("\n").filter(Boolean);
+  for (const relative of relativePaths) {
+    const bytes = await readFile(path.join(ROOT, relative));
+    const digest = createHash("sha256").update(bytes).digest("hex");
+    lines = lines.filter((line) => line.slice(66) !== relative);
+    lines.push(digest + "  " + relative);
+  }
+  lines = [...new Map(lines.map((line) => [line.slice(66), line])).values()].sort((a, b) => a.slice(66).localeCompare(b.slice(66)));
+  const temporary = manifestPath + ".tmp";
+  await writeFile(temporary, lines.join("\n") + "\n", "utf8");
+  await rename(temporary, manifestPath);
+}
+
 async function main() {
   if (!TOKEN) throw new Error("GH_AUTONOMY_TOKEN is required.");
   const [manifest, dossier, oldState, oldHistory] = await Promise.all([
@@ -368,6 +385,7 @@ async function main() {
     const history = await readFile(historyPath, "utf8").catch((error) => error.code === "ENOENT" ? "" : Promise.reject(error));
     const updated = appendEvents(history, eventBatch);
     if (updated !== history) await writeFile(historyPath, updated, "utf8");
+    await updateShaManifest(["data/github/repositories.json", "data/github/repository-dossiers.json", "data/github/issues-index.json", "data/github/git-autonomy-report.json", "git/state/repository-state.json", "git/history/events.jsonl"]);
   }
   const issueSync = await syncSummaryIssue(report);
   console.log(JSON.stringify({ ...report, issue_sync: issueSync }, null, 2));
