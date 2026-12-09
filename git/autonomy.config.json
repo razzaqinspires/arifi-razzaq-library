@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "owner": "razzaqinspires",
+  "libraryRepository": "razzaqinspires/arifi-razzaq-library",
+  "discovery": {
+    "provider": "GitHub REST API",
+    "scope": "owned-repositories",
+    "pagination": {
+      "perPage": 100,
+      "maxPages": 50
+    },
+    "includePrivateMetadata": true,
+    "privateSourcePolicy": "metadata-only"
+  },
+  "schedule": {
+    "cron": "17 */6 * * *",
+    "timezone": "UTC"
+  },
+  "monitoring": {
+    "repositories": true,
+    "rootInventory": true,
+    "trackedPathAudit": true,
+    "openIssues": true,
+    "openPullRequests": true,
+    "history": true
+  },
+  "history": {
+    "format": "append-only-jsonl",
+    "path": "git/history/events.jsonl",
+    "deduplicateBy": "sha256(event-json)",
+    "retainForever": true
+  },
+  "issueGovernance": {
+    "mode": "summary-issue",
+    "repository": "razzaqinspires/arifi-razzaq-library",
+    "syncEnabled": true,
+    "autoClose": false,
+    "autoAssign": false,
+    "autoMerge": false
+  },
+  "childRepositoryPolicy": {
+    "sourceWrite": false,
+    "issueWrite": false,
+    "branchWrite": false,
+    "releaseWrite": false,
+    "autoPush": false,
+    "autoMerge": false
+  },
+  "safety": {
+    "pathFindingsAreIndicatorsNotProof": true,
+    "neverArchivePrivateSource": true,
+    "neverStoreSecretValues": true,
+    "neverPrintTokenValues": true,
+    "neverForcePush": true,
+    "neverRewriteHistory": true
+  }
+}

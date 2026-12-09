@@ -1,0 +1,65 @@
+name: Git Autonomy — repository governance
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+    inputs:
+      sync_summary_issue:
+        description: Update the single Library governance issue
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: arl-git-autonomy
+  cancel-in-progress: false
+
+jobs:
+  inventory-and-history:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - name: Checkout Library
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Verify cross-repository read token
+        env:
+          GH_AUTONOMY_TOKEN: ${{ secrets.GH_AUTONOMY_TOKEN }}
+        run: |
+          if [ -z "$GH_AUTONOMY_TOKEN" ]; then
+            echo "::error::GH_AUTONOMY_TOKEN is required. Configure a read-only fine-grained token with access to all owned repositories."
+            exit 1
+          fi
+
+      - name: Run Git Autonomy scan
+        env:
+          GH_AUTONOMY_TOKEN: ${{ secrets.GH_AUTONOMY_TOKEN }}
+          GIT_AUTONOMY_WRITE_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_OWNER: razzaqinspires
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GIT_AUTONOMY_SYNC_ISSUE: ${{ inputs.sync_summary_issue || 'true' }}
+          GIT_AUTONOMY_CONCURRENCY: "5"
+        run: node scripts/git-autonomy.mjs
+
+      - name: Commit inventory and history
+        run: |
+          if git diff --quiet; then
+            echo "No repository inventory or history changes."
+            exit 0
+          fi
+          git config user.name "arifi-razzaq-library[bot]"
+          git config user.email "arifi-razzaq-library[bot]@users.noreply.github.com"
+          git add data/github/repositories.json data/github/repository-dossiers.json data/github/issues-index.json data/github/git-autonomy-report.json git/state/repository-state.json git/history/events.jsonl
+          git commit -m "chore(git-autonomy): reconcile repository governance state"
+          git push origin HEAD:main
