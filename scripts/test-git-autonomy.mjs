@@ -30,7 +30,10 @@ test("issue baseline is observed without being misclassified as newly opened", (
 
 test("new and removed issues become distinct history events", () => {
   const before = { "4": { number: 4, title: "Existing", state: "open", updated_at: "2026-12-01", html_url: "https://example.test/4", is_pull_request: false } };
-  const result = buildIssueEvents(before, [{ number: 5, title: "New", state: "open", updated_at: "2026-12-03", html_url: "https://example.test/5" }], false, "owner/repo");
+  const result = buildIssueEvents(before, [
+    { number: 4, title: "Existing", state: "closed", updated_at: "2026-12-04", html_url: "https://example.test/4" },
+    { number: 5, title: "New", state: "open", updated_at: "2026-12-03", html_url: "https://example.test/5" }
+  ], false, "owner/repo");
   assert.deepEqual(result.events.map((x) => x.type).sort(), ["issue.closed", "issue.created"]);
 });
 
