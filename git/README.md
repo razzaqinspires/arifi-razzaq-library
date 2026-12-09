@@ -1,6 +1,6 @@
 # Git Autonomy & Repository Governance
 
-Git Autonomy is the Library's cross-repository observer and governance ledger. It discovers repositories owned by razzaqinspires, inventories public root files, indexes open Issues and Pull Requests, audits tracked path names for possible private runtime material, and appends a deduplicated JSONL event history.
+Git Autonomy is the Library's cross-repository observer and governance ledger. It discovers repositories owned by razzaqinspires, inventories public root files, indexes open Issues and Pull Requests for public repositories only, audits tracked path names for possible private runtime material, and appends a deduplicated JSONL event history.
 
 ## Capabilities
 
@@ -13,7 +13,7 @@ Git Autonomy is the Library's cross-repository observer and governance ledger. I
 
 ## Safety boundary
 
-This engine is deliberately read-only against every child repository. It does not commit code, change settings, create branches, close child issues, merge pull requests, publish releases, delete repositories, or rewrite Git history. It only writes this Library's inventory, evidence files, journal and one summary issue. Private repositories contribute metadata and issue counts only; their source and README bodies are never copied into this public Library.
+This engine is deliberately read-only against every child repository. It does not commit code, change settings, create branches, close child issues, merge pull requests, publish releases, delete repositories, or rewrite Git history. It only writes this Library's inventory, evidence files, journal and one summary issue. Private repositories contribute metadata only; their source, README bodies and issue details are never copied into this public Library.
 
 A suspicious path is a review indicator, not proof of a leaked credential. It records path names only and never copies the contents of a potentially sensitive file. Any confirmed credential exposure requires revocation and a separate history review.
 

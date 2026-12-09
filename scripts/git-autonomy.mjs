@@ -36,6 +36,7 @@ export function normalizeRepository(repo) {
 
 export function isSensitivePath(filePath) {
   const lower = String(filePath || "").replaceAll("\\", "/").toLowerCase();
+  if (lower === "git/history/events.jsonl") return false;
   if (/(^|\/)\.env\.example$/.test(lower) || /\.example\.(json|ya?ml|toml)$/.test(lower)) return false;
   return /(^|\/)\.env($|\.)/.test(lower)
     || /(^|\/)(secrets?|credentials?|private-vault|sessions?|session-store)(\/|$)/.test(lower)
@@ -169,6 +170,7 @@ async function readRoot(repo) {
 }
 
 async function readOpenIssues(repo) {
+  if (repo.private) return [];
   try { return await listPages("/repos/" + repo.full_name + "/issues?state=open&sort=updated&direction=desc"); }
   catch (error) { if (error.status === 404 || error.status === 410) return []; throw error; }
 }
@@ -355,6 +357,7 @@ async function main() {
     private_repository_count: repositories.filter((r) => r.private).length,
     historical_repository_count: allRecords.filter((r) => r.inventory_status !== "active").length,
     open_issue_count: openIssueCount, open_pull_request_count: openPullRequestCount,
+    private_issue_monitoring: "excluded from the public index to protect private repository issue metadata",
     new_repositories: newRepositories, findings,
     findings_by_severity: {
       high: findings.filter((x) => x.severity === "high").length,
@@ -363,7 +366,7 @@ async function main() {
     },
     tree_scans: treeResults.reduce((acc, item) => { acc[item.audit.status] = (acc[item.audit.status] || 0) + 1; return acc; }, {}),
     history_events_added: eventBatch.length,
-    automation_policy: "Child repositories are read-only. Library inventory and its single governance issue may be updated. No child issue is closed, no PR is merged, and no source is pushed to child repositories."
+    automation_policy: "Public child repositories are scanned read-only. Private repositories contribute metadata only; private issue details are not exported. Library inventory and its single governance issue may be updated. No child issue is closed, no PR is merged, and no source is pushed to child repositories."
   };
   const nextManifest = {
     ...manifest, generated_at: new Date().toISOString().slice(0, 10), owner: OWNER,

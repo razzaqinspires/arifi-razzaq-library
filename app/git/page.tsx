@@ -33,7 +33,7 @@ export default async function GitAutonomyPage() {
   const newRepos = report.new_repositories || [];
   const ranked = [...issueIndex.repositories || []].sort((a,b)=>(b.open_issues+b.open_pull_requests)-(a.open_issues+a.open_pull_requests)).slice(0,12);
   return <main className="git-page"><div className="shell git-shell">
-    <header className="git-hero"><span className="eyebrow">ARIFI RAZZAQ LIBRARY / GIT GOVERNANCE</span><h1>Git Autonomy.</h1><p>Control plane untuk mengamati seluruh repositori, merekonsiliasi metadata, memantau Issues dan Pull Requests, menilai jalur file berisiko, serta menyimpan histori perubahan secara append-only.</p><div className="git-hero-meta"><span>OWNER / RAZZAQINSPIRES</span><span>113 REPOSITORIES BASELINE</span><span>READ-ONLY CHILD REPOS</span></div></header>
+    <header className="git-hero"><span className="eyebrow">ARIFI RAZZAQ LIBRARY / GIT GOVERNANCE</span><h1>Git Autonomy.</h1><p>Control plane untuk mengamati seluruh repositori, merekonsiliasi metadata, memantau Issues dan Pull Requests publik, menilai jalur file berisiko, serta menyimpan histori perubahan secara append-only.</p><div className="git-hero-meta"><span>OWNER / RAZZAQINSPIRES</span><span>113 REPOSITORIES BASELINE</span><span>READ-ONLY CHILD REPOS</span></div></header>
     <p className="git-status-note"><strong>Status pemantauan:</strong> {report.status === "awaiting-first-scheduled-run" ? "Menunggu pemindaian otomatis pertama. Data di bawah merupakan baseline audit awal, bukan live status." : "Laporan terakhir berhasil dimuat."} Terakhir diperbarui: {date(report.generated_at)}.</p>
     <section className="git-stats">
       <article className="git-stat"><strong>{count(report.repository_count)}</strong><span>Repositories</span></article>

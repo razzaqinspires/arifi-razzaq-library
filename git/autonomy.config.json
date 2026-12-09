@@ -10,7 +10,8 @@
       "maxPages": 50
     },
     "includePrivateMetadata": true,
-    "privateSourcePolicy": "metadata-only"
+    "privateSourcePolicy": "metadata-only",
+    "privateIssuePolicy": "do-not-export-to-public-library"
   },
   "schedule": {
     "cron": "17 */6 * * *",
@@ -20,8 +21,8 @@
     "repositories": true,
     "rootInventory": true,
     "trackedPathAudit": true,
-    "openIssues": true,
-    "openPullRequests": true,
+    "openIssues": "public-repositories-only",
+    "openPullRequests": "public-repositories-only",
     "history": true
   },
   "history": {

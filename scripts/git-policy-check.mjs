@@ -7,6 +7,7 @@ const forbidden = [
   /(^|\/)data\/(operations|runtime|private|secrets|auth|journal|replica|archives)(\/|$)/i,
   /\.(pem|key|p12|pfx|sqlite|db|log|jsonl|bak)$/i
 ];
+const allowedSensitivePaths = new Set(["git/history/events.jsonl"]);
 const strongSecrets = [
   /-----BEGIN (?:RSA |OPENSSH |EC |DSA )?PRIVATE KEY-----/,
   /\b(?:gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,})\b/,
@@ -20,7 +21,7 @@ function git(args) {
 const paths = git(["diff", "--cached", "--name-only", "--diff-filter=ACMR"]).split("\n").filter(Boolean);
 const failures = [];
 for (const file of paths) {
-  if (forbidden.some((pattern) => pattern.test(file))) failures.push({ file, reason: "private/runtime path is blocked from staging" });
+  if (!allowedSensitivePaths.has(file) && forbidden.some((pattern) => pattern.test(file))) failures.push({ file, reason: "private/runtime path is blocked from staging" });
   let content = "";
   try { content = execFileSync("git", ["show", ":" + file], { encoding: "utf8", maxBuffer: 8 * 1024 * 1024, stdio: ["ignore", "pipe", "ignore"] }); }
   catch { continue; }

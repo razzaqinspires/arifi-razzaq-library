@@ -6,8 +6,8 @@
   "public_repository_count": 110,
   "private_repository_count": 3,
   "historical_repository_count": 0,
-  "open_issue_count": 4,
-  "open_pull_request_count": 12,
+  "open_issue_count": null,
+  "open_pull_request_count": null,
   "new_repositories": [
     {
       "name": "ocha-lidya-platform",
@@ -68,5 +68,6 @@
     "status": "manual-initial-path-review"
   },
   "history_events_added": 8,
-  "automation_policy": "Child repositories are read-only. Library inventory and its single governance issue may be updated. No child issue is closed, no PR is merged, and no source is pushed to child repositories."
+  "automation_policy": "Public child repositories are scanned read-only. Private repositories contribute metadata only; private issue details are not exported. No child issue is closed, no PR is merged, and no source is pushed to child repositories.",
+  "private_issue_monitoring": "excluded from the public index to protect private repository issue metadata"
 }

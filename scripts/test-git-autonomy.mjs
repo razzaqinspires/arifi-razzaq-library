@@ -15,6 +15,7 @@ test("detects risky tracked paths but exempts documented templates", () => {
   assert.equal(isSensitivePath("data/operations/whatsapp-traffic.jsonl"), true);
   assert.equal(isSensitivePath("data/runtime/session.json"), true);
   assert.equal(isSensitivePath("src/index.js"), false);
+  assert.equal(isSensitivePath("git/history/events.jsonl"), false);
 });
 
 test("separates open issues from pull requests", () => {
