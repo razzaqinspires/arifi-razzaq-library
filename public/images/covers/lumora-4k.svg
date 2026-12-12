@@ -1,1 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="2160" viewBox="0 0 3840 2160" role="img" aria-labelledby="title desc"><title id="title">LUMÓRA — 4K editorial cover</title><desc id="desc">Lavender · Aromatherapy Candle</desc><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#27352c"/><stop offset="1" stop-color="#111a1a"/></linearGradient><radialGradient id="halo"><stop stop-color="#c9a56d" stop-opacity=".28"/><stop offset="1" stop-color="#c9a56d" stop-opacity="0"/></radialGradient></defs><rect width="3840" height="2160" fill="url(#bg)"/><circle cx="1920" cy="1020" r="1400" fill="url(#halo)"/><path d="M140 150H3700M140 2010H3700" stroke="#c9a56d" stroke-opacity=".5" stroke-width="3"/><text x="170" y="112" fill="#d7d9d2" font-family="Arial,sans-serif" font-size="34" letter-spacing="13">ARIFI RAZZAQ LIBRARY / PROJECT DOSSIER</text><image href="/images/projects/lumora-sticker.svg" x="840" y="250" width="2160" height="1599" preserveAspectRatio="xMidYMid meet"/><text x="180" y="1940" fill="#f4f1e8" font-family="Georgia,serif" font-size="104">LUMÓRA</text><text x="184" y="2005" fill="#c9a56d" font-family="Arial,sans-serif" font-size="30" letter-spacing="8">LAVENDER · AROMATHERAPY CANDLE</text><text x="3650" y="1985" text-anchor="end" fill="#aeb9b1" font-family="Arial,sans-serif" font-size="28" letter-spacing="5">VECTOR CANVAS / 3840 × 2160</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="3840" height="2160" viewBox="0 0 3840 2160" role="img" aria-labelledby="title desc"><title id="title">LUMÓRA — 4K editorial cover</title><desc id="desc">Lavender · Aromatherapy Candle</desc><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#27352c"/><stop offset="1" stop-color="#111a1a"/></linearGradient><radialGradient id="halo"><stop stop-color="#c9a56d" stop-opacity=".28"/><stop offset="1" stop-color="#c9a56d" stop-opacity="0"/></radialGradient></defs><rect width="3840" height="2160" fill="url(#bg)"/><circle cx="1920" cy="1020" r="1400" fill="url(#halo)"/><path d="M140 150H3700M140 2010H3700" stroke="#c9a56d" stroke-opacity=".5" stroke-width="3"/><text x="170" y="112" fill="#d7d9d2" font-family="Arial,sans-serif" font-size="34" letter-spacing="13">ARIFI RAZZAQ LIBRARY / PROJECT DOSSIER</text><svg x="840" y="250" width="2160" height="1599" viewBox="0 0 1600 1185" preserveAspectRatio="xMidYMid meet">
+<title id="title">LUMÓRA Aromatherapy Candle — Lavender Sticker</title>
+<desc id="desc">Label ivory horizontal dengan bingkai hitam ganda, monogram RV, wordmark LUMÓRA, ilustrasi lavender, dan detail soy wax 85 gram serta jar 100 mililiter.</desc>
+<defs>
+<linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffaf1"/><stop offset=".52" stop-color="#f4ecdf"/><stop offset="1" stop-color="#fbf5eb"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#9b7b44"/><stop offset=".5" stop-color="#c6a66b"/><stop offset="1" stop-color="#8e703e"/></linearGradient>
+<linearGradient id="lav" x2="0" y2="1"><stop stop-color="#9b79ad"/><stop offset="1" stop-color="#5e426e"/></linearGradient>
+</defs>
+<rect width="1600" height="1185" fill="#eee6d9"/>
+<rect x="30" y="30" width="1540" height="1125" rx="28" fill="url(#paper)" stroke="#171614" stroke-width="8"/>
+<rect x="48" y="48" width="1504" height="1089" rx="21" fill="none" stroke="#171614" stroke-width="2.8"/>
+<g fill="#171614" text-anchor="middle">
+<text x="800" y="157" font-family="Georgia,serif" font-size="96" letter-spacing="-12">R<tspan fill="url(#gold)">V</tspan></text>
+<text x="800" y="201" font-family="Arial,sans-serif" font-size="22" letter-spacing="9">RAZZAQ VENTURES</text>
+<text x="800" y="390" font-family="Georgia,'Times New Roman',serif" font-size="150" letter-spacing="13">LUMÓRA</text>
+<text x="800" y="453" font-family="Arial,sans-serif" font-size="30" letter-spacing="10">AROMATHERAPY CANDLE</text>
+</g>
+<path d="M610 222 H740 M860 222 H990 M490 474 H1110" stroke="url(#gold)" stroke-width="2"/>
+<g transform="translate(800 620)" fill="none" stroke="url(#lav)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M0 58 C-8 2 -35 -48 -82 -105" stroke-width="5"/>
+<path d="M-14 28 C-90 6 -133 16 -166 57 C-104 78 -54 65 -14 28Z M-36 -12 C-106 -49 -157 -42 -190 -10 C-134 25 -78 25 -36 -12Z M-59 -50 C-115 -103 -164 -105 -201 -76 C-158 -18 -104 -15 -59 -50Z M-68 -68 C-64 -124 -30 -164 16 -179 C26 -120 -8 -83 -68 -68Z M-52 -47 C-25 -98 15 -120 55 -110 C42 -58 3 -36 -52 -47Z M-31 -15 C14 -63 58 -71 92 -49 C65 -5 19 8 -31 -15Z M-14 20 C36 -15 82 -14 108 16 C72 51 28 50 -14 20Z" stroke-width="3.4"/>
+<g fill="url(#lav)" stroke="none"><ellipse cx="-82" cy="-105" rx="12" ry="24" transform="rotate(-36 -82 -105)"/><ellipse cx="-106" cy="-137" rx="10" ry="22" transform="rotate(-30 -106 -137)"/><ellipse cx="-127" cy="-166" rx="9" ry="19" transform="rotate(-23 -127 -166)"/><ellipse cx="-49" cy="-78" rx="11" ry="22" transform="rotate(28 -49 -78)"/><ellipse cx="-28" cy="-111" rx="10" ry="20" transform="rotate(24 -28 -111)"/><ellipse cx="-7" cy="-143" rx="9" ry="18" transform="rotate(20 -7 -143)"/><ellipse cx="18" cy="-179" rx="8" ry="17" transform="rotate(16 18 -179)"/></g>
+</g>
+<g fill="#171614" text-anchor="middle"><text x="1015" y="594" font-family="Georgia,serif" font-size="64" letter-spacing="18">LAVENDER</text><path d="M900 623 H1320" stroke="url(#gold)" stroke-width="2"/><text x="1110" y="677" font-family="Arial,sans-serif" font-size="25" letter-spacing="5">RELAX • CALM • BALANCE</text></g>
+<rect x="230" y="770" width="1140" height="222" rx="20" fill="#fbf7ef" stroke="#171614" stroke-width="3.2"/>
+<path d="M610 770 V992 M990 770 V992" stroke="#171614" stroke-width="2"/>
+<g text-anchor="middle" fill="#171614">
+<g transform="translate(420 860)" stroke="#6d557c" stroke-width="4" fill="none" stroke-linecap="round"><path d="M0 47 C-6 9 -25 -17 -60 -49 M-10 28 C-58 9 -91 22 -112 49 C-72 66 -37 58 -10 28Z M-29 -2 C-62 -36 -99 -36 -122 -12 C-93 25 -58 22 -29 -2Z M-44 -24 C-40 -64 -17 -87 14 -97 C20 -57 -4 -32 -44 -24Z"/></g>
+<text x="420" y="929" font-family="Arial,sans-serif" font-size="28" font-weight="700" letter-spacing="3">SOY WAX</text><text x="420" y="965" font-family="Arial,sans-serif" font-size="20" letter-spacing="2">CLEAN BURN</text>
+<text x="800" y="900" font-family="Georgia,serif" font-size="76">85 g</text><text x="800" y="957" font-family="Arial,sans-serif" font-size="21" letter-spacing="4">NET WEIGHT</text>
+<text x="1180" y="900" font-family="Georgia,serif" font-size="76">100 ml</text><text x="1180" y="957" font-family="Arial,sans-serif" font-size="21" letter-spacing="4">JAR VOLUME</text>
+</g>
+<path d="M590 1040 H720 M880 1040 H1010" stroke="url(#gold)" stroke-width="2"/>
+<text x="800" y="1070" text-anchor="middle" fill="#171614" font-family="Arial,sans-serif" font-size="19" letter-spacing="8">BY RAZZAQ VENTURES</text>
+</svg><text x="180" y="1940" fill="#f4f1e8" font-family="Georgia,serif" font-size="104">LUMÓRA</text><text x="184" y="2005" fill="#c9a56d" font-family="Arial,sans-serif" font-size="30" letter-spacing="8">LAVENDER · AROMATHERAPY CANDLE</text><text x="3650" y="1985" text-anchor="end" fill="#aeb9b1" font-family="Arial,sans-serif" font-size="28" letter-spacing="5">VECTOR CANVAS / 3840 × 2160</text></svg>
