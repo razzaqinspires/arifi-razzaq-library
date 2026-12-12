@@ -20,8 +20,8 @@ export default function HomePage() {
         <div className="shell home-account-inner">
           <div className="home-account-copy">
             <span className="home-status-dot" />
-            <span>MEMBER WORKSPACE</span>
-            <p>Simpan aktivitas dan kelola identitas anggota dalam satu akun.</p>
+            <span>AREA ANGGOTA</span>
+            <p>Masuk atau daftar untuk mengakses fitur anggota dan ruang komunitas.</p>
           </div>
           <div className="home-account-actions">
             <Link href="/register" className="home-account-primary">Buat akun <Arrow /></Link>
