@@ -77,7 +77,7 @@ export function RegisterForm({ registrationEnabled = false }: { registrationEnab
 
     setBusy(true);
     try {
-      const response = await fetch("/api/nexora/auth/register",
+      const response = await fetch("/api/nexora/auth/register", {
         method: "POST",
         headers: { "content-type": "application/json" },
         cache: "no-store",
@@ -113,6 +113,7 @@ export function RegisterForm({ registrationEnabled = false }: { registrationEnab
           <span>02</span><div><strong>Keamanan</strong><small>Akses akun</small></div>
         </div>
       </div>
+      {!registrationEnabled && <p className="account-readiness-note" role="status">Formulir sudah tersedia. Pengiriman akun belum aktif karena layanan autentikasi dan OTP WhatsApp belum terhubung. Data yang Anda isi tidak dikirim atau disimpan.</p>}
 
       {step === 1 ? (
         <section className="register-step-panel" aria-labelledby="register-profile-heading">
@@ -133,7 +134,6 @@ export function RegisterForm({ registrationEnabled = false }: { registrationEnab
           <div className="register-step-heading"><div><span className="eyebrow">LANGKAH 2 · KEAMANAN</span><h3>Amankan akun Anda.</h3><p>Buat username unik dan password yang sulit ditebak.</p></div><span className="register-step-index">02 / 02</span></div>
 
           <div className="register-review-chip">
-            {avatar && <Image src={avatar} alt="" width={38} height={38} unoptimized/>}
             <div><strong>{form.fullName}</strong><small>+{form.whatsapp.replace(/^\+/, "")}</small></div>
             <button type="button" onClick={() => setStep(1)}>Ubah profil</button>
           </div>
@@ -147,7 +147,6 @@ export function RegisterForm({ registrationEnabled = false }: { registrationEnab
           <label>Konfirmasi password<div className="password-field"><input required minLength={12} maxLength={128} type={showConfirm ? "text" : "password"} autoComplete="new-password" placeholder="Ulangi password" value={form.confirm} onChange={(event) => update("confirm", event.target.value)}/><button type="button" onClick={() => setShowConfirm((value) => !value)} aria-pressed={showConfirm}>{showConfirm ? "Sembunyikan" : "Tampilkan"}</button></div><small className={form.confirm && !passwordMatch ? "account-field-hint is-error" : "account-field-hint"}>{form.confirm ? (passwordMatch ? "Konfirmasi password cocok." : "Password belum sama.") : "Masukkan kembali password yang sama."}</small></label>
 
           <p className="account-privacy-note">Informasi profil digunakan untuk identitas anggota. Nomor HP / WhatsApp perlu diverifikasi melalui kode OTP sebelum akun dapat digunakan.</p>
-          {!registrationEnabled && <p className="account-readiness-note" role="status">Formulir sudah tersedia. Pengiriman akun sementara belum aktif karena layanan autentikasi dan OTP WhatsApp belum terhubung. Data yang Anda isi di halaman ini tidak dikirim atau disimpan.</p>}
           {error && <p className="account-error" role="alert">{error}</p>}
           <div className="register-final-actions"><button className="button-secondary" type="button" disabled={busy} onClick={() => { setError(""); setStep(1); }}>Kembali</button><button className="button-primary account-submit" type="submit" disabled={busy || !usernameValid || !passwordComplete || !passwordMatch}>{busy ? <><i className="account-button-spinner"/> Membuat akun…</> : registrationEnabled ? <>Buat akun anggota <span>↗</span></> : <>Periksa kesiapan pendaftaran <span>↗</span></>}</button></div>
           <p className="register-step-footnote">Langkah 2 dari 2 · Pastikan username dan password sudah benar.</p>
