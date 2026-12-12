@@ -1,0 +1,315 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-12",
+  "source": "Curated project register reconciled against the current Library catalogue and available GitHub dossiers.",
+  "projects": [
+    {
+      "id": "whiskay-bot",
+      "name": "WHISKAY-BOT",
+      "category": "Bot & Automation",
+      "status": "Active development",
+      "summary": "WhatsApp automation dengan runtime plugin modular.",
+      "detail": "Node.js, Baileys, ES Modules, command discovery, Smart Energy System, dan integrasi modular.",
+      "stack": [
+        "Node.js",
+        "Baileys",
+        "ES Modules"
+      ],
+      "repository": "whiskay-bot",
+      "image": "/images/projects/whiskay-bot.svg",
+      "cover": null,
+      "assetIds": [
+        "whiskay-bot-art"
+      ],
+      "evidence": "Repository publik; dossier README telah ditinjau."
+    },
+    {
+      "id": "aisyah",
+      "name": "AISYAH × NEXORA",
+      "category": "AI & Robotics",
+      "status": "In development",
+      "summary": "Asisten Android dengan persona Aisyah dan sistem AI Nexora.",
+      "detail": "Google Authentication, persistent memory, memory governance, context engine, backend Node.js/PostgreSQL, serta roadmap humanoid HHP-01.",
+      "stack": [
+        "Flutter",
+        "Node.js",
+        "PostgreSQL",
+        "pgvector",
+        "Firebase"
+      ],
+      "repository": "aisyah-nexora-android",
+      "image": "/images/projects/aisyah-nexora.svg",
+      "cover": "/images/covers/aisyah-nexora-4k.svg",
+      "assetIds": [
+        "aisyah-nexora-art",
+        "aisyah-nexora-cover-4k"
+      ],
+      "evidence": "Dossier berasal dari README dan file terpilih; status hardware tetap prototype/roadmap."
+    },
+    {
+      "id": "whiskay-rpg",
+      "name": "WHISKAY RPG",
+      "category": "Game Development",
+      "status": "Prototype development",
+      "summary": "RPG open-world isekai dengan companion dan eksplorasi.",
+      "detail": "Next.js dan React Three Fiber dengan dunia Aetheria, Dungeonia, inventory, guild, auction, animasi karakter, LOD, dan interaksi dunia.",
+      "stack": [
+        "Next.js",
+        "React Three Fiber",
+        "Three.js",
+        "Supabase"
+      ],
+      "repository": "whiskay-rpg-companion",
+      "image": "/images/projects/whiskay-rpg.svg",
+      "cover": "/images/covers/whiskay-rpg-4k.svg",
+      "assetIds": [
+        "whiskay-rpg-art",
+        "whiskay-rpg-cover-4k"
+      ],
+      "evidence": "Dossier README dan manifest terpilih; runtime game belum diverifikasi pada rilis ini."
+    },
+    {
+      "id": "lumora",
+      "name": "LUMÓRA",
+      "category": "Product & Brand",
+      "status": "Product brand",
+      "summary": "Aromatherapy candle berbahan soy wax dengan aroma Lavender.",
+      "detail": "Produk lifestyle Razzaq Ventures dengan label ivory horizontal, bingkai hitam ganda, lavender botanical, soy wax 85 g, dan jar 100 ml.",
+      "stack": [
+        "Product design",
+        "Aromatherapy",
+        "Soy wax"
+      ],
+      "external": "https://shopee.co.id/Kado-Unik-Berkesan-%E2%80%93-LUMORA-Aromatherapy-Candle-Lilin-Soy-Wax-Handmade-85g-i.1003147266?extraParams=%7B%22display_model_id%22%3A356355495087%2C%22model_selection_logic%22%3A3%7D",
+      "image": "/images/projects/lumora-sticker.svg",
+      "cover": "/images/covers/lumora-4k.svg",
+      "assetIds": [
+        "lumora-label-master",
+        "lumora-cover-4k"
+      ],
+      "evidence": "Label master yang disetujui dipertahankan; cover adalah komposisi editorial terpisah."
+    },
+    {
+      "id": "heru",
+      "name": "HERU BALI TOUR",
+      "category": "Web & SaaS",
+      "status": "Published website",
+      "summary": "Website layanan tour dan transportasi Bali.",
+      "detail": "Katalog armada, layanan, FAQ, dan booking WhatsApp.",
+      "stack": [
+        "Next.js",
+        "Responsive UI",
+        "WhatsApp"
+      ],
+      "repository": "heru-bali-tour-website",
+      "image": "/images/projects/heru-bali-tour.jpg",
+      "cover": null,
+      "assetIds": [],
+      "evidence": "Repository dan situs publik; validasi operasional pemesanan terpisah."
+    },
+    {
+      "id": "nexora-bot",
+      "name": "NEXORA WHATSAPP BOT",
+      "category": "Bot & Automation",
+      "status": "Active development",
+      "summary": "Automation WhatsApp dengan AI multi-provider dan RPG interaktif.",
+      "detail": "Native flow, visual RPG, JSONL persistence, cache, owner controls, dan fallback provider.",
+      "stack": [
+        "Node.js",
+        "Baileys",
+        "JSONL"
+      ],
+      "repository": "nexora-whatsapp-bot",
+      "image": null,
+      "cover": null,
+      "assetIds": [],
+      "evidence": "Status berdasarkan katalog proyek; detail runtime perlu audit repository terbaru."
+    },
+    {
+      "id": "nexora-cloud",
+      "name": "NEXORA CLOUD",
+      "category": "Infrastructure",
+      "status": "Controlled prototype",
+      "summary": "Control plane dan layanan cloud untuk ekosistem proyek.",
+      "detail": "Deployment terkontrol, PostgreSQL, backup, telemetry, dan pemisahan layanan.",
+      "stack": [
+        "Node.js",
+        "Docker",
+        "PostgreSQL"
+      ],
+      "image": null,
+      "cover": null,
+      "assetIds": [],
+      "evidence": "Informasi ringkas; source internal tidak dipublikasikan melalui dossier publik."
+    },
+    {
+      "id": "axiom",
+      "name": "AXIOM-LM",
+      "category": "AI Research",
+      "status": "Research prototype",
+      "summary": "Decoder-only Transformer yang dilatih dari inisialisasi lokal.",
+      "detail": "Byte tokenizer UTF-8, causal self-attention, next-token training, dan checkpoint lokal.",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "Transformer"
+      ],
+      "repository": "axiom-lm",
+      "image": null,
+      "cover": null,
+      "assetIds": [],
+      "evidence": "Research prototype; hasil training dan evaluasi model perlu dibaca dari repository."
+    },
+    {
+      "id": "vyro",
+      "name": "VYRO MEDIA SUITE",
+      "category": "Creative Technology",
+      "status": "Multi-repository development",
+      "summary": "Pipeline modular dari brief sampai media render.",
+      "detail": "Content Engine, Voice Studio, Script Intake, Video Render Engine, Publisher, Scheduler, dan Library Site.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Node.js"
+      ],
+      "repository": "vyro-media-library-site",
+      "image": null,
+      "cover": "/images/covers/vyro-media-4k.svg",
+      "assetIds": [
+        "vyro-media-cover-4k"
+      ],
+      "evidence": "Cover editorial Library; modul suite tetap dipisahkan menurut repository."
+    },
+    {
+      "id": "vyro-engine",
+      "name": "VYRO AI CONTENT ENGINE",
+      "category": "Creative Technology",
+      "status": "Release 1.3.0",
+      "summary": "Brief tervalidasi menjadi paket konten produksi.",
+      "detail": "Hook, narration, scene plan, caption, CTA, hashtag, dan visual prompt dengan human review.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "Content pipeline"
+      ],
+      "repository": "vyro-ai-content-engine",
+      "image": null,
+      "cover": null,
+      "assetIds": [],
+      "evidence": "Release tag berdasarkan catatan proyek; verifikasi build terpisah."
+    },
+    {
+      "id": "vyro-voice",
+      "name": "VYRO AI VOICE STUDIO",
+      "category": "Creative Technology",
+      "status": "Release 1.2.0",
+      "summary": "Sintesis narasi Indonesia ke WAV dengan profil suara terotorisasi.",
+      "detail": "Validasi reference audio, chunking, provenance hashes, dan transcription QA opsional.",
+      "stack": [
+        "Python",
+        "FastAPI",
+        "VoxCPM2"
+      ],
+      "repository": "vyro-ai-voice-studio",
+      "image": null,
+      "cover": null,
+      "assetIds": [],
+      "evidence": "Release tag berdasarkan catatan proyek; sample audio dan model memerlukan QA."
+    },
+    {
+      "id": "vyro-site",
+      "name": "VYRO MEDIA LIBRARY SITE",
+      "category": "Web & SaaS",
+      "status": "Release 3.0.0",
+      "summary": "Template-first media library dan browser Studio Demo.",
+      "detail": "Photo editor, experimental WebM editor, image dan voice, serta approval sebelum render MP4.",
+      "stack": [
+        "Vite",
+        "Node.js",
+        "Vercel"
+      ],
+      "repository": "vyro-media-library-site",
+      "image": null,
+      "cover": null,
+      "assetIds": [],
+      "evidence": "Studio demo dan pipeline terpisah; publisher/scheduler tidak otomatis terhubung."
+    },
+    {
+      "id": "voice-studio",
+      "name": "INDONESIAN VOICE STUDIO",
+      "category": "AI Research",
+      "status": "Deployment reported READY",
+      "summary": "Text-to-speech narasi dengan voice dan gaya bicara.",
+      "detail": "Backend TTS server-side, chunking, dan WAV; end-to-end tetap perlu verifikasi terpisah.",
+      "stack": [
+        "Node.js",
+        "Express",
+        "Gemini TTS"
+      ],
+      "repository": "indonesian-voice-studio",
+      "image": null,
+      "cover": null,
+      "assetIds": [],
+      "evidence": "Status deployment terdokumentasi; end-to-end belum diverifikasi pada rilis ini."
+    },
+    {
+      "id": "xarvionex",
+      "name": "XARVIONEX",
+      "category": "Product & Brand",
+      "status": "Brand ecosystem",
+      "summary": "Brand layanan teknologi dan pengembangan website.",
+      "detail": "Ekosistem brand digital dan layanan pengembangan website yang terpisah dari brand induk Razzaq Ventures.",
+      "stack": [
+        "Web development",
+        "Digital services"
+      ],
+      "repository": "xarvionex",
+      "image": null,
+      "cover": null,
+      "assetIds": [],
+      "evidence": "Brand terpisah; jangan gabungkan dengan identitas Razzaq Ventures."
+    },
+    {
+      "id": "library",
+      "name": "ARIFI RAZZAQ LIBRARY",
+      "category": "Infrastructure",
+      "status": "Active development",
+      "summary": "Pusat proyek, produk, dokumentasi, riset, dan rekam jejak pengembangan.",
+      "detail": "Next.js App Router, Project Intelligence, repository dossier, source provenance, Unified Asset Registry, dan Git Autonomy.",
+      "stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "PostgreSQL"
+      ],
+      "repository": "arifi-razzaq-library",
+      "image": null,
+      "cover": null,
+      "assetIds": [
+        "arifi-library-monogram",
+        "arifi-library-social-card"
+      ],
+      "evidence": "Repository utama Library; seluruh detail source berasal dari GitHub dan snapshot bertanda provenance."
+    },
+    {
+      "id": "razzaq-ventures",
+      "name": "RAZZAQ VENTURES",
+      "category": "Brand Architecture",
+      "status": "Parent brand",
+      "summary": "Brand induk untuk portofolio produk, teknologi, dan usaha digital.",
+      "detail": "Arsitektur brand induk dengan sub-brand Lumóra dan XARVIONEX; VYRO MEDIA tetap menjadi brand independen.",
+      "stack": [
+        "Brand architecture",
+        "Digital ventures",
+        "Product portfolio"
+      ],
+      "repository": "razzaq-ventures-platform",
+      "image": null,
+      "cover": "/images/covers/razzaq-ventures-4k.svg",
+      "assetIds": [
+        "razzaq-ventures-cover-4k"
+      ],
+      "evidence": "Cover ini adalah artwork editorial Library, bukan pengganti master logo RV."
+    }
+  ]
+}

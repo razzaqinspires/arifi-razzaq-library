@@ -19,6 +19,7 @@ const navItems = [
 const quickLinks = [
   { href: "/hub", label: "Digital Hub", description: "Pusat navigasi proyek, engineering, dokumentasi, layanan, dan komunitas" },
   { href: "/git", label: "Git Autonomy", description: "Pemantauan repositori, Issues, Pull Requests, histori Git dan tata kelola" },
+  { href: "/assets", label: "Asset Registry", description: "Artwork, cover vector 4K, brand marks, dan provenance aset" },
   { href: "/search", label: "Pencarian terpadu", description: "Cari repository, jurnal, komunitas, dan rilis publik" },
   ...navItems,
   { href: "/roadmap", label: "Roadmap", description: "Arah pengembangan dan status kemampuan platform" },

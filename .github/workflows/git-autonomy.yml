@@ -5,8 +5,7 @@ on:
     - cron: "17 */6 * * *"
   workflow_dispatch:
 permissions:
-  contents: write
-  issues: write
+  contents: read
 
 concurrency:
   group: arl-git-autonomy
@@ -14,6 +13,9 @@ concurrency:
 
 jobs:
   inventory-and-history:
+    permissions:
+      contents: write
+      issues: write
     runs-on: ubuntu-latest
     timeout-minutes: 35
     steps:
@@ -54,6 +56,6 @@ jobs:
           fi
           git config user.name "arifi-razzaq-library[bot]"
           git config user.email "arifi-razzaq-library[bot]@users.noreply.github.com"
-          git add SHA256SUMS.txt data/github/repositories.json data/github/repository-dossiers.json data/github/issues-index.json data/github/git-autonomy-report.json git/state/repository-state.json git/history/events.jsonl
+          git add -A README.md package.json package-lock.json AGENTS.md docs/governance/AGENTS.md docs/GIT_AUTONOMY_OPERATIONS.md docs/QA_AND_CHANGELOG.md scripts/git-autonomy.mjs .github/workflows/git-autonomy.yml archive/manifests/SHA256SUMS.txt data/github/repositories.json data/github/repository-dossiers.json data/github/issues-index.json data/github/git-autonomy-report.json git/state/repository-state.json git/history/events.jsonl
           git commit -m "chore(git-autonomy): reconcile repository governance state"
           git push origin HEAD:main

@@ -110,7 +110,7 @@ export default async function NextArchivePage({ searchParams }: { searchParams: 
         <div className="shell intelligence-shell">
           <div className="intelligence-page-top">
             <div><span className="eyebrow">ENGINEERING ARCHIVE · /NEXT</span><p>Project intelligence workspace</p></div>
-            <Link href="/library" className="button-secondary">Katalog repository ↗</Link>
+            <div className="intelligence-header-actions"><Link href="/library" className="button-secondary">Katalog repository ↗</Link><Link href="/assets" className="button-secondary">Unified Asset Registry ↗</Link></div>
           </div>
           <ProjectIntelligenceDashboard data={projectIntelligence} repositories={dashboardRepositories} />
         </div>

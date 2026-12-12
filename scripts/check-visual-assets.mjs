@@ -6,6 +6,11 @@ const assets = {
   whiskay: "public/images/projects/whiskay-rpg.svg",
   bot: "public/images/projects/whiskay-bot.svg",
   aisyah: "public/images/projects/aisyah-nexora.svg",
+  lumora4k: "public/images/covers/lumora-4k.svg",
+  whiskay4k: "public/images/covers/whiskay-rpg-4k.svg",
+  aisyah4k: "public/images/covers/aisyah-nexora-4k.svg",
+  vyro4k: "public/images/covers/vyro-media-4k.svg",
+  ventures4k: "public/images/covers/razzaq-ventures-4k.svg",
 };
 
 const sourceChecks = [
@@ -18,7 +23,8 @@ const sourceChecks = [
 for (const [name, path] of Object.entries(assets)) {
   const svg = await readFile(path, "utf8");
   assert.match(svg, /<svg\s+xmlns=/, name + " SVG root is missing");
-  assert.match(svg, /viewBox="0 0 1600 1185"/, name + " viewBox is unexpected");
+  if (name.endsWith("4k")) { assert.match(svg, /width="3840" height="2160" viewBox="0 0 3840 2160"/, name + " must use 3840x2160 vector canvas"); }
+  else assert.match(svg, /viewBox="0 0 1600 1185"/, name + " viewBox is unexpected");
   assert.doesNotMatch(svg, /<(script|foreignObject)\b|(?:href|xlink:href)\s*=\s*["']https?:\/\//i, name + " contains executable or remote content");
 }
 
@@ -35,4 +41,4 @@ for (const [file, ...paths] of sourceChecks) {
   }
 }
 
-console.log("Visual asset checks passed: 4 SVG assets, sticker copy, and 4 UI references.");
+console.log("Visual asset checks passed: 4 original SVGs, 5 4K vector covers, sticker copy, and UI references.");

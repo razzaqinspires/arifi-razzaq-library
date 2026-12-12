@@ -14,6 +14,7 @@ type Report = {
   status?: string; generated_at?: string; repository_count?: number; public_repository_count?: number;
   private_repository_count?: number; historical_repository_count?: number; open_issue_count?: number | null;
   open_pull_request_count?: number | null; new_repositories?: Array<{name:string;url:string}>;
+  schema_version?: number; intelligence_version?: string; branch_release_scans?: Record<string,number>; latest_release_coverage?: number;
   findings?: Finding[]; findings_by_severity?: Record<string,number>; automation_policy?: string;
 };
 async function readJson<T>(file: string, fallback: T): Promise<T> {
@@ -34,17 +35,20 @@ export default async function GitAutonomyPage() {
   const ranked = [...issueIndex.repositories || []].sort((a,b)=>(b.open_issues+b.open_pull_requests)-(a.open_issues+a.open_pull_requests)).slice(0,12);
   return <main className="git-page"><div className="shell git-shell">
     <header className="git-hero"><span className="eyebrow">ARIFI RAZZAQ LIBRARY / GIT GOVERNANCE</span><h1>Git Autonomy.</h1><p>Control plane untuk mengamati seluruh repositori, merekonsiliasi metadata, memantau Issues dan Pull Requests publik, menilai jalur file berisiko, serta menyimpan histori perubahan secara append-only.</p><div className="git-hero-meta"><span>OWNER / RAZZAQINSPIRES</span><span>113 REPOSITORIES BASELINE</span><span>READ-ONLY CHILD REPOS</span></div></header>
-    <p className="git-status-note"><strong>Status pemantauan:</strong> {report.status === "awaiting-first-scheduled-run" ? "Menunggu pemindaian otomatis pertama. Data di bawah merupakan baseline audit awal, bukan live status." : "Laporan terakhir berhasil dimuat."} Terakhir diperbarui: {date(report.generated_at)}.</p>
+    <p className="git-status-note"><strong>Status pemantauan:</strong> {report.status === "awaiting-first-scheduled-run" ? "Menunggu pemindaian otomatis pertama. Data di bawah merupakan baseline audit 9 Desember, bukan live status. Branch dan latest release akan terisi setelah scan v2 selesai." : "Laporan terakhir berhasil dimuat."} Terakhir diperbarui: {date(report.generated_at)}.</p>
     <section className="git-stats">
       <article className="git-stat"><strong>{count(report.repository_count)}</strong><span>Repositories</span></article>
       <article className="git-stat"><strong>{count(report.open_issue_count)}</strong><span>Open Issues</span></article>
       <article className="git-stat"><strong>{count(report.open_pull_request_count)}</strong><span>Open Pull Requests</span></article>
       <article className="git-stat"><strong>{count(findings.length)}</strong><span>Governance Findings</span></article>
+      <article className="git-stat"><strong>{count(report.branch_release_scans?.scanned)}</strong><span>Branch / Release Scans</span></article>
+      <article className="git-stat"><strong>{count(report.latest_release_coverage)}</strong><span>Latest Releases Found</span></article>
     </section>
     <section className="git-section"><div className="git-section-head"><h2>Repository coverage</h2><p>Inventory terpisah antara repository publik dan privat. Source privat tidak pernah disalin ke Library publik.</p></div><div className="git-policy-grid">
       <article><strong>{count(report.public_repository_count)} public</strong><p>Metadata, README snapshots yang dipilih, root inventory dan audit path.</p></article>
       <article><strong>{count(report.private_repository_count)} private</strong><p>Metadata only. Private issue details, source and README bodies are excluded from the public index.</p></article>
       <article><strong>{count(report.historical_repository_count)} historical</strong><p>Catatan lama tetap dipertahankan ketika repository tidak lagi muncul dalam inventory aktif.</p></article>
+      <article><strong>Intelligence v{report.intelligence_version || "1.x"}</strong><p>Branch inventory dan latest release untuk repository publik. Hasil lengkap menunggu scan v2 pertama.</p></article>
     </div></section>
     <section className="git-section"><div className="git-section-head"><h2>New repositories discovered</h2><p>Delapan repositori yang belum ada di katalog sebelumnya telah ditambahkan bersama README snapshot dan dossier awal.</p></div><div className="git-repo-list">{newRepos.map((item)=><article className="git-repo-item" key={item.name}><strong>{item.name}</strong><p><Link href={item.url} target="_blank" rel="noreferrer">Open upstream repository ↗</Link></p></article>)}</div></section>
     <section className="git-section"><div className="git-section-head"><h2>Governance findings</h2><p>Path-level findings memerlukan peninjauan manual. Nama file tidak membuktikan bahwa secret telah terekspos.</p></div>{findings.length ? <div className="git-list">{findings.map((item,index)=><article key={item.code+item.repository+index}><span className={"git-pill "+item.severity}>{item.severity}</span><span className="git-pill">{item.code}</span><strong>{item.repository}</strong><p>{item.message}</p>{item.paths?.length ? <div className="git-path-list">{item.paths.map(p=><code key={p}>{p}</code>)}</div> : null}</article>)}</div> : <div className="git-panel"><p>No current findings.</p></div>}</section>

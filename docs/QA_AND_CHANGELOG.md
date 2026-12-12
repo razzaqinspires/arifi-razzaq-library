@@ -70,3 +70,50 @@
 - The intentional shared event journal path is allowlisted by the local pre-commit policy, while runtime JSONL/log/backup paths remain blocked.
 
 - Issue lifecycle index covers open and closed public Issues and Pull Requests; private repository issue metadata remains excluded from the public Library.
+
+
+## Archive hygiene and Git Autonomy operations — 2026-12-12 (v0.23.1)
+
+### Implemented
+- Moved `AGENTS.md` to `docs/governance/AGENTS.md` and removed the root copy.
+- Moved `SHA256SUMS.txt` to `archive/manifests/SHA256SUMS.txt`.
+- Updated the Git Autonomy writer and Actions workflow for the new manifest location.
+- Scoped default Actions token permissions to read-only; write permissions are declared only for the inventory job.
+- Synchronized application and npm lockfile versions at `0.23.1`.
+- Added an operator runbook for cross-repository governance.
+
+### Verification boundary
+- This change is prepared on a dedicated upgrade branch and must pass repository CI before merge.
+- The first complete owner-wide scan remains blocked until `GH_AUTONOMY_TOKEN` is configured in repository Actions secrets.
+- No child repository is written to; private source and private issue details remain excluded.
+
+
+## v0.24.0 — full Library upgrade — 2026-12-12
+
+### Repository Intelligence v2
+- Git Autonomy now inventories up to 50 public branch names per repository and the latest published GitHub release.
+- Repository reports and issue indexes move to schema version 2.
+- The 9 December inventory baseline is retained until the owner-wide read-only scan runs with `GH_AUTONOMY_TOKEN`; no partial page of repository metadata is presented as a complete refresh.
+
+### Project Dossier v2
+- Added `/projects/[slug]` internal detail pages for all 16 curated project and brand records.
+- Added stack, status, evidence/provenance boundary, asset references, and internal upstream dossier navigation.
+- All catalogue previews now navigate within the Library.
+
+### Unified Asset Registry
+- Added `/assets` and a metadata registry with provenance, usage, format, dimensions, and status.
+- Added five 3840×2160 SVG covers. Existing source artwork and the approved Lumóra label master remain unchanged.
+- Razzaq Ventures cover is editorial artwork, not the master RV logo; VYRO MEDIA is registered as an independent brand.
+
+### Design System v2
+- Added responsive project detail and asset registry layouts, shared editorial treatments, keyboard focus-visible states, and reduced-motion support.
+
+### Production Reliability
+- Added project-registry integrity tests and a route smoke-test script.
+- Extended `/api/health` with release version, deployment commit, environment, and database connectivity.
+- Pinned GitHub Actions checkout and setup-node actions to reviewed commit SHAs and included the registry test in quality checks.
+
+### Verification boundary
+- Vercel preview and CI must pass before merging to main and promoting production.
+- The first full Git Autonomy v2 scan requires `GH_AUTONOMY_TOKEN` in GitHub Actions secrets.
+- Child repositories remain read-only; private source, branch names, release details, README bodies, and issue details are excluded from public Library data.
