@@ -70,3 +70,19 @@
 - The intentional shared event journal path is allowlisted by the local pre-commit policy, while runtime JSONL/log/backup paths remain blocked.
 
 - Issue lifecycle index covers open and closed public Issues and Pull Requests; private repository issue metadata remains excluded from the public Library.
+
+
+## Archive hygiene and Git Autonomy operations — 2026-12-12 (v0.23.1)
+
+### Implemented
+- Moved `AGENTS.md` to `docs/governance/AGENTS.md` and removed the root copy.
+- Moved `SHA256SUMS.txt` to `archive/manifests/SHA256SUMS.txt`.
+- Updated the Git Autonomy writer and Actions workflow for the new manifest location.
+- Scoped default Actions token permissions to read-only; write permissions are declared only for the inventory job.
+- Synchronized application and npm lockfile versions at `0.23.1`.
+- Added an operator runbook for cross-repository governance.
+
+### Verification boundary
+- This change is prepared on a dedicated upgrade branch and must pass repository CI before merge.
+- The first complete owner-wide scan remains blocked until `GH_AUTONOMY_TOKEN` is configured in repository Actions secrets.
+- No child repository is written to; private source and private issue details remain excluded.
