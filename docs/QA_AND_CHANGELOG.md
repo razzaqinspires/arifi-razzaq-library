@@ -117,3 +117,23 @@
 - Vercel preview and CI must pass before merging to main and promoting production.
 - The first full Git Autonomy v2 scan requires `GH_AUTONOMY_TOKEN` in GitHub Actions secrets.
 - Child repositories remain read-only; private source, branch names, release details, README bodies, and issue details are excluded from public Library data.
+
+
+## v0.25.0 — Service-first homepage and member entry — 2026-12-12
+
+### Implemented
+- Removed featured project cards and product promotion from the homepage; the full project/repository catalogue remains on `/projects`.
+- Added a compact member access band at the top of the homepage with dedicated create-account and login routes.
+- Reworked the homepage into a responsive six-category service directory. Each card opens the corresponding detail anchor on `/services`.
+- Simplified primary navigation to Services, Project Archive, and Library while retaining secondary destinations in quick navigation.
+- Bumped application and lockfile versions to `0.25.0`.
+
+### Account readiness and verification boundary
+- Existing registration/login forms still use the Nexora Cloud same-origin BFF and HttpOnly session cookie.
+- Vercel environment inventory did not contain `NEXORA_CLOUD_URL`, `NEXORA_LIBRARY_INTEGRATION_KEY`, or `NEXORA_PUBLIC_REGISTRATION_ENABLED`; public registration remains disabled by design.
+- Supabase PostgreSQL is configured and healthy, but the current member forms are not wired to Supabase Auth. No provider migration or OTP bypass was introduced.
+- Do not describe account creation as operational until identity persistence, password verification, session refresh/logout, WhatsApp OTP delivery, and abuse controls pass an end-to-end production test.
+
+### Verification boundary
+- Source updates are on a review branch. CI/build and Vercel preview must complete before merge/deploy.
+- Physical Android visual QA remains pending; the screenshot supplied on 12 December was used as the layout reference.
