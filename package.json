@@ -1,6 +1,6 @@
 {
   "name": "arifi-razzaq-creator-library",
-  "version": "0.23.1",
+  "version": "0.24.0",
   "private": true,
   "engines": {
     "node": ">=22.16.0 <27"
@@ -21,7 +21,9 @@
     "git:autonomy": "node scripts/git-autonomy.mjs",
     "git:autonomy:test": "node --test scripts/test-git-autonomy.mjs",
     "git:hooks:install": "node scripts/install-git-hooks.mjs",
-    "git:policy-check": "node scripts/git-policy-check.mjs"
+    "git:policy-check": "node scripts/git-policy-check.mjs",
+    "project-registry:test": "node scripts/test-project-registry.mjs",
+    "smoke:test": "node scripts/smoke-test.mjs"
   },
   "dependencies": {
     "next": "16.4.5",
