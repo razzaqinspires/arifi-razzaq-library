@@ -137,3 +137,14 @@
 ### Verification boundary
 - Source updates are on a review branch. CI/build and Vercel preview must complete before merge/deploy.
 - Physical Android visual QA remains pending; the screenshot supplied on 12 December was used as the layout reference.
+
+
+## v0.25.1 — Registration form visibility fix — 2026-12-12
+
+- Render the two-step member registration form unconditionally instead of replacing it with a pre-launch placeholder.
+- Put full name, date of birth, and mobile / WhatsApp number in the first step; keep username and password setup in the security step.
+- Remove mandatory avatar upload so it does not block basic registration.
+- Keep server-side Nexora activation gate. When account service credentials and the public-registration switch are absent, the form remains usable for previewing and validation but does not send or persist personal data; submitting shows a clear status message.
+- Update the integration contract tests to enforce visible form rendering and safe submission gating.
+
+Verification boundary: UI visibility and form validation are covered by CI; actual account creation and WhatsApp OTP remain unavailable until the Nexora service is connected and tested.
