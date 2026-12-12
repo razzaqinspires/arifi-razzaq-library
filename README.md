@@ -1,6 +1,6 @@
 # Arifi Razzaq Library — Projects, Products & Documentation
 
-**Versi: 0.23.0** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
+**Versi: 0.23.1** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
 
 Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, eksperimen, dan diskusi komunitas. Digital Hub di `/hub` menjadi pusat navigasi untuk Project Directory, Engineering Archive, Digital Library, Work Journal, Services Studio, Community Space, Template Gallery, Roadmap, Unified Search, dan Infrastructure. Website ini mengembangkan Creator Library menjadi pusat proyek dan dokumentasi dengan area yang dipisahkan melalui navigasi khusus:
 
@@ -11,6 +11,17 @@ Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, 
 
 Konten publik tidak dimaksudkan sebagai salinan catatan internal bisnis. Jangan publikasikan modal, data pribadi, kredensial, token, password, konfigurasi privat, atau informasi pihak lain tanpa izin.
 
+
+## v0.23.1 — Archive hygiene, governance operations, and lockfile integrity
+
+- Moved agent instructions to `docs/governance/AGENTS.md`; the root retains `README.md` and required application/tool configuration.
+- Relocated the checksum manifest to `archive/manifests/SHA256SUMS.txt` and updated Git Autonomy to maintain it there.
+- Updated the governance workflow to stage the relocated manifest and generated governance state.
+- Changed default Actions token permissions to read-only and elevated write permissions only for the inventory job.
+- Synchronized `package-lock.json` with application version `0.23.1`; the previous lockfile still declared `0.20.0`.
+- Added an operator runbook for the read-only `GH_AUTONOMY_TOKEN`, manual scans, scheduled scans, findings triage, and recovery boundaries.
+
+Verification boundary: this change is prepared on a dedicated branch for CI review. The first complete owner-wide scan still requires `GH_AUTONOMY_TOKEN`. No child repository is modified.
 
 ## Yang berubah pada v0.20.0 — member login dan two-step registration
 
@@ -217,7 +228,7 @@ Status QA: source changes sudah dipush ke main; build Vercel untuk commit peruba
 - Menambahkan katalog template Tour & Travel, Company Profile, dan Product Landing. Tiga template HTML/CSS statis dapat dibuka offline dan dilihat melalui `/website-templates/index.html` (katalog), `/website-templates/company-profile/index.html`, dan `/website-templates/product-landing/index.html`.
 - Menyimpan source HERU BALI TOUR pada `projects/client-work/heru-bali-tour/` beserta URL publiknya. Source tersebut adalah client work dan tidak otomatis berlisensi untuk penggunaan ulang.
 - Mencatat WHISKAY-BOT dan AISYAH × NEXORA sebagai sistem/proyek internal; vendor database dan hosting tetap menjadi detail operasional privat, bukan portofolio.
-- Menambahkan `docs/WORKLOG.md`, `docs/PORTFOLIO_AND_SERVICES.md`, `docs/NEON_SETUP.md`, dan `AGENTS.md`.
+- Menambahkan `docs/WORKLOG.md`, `docs/PORTFOLIO_AND_SERVICES.md`, `docs/NEON_SETUP.md`, dan `docs/governance/AGENTS.md`.
 - Menambahkan panduan setup provider database sebagai langkah infrastruktur terpisah; provisioning tidak dieksekusi otomatis saat build.
 - Menyesuaikan `db:setup` agar membaca `.env` dan `.env.local`.
 
