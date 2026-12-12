@@ -1,6 +1,6 @@
 # Arifi Razzaq Library — Projects, Products & Documentation
 
-**Versi: 0.25.0** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
+**Versi: 0.25.1** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
 
 Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, eksperimen, dan diskusi komunitas. Digital Hub di `/hub` menjadi pusat navigasi untuk Project Directory, Engineering Archive, Digital Library, Work Journal, Services Studio, Community Space, Template Gallery, Roadmap, Unified Search, dan Infrastructure. Website ini mengembangkan Creator Library menjadi pusat proyek dan dokumentasi dengan area yang dipisahkan melalui navigasi khusus:
 
@@ -11,6 +11,13 @@ Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, 
 
 Konten publik tidak dimaksudkan sebagai salinan catatan internal bisnis. Jangan publikasikan modal, data pribadi, kredensial, token, password, konfigurasi privat, atau informasi pihak lain tanpa izin.
 
+
+## v0.25.1 — Registration form visibility fix
+
+- Always render the two-step member registration form; the pre-launch placeholder no longer hides the fields.
+- Step one includes full name, date of birth, and mobile/WhatsApp number. Step two includes username and password setup.
+- Remove mandatory profile-photo upload.
+- Keep account submission gated until Nexora identity and WhatsApp OTP are configured. When disabled, the form clearly tells users that entered data is not sent or saved.
 
 ## v0.25.0 — Service-first landing and member entry
 
