@@ -77,10 +77,6 @@ export function RegisterForm() {
   function continueToSecurity() {
     setError("");
     if (!formRef.current?.reportValidity()) return;
-    if (!avatar) {
-      setError("Tambahkan foto profil untuk melanjutkan.");
-      return;
-    }
     setStep(2);
   }
 
@@ -95,11 +91,6 @@ export function RegisterForm() {
       setError("Password belum memenuhi seluruh persyaratan keamanan.");
       return;
     }
-    if (!avatar) {
-      setStep(1);
-      setError("Foto profil perlu dipilih kembali.");
-      return;
-    }
 
     setBusy(true);
     try {
@@ -111,7 +102,7 @@ export function RegisterForm() {
           ...form,
           whatsapp: form.whatsapp.startsWith("+") ? form.whatsapp : `+${form.whatsapp}`,
           confirmPassword: form.confirm,
-          avatarDataUrl: avatar,
+          avatarDataUrl: avatar || null,
         }),
       });
       const data: unknown = await response.json().catch(() => null);
@@ -152,7 +143,7 @@ export function RegisterForm() {
           <label>Tanggal lahir<input required type="date" max={new Date().toISOString().slice(0, 10)} min="1900-01-01" autoComplete="bday" value={form.birthDate} onChange={(event) => update("birthDate", event.target.value)}/></label>
 
           <div className="register-avatar-field">
-            <span className="account-field-label">Foto profil</span>
+            <span className="account-field-label">Foto profil (opsional)</span>
             <div className="register-avatar-control">
               {avatar ? <Image className="register-avatar-preview" src={avatar} alt="Pratinjau foto profil" width={72} height={72} unoptimized/> : <span className="register-avatar-placeholder"><b>+</b><small>Foto</small></span>}
               <div className="register-avatar-actions">
@@ -164,7 +155,7 @@ export function RegisterForm() {
           </div>
           {error && <p className="account-error" role="alert">{error}</p>}
           <button className="button-primary account-submit register-next-button" type="button" onClick={continueToSecurity}>Lanjut ke keamanan <span>→</span></button>
-          <p className="register-step-footnote">Langkah 1 dari 2 · Data profil dapat diperiksa kembali sebelum dikirim.</p>
+          <p className="register-step-footnote">Langkah 1 dari 2 · Nama, tanggal lahir, dan nomor WhatsApp wajib diisi. Foto profil opsional.</p>
         </section>
       ) : (
         <section className="register-step-panel" aria-labelledby="register-security-heading">
