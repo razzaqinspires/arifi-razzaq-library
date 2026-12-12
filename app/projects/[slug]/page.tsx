@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import registry from "@/data/project-registry.json";
 
-type Project = (typeof registry.projects)[number];
+type Project={id:string;name:string;category:string;status:string;summary:string;detail:string;stack:string[];repository?:string;external?:string;image?:string|null;cover?:string|null;assetIds:string[];evidence:string};
 const projects = registry.projects as Project[];
 export function generateStaticParams(){return projects.map((project)=>({slug:project.id}));}
 export async function generateMetadata({params}:{params:Promise<{slug:string}>}):Promise<Metadata>{
