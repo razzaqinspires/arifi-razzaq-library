@@ -113,7 +113,7 @@ export function RegisterForm({ registrationEnabled = false }: { registrationEnab
           <span>02</span><div><strong>Keamanan</strong><small>Akses akun</small></div>
         </div>
       </div>
-      {!registrationEnabled && <p className="account-readiness-note" role="status">Formulir sudah tersedia. Pengiriman akun belum aktif karena layanan autentikasi dan OTP WhatsApp belum terhubung. Data yang Anda isi tidak dikirim atau disimpan.</p>}
+      {!registrationEnabled && <p className="account-readiness-note" role="status">Formulir sudah tersedia. Pengiriman akun belum aktif karena layanan autentikasi dan OTP WhatsApp belum terhubung. Data yang Anda isi di halaman ini tidak dikirim atau disimpan.</p>}
 
       {step === 1 ? (
         <section className="register-step-panel" aria-labelledby="register-profile-heading">
