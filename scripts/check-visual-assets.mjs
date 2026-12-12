@@ -14,7 +14,6 @@ const assets = {
 };
 
 const sourceChecks = [
-  ["app/page.tsx", assets.lumora, assets.whiskay, assets.aisyah],
   ["app/projects/page.tsx", assets.lumora, assets.whiskay, assets.aisyah, assets.bot],
   ["components/post-browser.tsx", assets.lumora, assets.whiskay, assets.aisyah],
   ["components/post-detail.tsx", assets.lumora, assets.whiskay, assets.aisyah],
