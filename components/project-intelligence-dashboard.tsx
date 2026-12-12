@@ -90,9 +90,9 @@ export function ProjectIntelligenceDashboard({ data, repositories }: { data: Int
     <div className="intelligence-dashboard">
       <header className="intelligence-hero">
         <div className="intelligence-hero-copy">
-          <span className="intelligence-eyebrow">ARIFI RAZZAQ / NEXT · PROJECT INTELLIGENCE</span>
+          <span className="intelligence-eyebrow">ARIFI RAZZAQ / NEXT · REPOSITORY INTELLIGENCE V2</span>
           <h1>Project intelligence<span>.</span></h1>
-          <p>Peta portofolio engineering dari inventaris GitHub, dossier proyek, dan bukti arsip yang tercatat di Library.</p>
+          <p>Peta engineering dari metadata GitHub, inventaris branch, latest release, dossier, snapshot source, dan bukti provenance. Dataset tetap menampilkan tanggal scan terakhir.</p>
           <div className="intelligence-hero-meta">
             <span><i className="intelligence-live-dot" /> DATASET SNAPSHOT</span>
             <span>SUMBER INVENTARIS · {date(data.generatedAt)}</span>
