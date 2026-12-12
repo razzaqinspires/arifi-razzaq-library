@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import { RegisterForm } from "@/components/account-forms";
-import { RegistrationPending } from "@/components/registration-pending";
 
 export const metadata: Metadata = { title: "Buat akun anggota", robots: { index: false, follow: false } };
 export const dynamic = "force-dynamic";
@@ -26,8 +25,8 @@ export default function RegisterPage() {
         <span className="eyebrow">ARIFI RAZZAQ LIBRARY · MEMBER</span>
         <h2>Buat akun anggota.</h2>
         <p>Lengkapi data berikut. Informasi digunakan untuk identitas dan verifikasi akun.</p>
-        {process.env.NEXORA_PUBLIC_REGISTRATION_ENABLED === "true" ? <RegisterForm/> : <RegistrationPending/>}
-        <div className="account-form-footnote">Pendaftaran dan verifikasi membutuhkan Nexora Cloud yang aktif serta layanan OTP WhatsApp yang terkonfigurasi.</div>
+        <RegisterForm registrationEnabled={process.env.NEXORA_PUBLIC_REGISTRATION_ENABLED === "true" && Boolean(process.env.NEXORA_CLOUD_URL && process.env.NEXORA_LIBRARY_INTEGRATION_KEY)} />
+        <div className="account-form-footnote">Data hanya akan dikirim setelah layanan akun dan verifikasi WhatsApp aktif. Formulir dapat diisi, tetapi saat layanan belum siap, data tidak dikirim dan tidak disimpan.</div>
       </section>
     </main>
   );
