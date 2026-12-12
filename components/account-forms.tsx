@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useRef, useState, type FormEvent } from "react";
@@ -37,12 +36,10 @@ function errorMessage(payload: unknown, fallback: string) {
   return fallback;
 }
 
-export function RegisterForm() {
+export function RegisterForm({ registrationEnabled = false }: { registrationEnabled?: boolean }) {
   const router = useRouter();
   const formRef = useRef<HTMLFormElement>(null);
   const [form, setForm] = useState<RegisterState>(initialForm);
-  const [avatar, setAvatar] = useState("");
-  const [avatarName, setAvatarName] = useState("");
   const [step, setStep] = useState<1 | 2>(1);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
@@ -54,33 +51,10 @@ export function RegisterForm() {
     if (error) setError("");
   };
 
-  function handleAvatar(file?: File) {
-    setError("");
-    if (!file) return;
-    if (!["image/jpeg", "image/png", "image/webp"].includes(file.type)) {
-      setError("Pilih foto berformat JPEG, PNG, atau WebP.");
-      return;
-    }
-    if (file.size > 2 * 1024 * 1024) {
-      setError("Ukuran foto maksimal 2 MB. Kompres foto lalu coba lagi.");
-      return;
-    }
-    const reader = new FileReader();
-    reader.onerror = () => setError("Foto profil tidak dapat dibaca. Pilih file lain.");
-    reader.onload = () => {
-      setAvatar(String(reader.result || ""));
-      setAvatarName(file.name);
-    };
-    reader.readAsDataURL(file);
-  }
 
   function continueToSecurity() {
     setError("");
     if (!formRef.current?.reportValidity()) return;
-    if (!avatar) {
-      setError("Tambahkan foto profil untuk melanjutkan.");
-      return;
-    }
     setStep(2);
   }
 
@@ -95,15 +69,15 @@ export function RegisterForm() {
       setError("Password belum memenuhi seluruh persyaratan keamanan.");
       return;
     }
-    if (!avatar) {
-      setStep(1);
-      setError("Foto profil perlu dipilih kembali.");
+
+    if (!registrationEnabled) {
+      setError("Layanan pendaftaran belum terhubung. Data formulir belum dikirim atau disimpan. Silakan coba kembali setelah layanan akun dan OTP WhatsApp diaktifkan.");
       return;
     }
 
     setBusy(true);
     try {
-      const response = await fetch("/api/nexora/auth/register", {
+      const response = await fetch("/api/nexora/auth/register",
         method: "POST",
         headers: { "content-type": "application/json" },
         cache: "no-store",
@@ -111,7 +85,6 @@ export function RegisterForm() {
           ...form,
           whatsapp: form.whatsapp.startsWith("+") ? form.whatsapp : `+${form.whatsapp}`,
           confirmPassword: form.confirm,
-          avatarDataUrl: avatar,
         }),
       });
       const data: unknown = await response.json().catch(() => null);
@@ -147,21 +120,10 @@ export function RegisterForm() {
 
           <label>Nama lengkap<input required minLength={2} maxLength={100} autoComplete="name" placeholder="Masukkan nama lengkap" value={form.fullName} onChange={(event) => update("fullName", event.target.value)}/></label>
 
-          <label>Nomor WhatsApp<div className="account-input-with-prefix"><span>+</span><input required type="tel" inputMode="tel" placeholder="6281234567890" pattern="[1-9][0-9]{7,14}" autoComplete="tel" value={form.whatsapp} onChange={(event) => update("whatsapp", event.target.value.replace(/[^0-9]/g, ""))}/></div><small>Masukkan kode negara dan nomor tanpa spasi. Contoh: 6281234567890.</small></label>
-
           <label>Tanggal lahir<input required type="date" max={new Date().toISOString().slice(0, 10)} min="1900-01-01" autoComplete="bday" value={form.birthDate} onChange={(event) => update("birthDate", event.target.value)}/></label>
 
-          <div className="register-avatar-field">
-            <span className="account-field-label">Foto profil</span>
-            <div className="register-avatar-control">
-              {avatar ? <Image className="register-avatar-preview" src={avatar} alt="Pratinjau foto profil" width={72} height={72} unoptimized/> : <span className="register-avatar-placeholder"><b>+</b><small>Foto</small></span>}
-              <div className="register-avatar-actions">
-                <label className="register-file-button">{avatar ? "Ganti foto" : "Pilih foto"}<input type="file" accept="image/jpeg,image/png,image/webp" onChange={(event) => handleAvatar(event.target.files?.[0])}/></label>
-                <small>{avatarName || "JPEG, PNG, atau WebP · Maksimal 2 MB"}</small>
-                {avatar && <button className="register-remove-avatar" type="button" onClick={() => { setAvatar(""); setAvatarName(""); }}>Hapus foto</button>}
-              </div>
-            </div>
-          </div>
+          <label>Nomor HP / WhatsApp<div className="account-input-with-prefix"><span>+</span><input required type="tel" inputMode="numeric" placeholder="6281234567890" pattern="[1-9][0-9]{7,14}" autoComplete="tel" value={form.whatsapp} onChange={(event) => update("whatsapp", event.target.value.replace(/[^0-9]/g, ""))}/></div><small>Gunakan kode negara dan nomor aktif tanpa spasi, contoh 6281234567890. Nomor ini digunakan untuk verifikasi WhatsApp.</small></label>
+
           {error && <p className="account-error" role="alert">{error}</p>}
           <button className="button-primary account-submit register-next-button" type="button" onClick={continueToSecurity}>Lanjut ke keamanan <span>→</span></button>
           <p className="register-step-footnote">Langkah 1 dari 2 · Data profil dapat diperiksa kembali sebelum dikirim.</p>
@@ -184,9 +146,10 @@ export function RegisterForm() {
 
           <label>Konfirmasi password<div className="password-field"><input required minLength={12} maxLength={128} type={showConfirm ? "text" : "password"} autoComplete="new-password" placeholder="Ulangi password" value={form.confirm} onChange={(event) => update("confirm", event.target.value)}/><button type="button" onClick={() => setShowConfirm((value) => !value)} aria-pressed={showConfirm}>{showConfirm ? "Sembunyikan" : "Tampilkan"}</button></div><small className={form.confirm && !passwordMatch ? "account-field-hint is-error" : "account-field-hint"}>{form.confirm ? (passwordMatch ? "Konfirmasi password cocok." : "Password belum sama.") : "Masukkan kembali password yang sama."}</small></label>
 
-          <p className="account-privacy-note">Dengan membuat akun, Anda menyetujui penggunaan data profil untuk identitas dan verifikasi anggota. Setelah pendaftaran berhasil, lanjutkan verifikasi nomor WhatsApp melalui kode OTP.</p>
+          <p className="account-privacy-note">Informasi profil digunakan untuk identitas anggota. Nomor HP / WhatsApp perlu diverifikasi melalui kode OTP sebelum akun dapat digunakan.</p>
+          {!registrationEnabled && <p className="account-readiness-note" role="status">Formulir sudah tersedia. Pengiriman akun sementara belum aktif karena layanan autentikasi dan OTP WhatsApp belum terhubung. Data yang Anda isi di halaman ini tidak dikirim atau disimpan.</p>}
           {error && <p className="account-error" role="alert">{error}</p>}
-          <div className="register-final-actions"><button className="button-secondary" type="button" disabled={busy} onClick={() => { setError(""); setStep(1); }}>Kembali</button><button className="button-primary account-submit" type="submit" disabled={busy || !usernameValid || !passwordComplete || !passwordMatch}>{busy ? <><i className="account-button-spinner"/> Membuat akun…</> : <>Buat akun anggota <span>↗</span></>}</button></div>
+          <div className="register-final-actions"><button className="button-secondary" type="button" disabled={busy} onClick={() => { setError(""); setStep(1); }}>Kembali</button><button className="button-primary account-submit" type="submit" disabled={busy || !usernameValid || !passwordComplete || !passwordMatch}>{busy ? <><i className="account-button-spinner"/> Membuat akun…</> : registrationEnabled ? <>Buat akun anggota <span>↗</span></> : <>Periksa kesiapan pendaftaran <span>↗</span></>}</button></div>
           <p className="register-step-footnote">Langkah 2 dari 2 · Pastikan username dan password sudah benar.</p>
         </section>
       )}
