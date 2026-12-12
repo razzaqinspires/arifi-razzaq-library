@@ -137,3 +137,12 @@
 ### Verification boundary
 - Source updates are on a review branch. CI/build and Vercel preview must complete before merge/deploy.
 - Physical Android visual QA remains pending; the screenshot supplied on 12 December was used as the layout reference.
+
+
+## v0.25.1 — Registration form visibility — 2026-12-12
+
+- Fixed `/register` rendering: the actual two-step member form is now shown regardless of the public-registration feature flag. The flag continues to protect the API endpoint, not the visibility of the form.
+- Required fields: full name, date of birth, WhatsApp phone number, username, password, and password confirmation.
+- Password validation remains enforced (12+ characters, uppercase/lowercase, number, symbol); show/hide controls are available.
+- Profile photo is optional and no longer blocks progression or submission.
+- The form reports backend/registration gate errors returned by the server. Account creation is not represented as successful when Nexora Cloud or WhatsApp OTP is unavailable.
