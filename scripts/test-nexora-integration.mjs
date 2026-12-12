@@ -40,8 +40,11 @@ for (const item of [
   "register-step-panel",
   "passwordRules",
   "confirmPassword",
-  "avatarDataUrl",
   "whatsapp: form.whatsapp.startsWith",
+  "registrationEnabled",
+  "Nomor HP / WhatsApp",
+  "Tanggal lahir",
+  "Data yang Anda isi di halaman ini tidak dikirim atau disimpan.",
   "replace(/[^0-9]/g",
   "Masuk ke Library",
 ]) {
@@ -54,8 +57,8 @@ if (!loginPage.includes('dynamic = "force-dynamic"')) {
 if (!registerPage.includes('dynamic = "force-dynamic"')) {
   throw new Error("Registration page must evaluate backend configuration at request time.");
 }
-if (!registerPage.includes("NEXORA_PUBLIC_REGISTRATION_ENABLED")) {
-  throw new Error("Public registration must remain behind its activation gate.");
+if (!registerPage.includes("NEXORA_PUBLIC_REGISTRATION_ENABLED") || !registerPage.includes("<RegisterForm registrationEnabled=")) {
+  throw new Error("Registration form must always render while submit remains behind its activation gate.");
 }
 
 console.log("PASS: member login/signup UI, two-step validation, E.164 phone formatting, and Nexora BFF safeguards.");
