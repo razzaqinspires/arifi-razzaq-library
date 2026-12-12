@@ -1,6 +1,6 @@
 # Arifi Razzaq Library — Projects, Products & Documentation
 
-**Versi: 0.24.0** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
+**Versi: 0.25.0** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
 
 Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, eksperimen, dan diskusi komunitas. Digital Hub di `/hub` menjadi pusat navigasi untuk Project Directory, Engineering Archive, Digital Library, Work Journal, Services Studio, Community Space, Template Gallery, Roadmap, Unified Search, dan Infrastructure. Website ini mengembangkan Creator Library menjadi pusat proyek dan dokumentasi dengan area yang dipisahkan melalui navigasi khusus:
 
@@ -11,6 +11,14 @@ Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, 
 
 Konten publik tidak dimaksudkan sebagai salinan catatan internal bisnis. Jangan publikasikan modal, data pribadi, kredensial, token, password, konfigurasi privat, atau informasi pihak lain tanpa izin.
 
+
+## v0.25.0 — Service-first landing and member entry
+
+- Replaced the homepage project gallery with a minimal service-first landing page.
+- Prioritized member registration and login links above the service catalogue.
+- Reduced primary navigation to Services, Project Archive, and Library; secondary destinations remain available through quick navigation and the footer.
+- Each service card opens its relevant detail section on `/services`; the complete project and repository register remains on `/projects`.
+- Kept account registration gated. The current Library deployment has no Nexora Cloud endpoint/integration-key configuration, so the existing Nexora-backed registration cannot be safely activated. Supabase PostgreSQL configuration alone is not evidence that Supabase Auth is integrated.
 
 ## v0.24.0 — Repository Intelligence v2, Project Dossier v2, Asset Registry, and Production Reliability
 

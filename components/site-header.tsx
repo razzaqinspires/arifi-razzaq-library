@@ -7,13 +7,9 @@ import type { FormEvent } from "react";
 import { ThemeToggle } from "@/components/theme-toggle";
 
 const navItems = [
-  { href: "/projects", label: "Proyek", description: "Portofolio, project register, dan produk digital" },
-  { href: "/services", label: "Layanan", description: "Website, AI, otomasi, dan konsultasi" },
-  { href: "/library", label: "Library", description: "Repository, file, source, dan dokumentasi" },
-  { href: "/journal", label: "Rekam Jejak", description: "Jurnal kerja dan catatan pengembangan" },
-  { href: "/community", label: "Komunitas", description: "Diskusi, post, dan kontribusi anggota" },
-  { href: "/templates", label: "Template", description: "Starter template website terbuka" },
-  { href: "/infrastructure", label: "Sistem", description: "Infrastruktur dan sistem internal" },
+  { href: "/services", label: "Layanan", description: "Website, software, AI, otomasi, dan konsultasi" },
+  { href: "/projects", label: "Arsip Proyek", description: "Seluruh proyek, produk, dan repository" },
+  { href: "/library", label: "Library", description: "Repository publik, file, source, dan dokumentasi" },
 ];
 
 const quickLinks = [
@@ -121,8 +117,8 @@ export function SiteHeader() {
           </button>
           <div className="nav-account">
             <ThemeToggle />
+            <Link className="nav-admin" href="/register">Buat akun <span>↗</span></Link>
             <Link className="nav-admin" href="/login">Masuk</Link>
-            <Link className="nav-admin" href="/register">Daftar <span>↗</span></Link>
           </div>
           <button className="mobile-nav-trigger" type="button" onClick={() => setMobileOpen((open) => !open)} aria-expanded={mobileOpen} aria-controls="mobile-navigation" aria-label={mobileOpen ? "Tutup menu navigasi" : "Buka menu navigasi"}>
             {mobileOpen ? <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg> : <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>}
@@ -143,8 +139,8 @@ export function SiteHeader() {
             ))}
           </nav>
           <div className="mobile-nav-footer">
-            <Link href="/login" onClick={() => setMobileOpen(false)}>Masuk</Link>
             <Link href="/register" onClick={() => setMobileOpen(false)}>Buat akun ↗</Link>
+            <Link href="/login" onClick={() => setMobileOpen(false)}>Masuk</Link>
             <Link href="/roadmap" onClick={() => setMobileOpen(false)}>Roadmap</Link>
           </div>
         </div>
