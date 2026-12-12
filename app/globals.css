@@ -1940,3 +1940,7 @@ html[data-theme="dark"] .intelligence-repository-side>div,html[data-theme="dark"
 @media(max-width:760px){.home-account-inner{min-height:76px}.home-account-copy{flex-wrap:wrap;gap:7px}.home-account-copy p{flex-basis:100%;margin:0 0 0 17px;font-size:10px}.home-account-actions{gap:6px}.home-account-primary,.home-account-secondary{min-height:35px;padding:0 10px;font-size:10px}.home-service-hero{padding-top:66px}.home-services-heading{display:block}.home-services-heading>p{margin-top:15px}.home-service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.home-service-card{min-height:220px;padding:17px}.home-project-archive-inner{align-items:flex-start;flex-direction:column}.home-services-footer{align-items:flex-start;flex-direction:column}}
 @media(max-width:460px){.home-account-copy{max-width:54%;font-size:8px}.home-account-copy p{font-size:9px}.home-account-primary,.home-account-secondary{padding:0 8px}.home-service-hero h1{font-size:clamp(44px,12vw,58px)}.home-service-grid{grid-template-columns:1fr}.home-service-card{min-height:190px}.home-service-signature{font-size:7px;letter-spacing:.08em}.home-service-hero-links{align-items:flex-start;flex-direction:column;gap:16px}}
 @media(prefers-reduced-motion:reduce){.home-service-card{transition:none}}
+
+
+/* v0.25.1 — visible registration readiness state */
+.account-readiness-note{margin:14px 0;padding:12px 14px;border:1px solid var(--line);border-left:3px solid var(--accent-gold);border-radius:8px;background:var(--surface-soft);color:var(--muted);font-size:11px;line-height:1.8}
