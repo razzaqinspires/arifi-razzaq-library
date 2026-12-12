@@ -1,6 +1,6 @@
 # Arifi Razzaq Library — Projects, Products & Documentation
 
-**Versi: 0.23.1** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
+**Versi: 0.24.0** · Next.js 16 · React 19 · TypeScript · Supabase PostgreSQL
 
 Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, eksperimen, dan diskusi komunitas. Digital Hub di `/hub` menjadi pusat navigasi untuk Project Directory, Engineering Archive, Digital Library, Work Journal, Services Studio, Community Space, Template Gallery, Roadmap, Unified Search, dan Infrastructure. Website ini mengembangkan Creator Library menjadi pusat proyek dan dokumentasi dengan area yang dipisahkan melalui navigasi khusus:
 
@@ -11,6 +11,17 @@ Ruang publik untuk mendokumentasikan karya digital, proses kerja, pembelajaran, 
 
 Konten publik tidak dimaksudkan sebagai salinan catatan internal bisnis. Jangan publikasikan modal, data pribadi, kredensial, token, password, konfigurasi privat, atau informasi pihak lain tanpa izin.
 
+
+## v0.24.0 — Repository Intelligence v2, Project Dossier v2, Asset Registry, and Production Reliability
+
+- Added internal `/projects/[slug]` detail pages for the 16-entry project register. Every project card now opens its own Library page; source dossier navigation stays internal at `/next?repo=...`.
+- Added `/assets` and a provenance-aware registry for 11 project and brand assets.
+- Added five 3840×2160 vector covers for Lumóra, WHISKAY RPG, AISYAH × NEXORA, VYRO MEDIA, and Razzaq Ventures. The approved Lumóra label remains unchanged; the Razzaq Ventures editorial cover is not a replacement for the master RV logo; VYRO MEDIA remains independent.
+- Added a v2 Git Autonomy scan for public branch names and latest GitHub releases while preserving read-only child-repository boundaries and private metadata-only policy.
+- Added project-registry integrity tests, route smoke checks, version/commit/database fields to `/api/health`, and pinned GitHub Actions actions.
+- Updated the editorial design system with responsive dossier/asset layouts and keyboard focus states.
+
+The repository inventory baseline remains the 9 December snapshot until the owner-wide read-only Git Autonomy scan completes with `GH_AUTONOMY_TOKEN`. No private source is copied into the public Library.
 
 ## v0.23.1 — Archive hygiene, governance operations, and lockfile integrity
 
