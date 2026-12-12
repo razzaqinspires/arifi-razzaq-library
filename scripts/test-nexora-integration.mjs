@@ -54,8 +54,14 @@ if (!loginPage.includes('dynamic = "force-dynamic"')) {
 if (!registerPage.includes('dynamic = "force-dynamic"')) {
   throw new Error("Registration page must evaluate backend configuration at request time.");
 }
-if (!registerPage.includes("NEXORA_PUBLIC_REGISTRATION_ENABLED")) {
-  throw new Error("Public registration must remain behind its activation gate.");
+if (!registerPage.includes("<RegisterForm/>")) {
+  throw new Error("Registration page must render the member form.");
+}
+if (registerPage.includes("NEXORA_PUBLIC_REGISTRATION_ENABLED")) {
+  throw new Error("Registration page must not hide the form behind a server feature flag.");
+}
+for (const item of ["Nama lengkap", "Tanggal lahir", "Nomor WhatsApp", "Password", "Konfirmasi password"]) {
+  if (!forms.includes(item)) throw new Error("Missing visible registration field: " + item);
 }
 
 console.log("PASS: member login/signup UI, two-step validation, E.164 phone formatting, and Nexora BFF safeguards.");
