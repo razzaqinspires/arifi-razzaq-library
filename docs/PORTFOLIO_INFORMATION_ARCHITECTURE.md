@@ -1,4 +1,13 @@
-# Portfolio information architecture — v0.6.0
+# Portfolio information architecture — v0.25.0
+
+## Service-first home (v0.25.0)
+
+- `/` is a concise service landing page, not a project gallery. It presents member access first, then the available service categories and a single route to the full project archive.
+- Service cards open the relevant section on `/services`; they do not jump directly to an unrelated external showcase.
+- `/projects` remains the complete project and repository catalogue, with individual internal project dossiers.
+- Login and registration remain dedicated routes. Public registration must stay closed until the configured identity provider, persistent account storage, session lifecycle, and WhatsApp OTP flow have passed production checks.
+
+
 
 ## Correction applied
 
