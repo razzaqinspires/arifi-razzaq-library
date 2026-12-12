@@ -179,6 +179,36 @@ async function readRepositoryIssues(repo) {
   catch (error) { if (error.status === 404 || error.status === 410) return []; throw error; }
 }
 
+async function readRepositorySignals(repo) {
+  if (repo.private) return {
+    status: "private-metadata-only", branch_count: null, branches: [],
+    branches_truncated: false, latest_release: null, release_status: "private-metadata-only"
+  };
+  try {
+    const [branches, release] = await Promise.all([
+      listPages("/repos/" + repo.full_name + "/branches"),
+      api("/repos/" + repo.full_name + "/releases/latest").catch((error) => {
+        if (error.status === 404) return null;
+        throw error;
+      })
+    ]);
+    return {
+      status: "scanned",
+      branch_count: branches.length,
+      branches: branches.slice(0, 50).map((item) => item.name),
+      branches_truncated: branches.length > 50,
+      latest_release: release ? {
+        tag_name: release.tag_name, name: release.name || release.tag_name,
+        published_at: release.published_at, html_url: release.html_url,
+        prerelease: Boolean(release.prerelease), draft: Boolean(release.draft)
+      } : null,
+      release_status: release ? "found" : "no-release"
+    };
+  } catch (error) {
+    return { status: "unavailable", branch_count: null, branches: [], branches_truncated: false, latest_release: null, release_status: "unavailable", error: error.message };
+  }
+}
+
 async function auditTree(repo) {
   if (repo.private) return { status: "private-source-not-scanned", risky_paths: [] };
   try {
@@ -275,6 +305,7 @@ async function main() {
   const previousByName = new Map((manifest.repositories || []).map((item) => [item.full_name.toLowerCase(), item]));
   const oldRepoState = oldState.repositories || {};
   const rootResults = await mapLimit(repositories, CONCURRENCY, async (repo) => ({ repo, root: await readRoot(repo) }));
+  const signalResults = await mapLimit(repositories, CONCURRENCY, async (repo) => ({ repo, signals: await readRepositorySignals(repo) }));
   const issueResults = await mapLimit(repositories, CONCURRENCY, async (repo) => ({ repo, issues: await readRepositoryIssues(repo) }));
   const issueMap = {}, issueEvents = [], issueIndex = [];
   let openIssueCount = 0, openPullRequestCount = 0;
@@ -296,6 +327,7 @@ async function main() {
     });
   }
   const rootByName = new Map(rootResults.map((x) => [x.repo.full_name.toLowerCase(), x.root]));
+  const signalsByName = new Map(signalResults.map((x) => [x.repo.full_name.toLowerCase(), x.signals]));
   const treeResults = await mapLimit(repositories, CONCURRENCY, async (repo) => {
     const previous = oldRepoState[repo.full_name.toLowerCase()];
     if (!previous || (repo.pushed_at && previous.pushed_at !== repo.pushed_at)) return { repo, audit: await auditTree(repo) };
@@ -308,6 +340,7 @@ async function main() {
     const key = repo.full_name.toLowerCase(), previous = oldRepoState[key];
     const root = rootByName.get(key) || { status: "unavailable", files: [], directories: [] };
     const treeAudit = treeByName.get(key) || { status: "not-scanned", risky_paths: [] };
+    const signals = signalsByName.get(key) || { status: "not-scanned", branch_count: null, branches: [], latest_release: null, release_status: "not-scanned" };
     const fingerprint = metadataFingerprint(repo);
     if (!previous) events.push({ type: "repository.discovered", repository: repo.full_name, repository_id: repo.id, visibility: repo.visibility, at: new Date().toISOString() });
     else if (previous.metadata_fingerprint && previous.metadata_fingerprint !== fingerprint) events.push({ type: "repository.metadata_changed", repository: repo.full_name, previous_fingerprint: previous.metadata_fingerprint, metadata_fingerprint: fingerprint, pushed_at: repo.pushed_at, at: new Date().toISOString() });
@@ -315,7 +348,7 @@ async function main() {
     nextRepoState.push([key, {
       id: repo.id, full_name: repo.full_name, name: repo.name, visibility: repo.visibility,
       default_branch: repo.default_branch, updated_at: repo.updated_at, pushed_at: repo.pushed_at,
-      metadata_fingerprint: fingerprint, root_inventory: root, tree_audit: treeAudit, last_seen_at: new Date().toISOString()
+      metadata_fingerprint: fingerprint, root_inventory: root, tree_audit: treeAudit, repository_signals: signals, last_seen_at: new Date().toISOString()
     }]);
     const prior = previousByName.get(key) || {};
     const issueCounts = summarizeIssues(issueResults.find((x) => x.repo.full_name.toLowerCase() === key)?.issues || []);
@@ -328,6 +361,8 @@ async function main() {
       inventory_status: "active", inventory_source: "Git Autonomy authenticated repository scan",
       last_seen_at: new Date().toISOString().slice(0, 10), root_inventory: root,
       tree_audit_status: treeAudit.status, security_path_review_count: treeAudit.risky_paths?.length || 0,
+      branch_release_scan_status: signals.status, branch_count: signals.branch_count, branches: signals.branches,
+      branches_truncated: signals.branches_truncated, latest_release: signals.latest_release, release_status: signals.release_status,
       open_issue_count: issueCounts.open_issues, open_pull_request_count: issueCounts.open_pull_requests
     };
     if (repo.private) {
@@ -357,6 +392,7 @@ async function main() {
     eventBatch.push({ type: "issue_tracker.counts_changed", previous: previousCounts, current: { open_issues: openIssueCount, open_pull_requests: openPullRequestCount }, at: new Date().toISOString() });
   }
   const report = {
+    schema_version: 2, intelligence_version: "2.0",
     generated_at: new Date().toISOString(), owner: OWNER, repository_count: repositories.length,
     public_repository_count: repositories.filter((r) => !r.private).length,
     private_repository_count: repositories.filter((r) => r.private).length,
@@ -371,6 +407,8 @@ async function main() {
       low: findings.filter((x) => x.severity === "low").length
     },
     tree_scans: treeResults.reduce((acc, item) => { acc[item.audit.status] = (acc[item.audit.status] || 0) + 1; return acc; }, {}),
+    branch_release_scans: signalResults.reduce((acc, item) => { acc[item.signals.status] = (acc[item.signals.status] || 0) + 1; return acc; }, {}),
+    latest_release_coverage: signalResults.filter((item) => item.signals.latest_release).length,
     history_events_added: eventBatch.length,
     automation_policy: "Public child repositories are scanned read-only. Private repositories contribute metadata only; private issue details are not exported. Library inventory and its single governance issue may be updated. No child issue is closed, no PR is merged, and no source is pushed to child repositories."
   };
@@ -378,12 +416,12 @@ async function main() {
     ...manifest, generated_at: new Date().toISOString().slice(0, 10), owner: OWNER,
     source: "Git Autonomy authenticated GitHub repository scan", total_repositories: repositories.length,
     repositories: allRecords, coverage_note: "Live authenticated inventory. Historical entries are retained. Private source is metadata-only. README and selected source snapshots are separately provenance-tracked.",
-    source_coverage: { ...(manifest.source_coverage || {}), total_repositories: repositories.length, current_inventory_count: repositories.length, historical_repository_count: report.historical_repository_count, git_autonomy_last_scan: report.generated_at, git_autonomy_issue_count: openIssueCount, git_autonomy_pull_request_count: openPullRequestCount },
+    source_coverage: { ...(manifest.source_coverage || {}), total_repositories: repositories.length, current_inventory_count: repositories.length, historical_repository_count: report.historical_repository_count, git_autonomy_last_scan: report.generated_at, git_autonomy_issue_count: openIssueCount, git_autonomy_pull_request_count: openPullRequestCount, branch_inventory: "public repositories; up to 50 branch names per repository", latest_release_inventory: "public repositories; latest published GitHub release" },
     dossier_count: dossiers.size
   };
   const nextDossier = { ...dossier, generated_at: new Date().toISOString().slice(0, 10), dossiers: [...dossiers.values()].sort((a, b) => a.name.localeCompare(b.name)), coverage: { ...(dossier.coverage || {}), current_repositories: repositories.length, total_dossiers: dossiers.size, last_git_autonomy_scan: report.generated_at } };
-  const nextState = { schema_version: 1, initialized: true, generated_at: report.generated_at, repositories: Object.fromEntries(nextRepoState), issues: issueMap, last_counts: { open_issues: openIssueCount, open_pull_requests: openPullRequestCount } };
-  const issuesIndex = { generated_at: report.generated_at, repository_count: repositories.length, open_issue_count: openIssueCount, open_pull_request_count: openPullRequestCount, repositories: issueIndex };
+  const nextState = { schema_version: 2, initialized: true, generated_at: report.generated_at, repositories: Object.fromEntries(nextRepoState), issues: issueMap, last_counts: { open_issues: openIssueCount, open_pull_requests: openPullRequestCount } };
+  const issuesIndex = { schema_version: 2, generated_at: report.generated_at, repository_count: repositories.length, open_issue_count: openIssueCount, open_pull_request_count: openPullRequestCount, repositories: issueIndex };
   if (!DRY_RUN) {
     await atomicJson("data/github/repositories.json", nextManifest);
     await atomicJson("data/github/repository-dossiers.json", nextDossier);
@@ -395,7 +433,7 @@ async function main() {
     const history = await readFile(historyPath, "utf8").catch((error) => error.code === "ENOENT" ? "" : Promise.reject(error));
     const updated = appendEvents(history, eventBatch);
     if (updated !== history) await writeFile(historyPath, updated, "utf8");
-    await updateShaManifest(["README.md", "package.json", "package-lock.json", "docs/governance/AGENTS.md", "docs/GIT_AUTONOMY_OPERATIONS.md", "docs/QA_AND_CHANGELOG.md", "scripts/git-autonomy.mjs", ".github/workflows/git-autonomy.yml", "data/github/repositories.json", "data/github/repository-dossiers.json", "data/github/issues-index.json", "data/github/git-autonomy-report.json", "git/state/repository-state.json", "git/history/events.jsonl"]);
+    await updateShaManifest(["README.md", "package.json", "package-lock.json", "docs/governance/AGENTS.md", "docs/GIT_AUTONOMY_OPERATIONS.md", "docs/QA_AND_CHANGELOG.md", "docs/RELEASE-NOTES-v0.24.0.md", "scripts/git-autonomy.mjs", "scripts/test-project-registry.mjs", "scripts/smoke-test.mjs", "scripts/check-visual-assets.mjs", ".github/workflows/git-autonomy.yml", ".github/workflows/quality-checks.yml", "app/projects/page.tsx", "app/projects/[slug]/page.tsx", "app/assets/page.tsx", "app/hub/page.tsx", "app/api/health/route.ts", "app/globals.css", "components/site-header.tsx", "components/project-intelligence-dashboard.tsx", "data/project-registry.json", "data/asset-registry.json", "public/images/covers/lumora-4k.svg", "public/images/covers/whiskay-rpg-4k.svg", "public/images/covers/aisyah-nexora-4k.svg", "public/images/covers/vyro-media-4k.svg", "public/images/covers/razzaq-ventures-4k.svg", "data/github/repositories.json", "data/github/repository-dossiers.json", "data/github/issues-index.json", "data/github/git-autonomy-report.json", "git/state/repository-state.json", "git/history/events.jsonl"]);
   }
   const issueSync = await syncSummaryIssue(report);
   console.log(JSON.stringify({ ...report, issue_sync: issueSync }, null, 2));
