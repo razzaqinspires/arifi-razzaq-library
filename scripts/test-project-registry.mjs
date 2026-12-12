@@ -34,7 +34,7 @@ for(const asset of assets.assets){
 const lumora=assets.assets.find((item)=>item.id==="lumora-label-master");
 assert.equal(lumora?.path,"/images/projects/lumora-sticker.svg","Approved Lumóra label master path must remain stable");
 const rvCover=assets.assets.find((item)=>item.id==="razzaq-ventures-cover-4k");
-assert.match(rvCover?.provenance||"",/not.*master logo/i,"Editorial cover must not replace the master RV logo");
+assert.match(rvCover?.provenance||"",/master RV logo remains authoritative/i,"Editorial cover must not replace the master RV logo");
 const vyro=projects.projects.find((item)=>item.id==="vyro");
 assert.ok(vyro&&vyro.category==="Creative Technology","VYRO MEDIA must remain its own creative technology brand");
 console.log("Project registry tests passed: unique IDs, all asset references, local paths, 4K canvases, Lumóra master and brand separation.");
