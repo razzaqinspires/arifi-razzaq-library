@@ -10,7 +10,7 @@ export async function GET() {
     return NextResponse.json({ error: "Nexora Database belum dikonfigurasi." }, { status: 503, headers: { "Cache-Control": "no-store" } });
   }
   try {
-    const upstream = await fetch(DATASET_API, { cache: "no-store", signal: AbortSignal.timeout(10000) });
+    const upstream = await fetch(DATASET_API + "/v1/datasets", { cache: "no-store", signal: AbortSignal.timeout(10000) });
     const payload = await upstream.json().catch(() => null);
     if (!upstream.ok || !payload || !Array.isArray(payload.items)) {
       return NextResponse.json({ error: "Dataset index tidak tersedia." }, { status: upstream.ok ? 502 : upstream.status, headers: { "Cache-Control": "no-store" } });
