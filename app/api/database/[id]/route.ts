@@ -22,7 +22,9 @@ export async function GET(_request: Request, context: { params: Promise<{ id: st
     return NextResponse.json({ error: "Nexora Database belum dikonfigurasi." }, { status: 503, headers: { "Cache-Control": "no-store" } });
   }
   try {
-    const upstream = await fetch(DATASET_API + "/v1/datasets/" + encodeURIComponent(id), { cache: "no-store", signal: AbortSignal.timeout(10000) });
+    const headers = new Headers();
+    if (process.env.NEXORA_DATABASE_VERCEL_BYPASS) headers.set("x-vercel-protection-bypass", process.env.NEXORA_DATABASE_VERCEL_BYPASS);
+    const upstream = await fetch(DATASET_API + "/v1/datasets/" + encodeURIComponent(id), { headers, cache: "no-store", signal: AbortSignal.timeout(10000) });
     const payload = await upstream.json().catch(() => null);
     if (!upstream.ok || !payload || payload.id !== id || !payload.data) {
       return NextResponse.json({ error: "Dataset tidak dapat dimuat." }, { status: upstream.ok ? 502 : upstream.status, headers: { "Cache-Control": "no-store" } });
