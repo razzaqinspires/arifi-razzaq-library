@@ -3,7 +3,7 @@ import { NextResponse } from "next/server";
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
-const DATASET_API = process.env.NEXORA_DATABASE_API_URL?.replace(/\\/$/, "");
+const DATASET_API = process.env.NEXORA_DATABASE_API_URL?.replace(/\/$/, "");
 
 export async function GET() {
   if (!DATASET_API) {
